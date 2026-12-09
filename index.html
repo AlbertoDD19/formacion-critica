@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#263b32">
+<meta name="description" content="Guía de consulta para una práctica docente crítica, democrática y emancipadora.">
+<title>La escuela desde abajo · Formación crítica</title>
+<style>
+:root{--ink:#202a25;--muted:#66736b;--paper:#f5f4ee;--panel:#fffefa;--line:#e2e4da;--green:#29483b;--green2:#426b55;--sage:#e7eee6;--gold:#c69a55;--rose:#f3e8e1;--shadow:0 12px 35px rgba(34,48,39,.07);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input{font:inherit}button{cursor:pointer}.shell{min-height:100vh;display:grid;grid-template-columns:280px 1fr}.sidebar{background:#20382f;color:#f8f6ee;padding:26px 18px;position:sticky;top:0;height:100vh;overflow:auto}.brand{padding:8px 12px 24px;border-bottom:1px solid rgba(255,255,255,.15)}.brand small{display:block;color:#b9c9bd;letter-spacing:.13em;text-transform:uppercase;font-size:10px;font-weight:700}.brand h1{font-family:Georgia,serif;font-size:26px;line-height:1.12;font-weight:500;margin:12px 0 8px}.brand p{font-size:12px;color:#c4d0c6;margin:0}.nav-label{font-size:10px;text-transform:uppercase;letter-spacing:.15em;color:#9eb3a4;font-weight:800;margin:23px 12px 8px}.nav{display:grid;gap:4px}.nav button{background:transparent;border:0;color:#d9e2da;text-align:left;padding:10px 12px;border-radius:10px;font-size:13px;display:flex;align-items:center;gap:10px}.nav button:hover,.nav button.active{background:#365747;color:#fff}.nav .ico{width:20px;text-align:center;opacity:.9}.side-note{margin:24px 8px 0;padding:13px;border:1px solid rgba(255,255,255,.17);border-radius:12px;color:#c7d4ca;font-size:11px;line-height:1.5}
+main{min-width:0}.topbar{height:70px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,5vw,68px);border-bottom:1px solid var(--line);background:rgba(255,254,250,.8);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.crumb{font-size:12px;color:var(--muted)}.top-actions{display:flex;gap:8px;align-items:center}.search-wrap{position:relative}.search{width:min(310px,38vw);border:1px solid var(--line);border-radius:99px;background:white;padding:9px 14px 9px 36px;font-size:12px;outline:none}.search:focus{border-color:var(--green2);box-shadow:0 0 0 3px #426b551a}.search-icon{position:absolute;left:13px;top:7px;color:var(--muted)}.icon-btn{border:1px solid var(--line);background:white;color:var(--green);border-radius:50px;padding:8px 12px;font-size:12px}.content{max-width:1120px;padding:48px clamp(20px,5vw,68px) 90px;margin:0 auto}.view{display:none;animation:fade .25s ease}.view.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:.17em;font-weight:800;color:var(--green2)}h2{font:500 clamp(32px,4vw,48px)/1.08 Georgia,serif;letter-spacing:-.03em;margin:12px 0 18px;color:#23372d}h3{font:500 25px/1.2 Georgia,serif;margin:0 0 12px;color:#294236}h4{font-size:15px;margin:0 0 7px;color:#294236}.lead{font:19px/1.55 Georgia,serif;color:#526158;max-width:780px}.intro{max-width:800px;margin-bottom:32px}.muted{color:var(--muted)}.small{font-size:12px}.hero{background:#263f34;color:#f8f6ee;border-radius:24px;padding:clamp(25px,4vw,48px);position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"";position:absolute;width:310px;height:310px;border:1px solid #ffffff20;border-radius:50%;right:-95px;top:-130px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}.hero .eyebrow{color:#c6d6c9}.hero h2{color:#fff;font-size:clamp(36px,5vw,57px);max-width:680px}.hero p{color:#d7e0d8;max-width:680px;font-size:16px}.hero-quote{border-left:2px solid var(--gold);padding-left:16px;margin-top:27px;color:#f0e5d2;font:italic 17px/1.5 Georgia,serif;max-width:640px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:25px 0}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 5px 18px #253a2d08}.card p:last-child{margin-bottom:0}.card .num{font:34px Georgia,serif;color:#9aab9d}.card .tag{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--green2);font-weight:800}.card h3{font-size:21px}.card-link{display:block;text-decoration:none;color:inherit;transition:.18s}.card-link:hover{transform:translateY(-2px);box-shadow:var(--shadow)}.callout{border-left:3px solid var(--gold);background:#f1eee4;padding:17px 20px;border-radius:0 12px 12px 0;margin:22px 0;color:#4b554d}.callout strong{color:#273c31}.soft{background:var(--sage);border:1px solid #dce7dc;border-radius:14px;padding:18px 20px;margin:18px 0}.warning{background:var(--rose);border:1px solid #eadbd2;border-radius:14px;padding:17px 20px;margin:18px 0}.principle{display:grid;grid-template-columns:66px 1fr;gap:18px;margin:24px 0;padding:24px;background:var(--panel);border:1px solid var(--line);border-radius:18px}.principle-number{font:42px Georgia,serif;color:#9aa99b}.principle h3{margin-top:3px}.principle p{margin:8px 0}.principle ul{padding-left:20px}.steps{counter-reset:step;display:grid;gap:12px;margin:20px 0}.step{counter-increment:step;display:grid;grid-template-columns:48px 1fr;gap:14px;padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.step:before{content:counter(step,decimal-leading-zero);font:23px Georgia,serif;color:var(--green2)}.step h4{margin:0 0 5px}.step p{margin:0}.pill{display:inline-block;background:var(--sage);color:var(--green);padding:4px 9px;border-radius:99px;font-size:10px;font-weight:700;margin:3px 4px 3px 0}.divider{height:1px;background:var(--line);margin:28px 0}.checklist{list-style:none;padding:0;display:grid;gap:9px}.checklist li{display:flex;gap:10px;align-items:flex-start}.checklist input{accent-color:var(--green2);margin-top:6px}.quote{font:italic 20px/1.5 Georgia,serif;color:#4c5d52;padding:6px 0}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:14px;margin:18px 0}table{border-collapse:collapse;width:100%;min-width:560px;background:var(--panel);font-size:13px}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#edf1e9;color:#344b3d;font-size:11px;text-transform:uppercase;letter-spacing:.07em}tr:last-child td{border-bottom:0}.book{display:grid;grid-template-columns:44px 1fr;gap:13px;padding:15px 0;border-bottom:1px solid var(--line)}.book:last-child{border:0}.book-num{font:25px Georgia,serif;color:#9aaa9c}.book h4{margin-bottom:3px}.book p{margin:0;font-size:13px;color:var(--muted)}.prompt{background:#f1f0e8;padding:16px;border-radius:12px;margin:10px 0}.prompt strong{display:block;color:#30483a;margin-bottom:5px}.sample{background:#fff;border:1px solid var(--line);padding:20px;border-radius:14px;margin:18px 0}.sample h4{font:italic 18px Georgia,serif}.sample p{font-size:14px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.action{border:1px solid var(--green);background:var(--green);color:white;padding:9px 14px;border-radius:99px;font-size:12px}.action.secondary{background:transparent;color:var(--green)}.action:hover{filter:brightness(1.1)}.footer{border-top:1px solid var(--line);padding-top:22px;margin-top:55px;color:var(--muted);font-size:11px}.results{position:absolute;top:44px;right:0;width:min(420px,80vw);max-height:65vh;overflow:auto;background:white;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:8px;display:none}.results.show{display:block}.results button{display:block;width:100%;text-align:left;border:0;background:white;padding:10px;border-radius:8px;color:var(--ink);font-size:12px}.results button:hover{background:var(--sage)}.mobile-menu{display:none}
+@media(max-width:850px){.shell{grid-template-columns:1fr}.sidebar{position:fixed;left:-290px;z-index:10;width:280px;transition:left .2s}.sidebar.open{left:0;box-shadow:15px 0 40px #0003}.mobile-menu{display:inline-block}.topbar{padding:0 18px}.content{padding-top:30px}.grid.three{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid,.grid.three{grid-template-columns:1fr}.search{width:43vw}.topbar{gap:8px}.crumb{display:none}.principle{grid-template-columns:42px 1fr;padding:17px}.principle-number{font-size:31px}.content{padding-left:17px;padding-right:17px}.hero{border-radius:18px}.hero h2{font-size:38px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><small>Cuaderno de formación</small><h1>La escuela<br>desde abajo</h1><p>Pedagogía crítica · Educación pública · Emancipación</p></div>
+  <div class="nav-label">Orientación</div>
+  <nav class="nav">
+    <button class="active" data-view="inicio"><span class="ico">⌂</span>Inicio</button>
+    <button data-view="marco"><span class="ico">◈</span>Marco pedagógico</button>
+    <button data-view="principios"><span class="ico">✳</span>Cinco principios</button>
+    <button data-view="rutina"><span class="ico">◷</span>Rutina de aula</button>
+    <button data-view="docente"><span class="ico">◎</span>Ser docente crítico</button>
+    <button data-view="cuaderno"><span class="ico">▤</span>Cuaderno autobiográfico</button>
+    <button data-view="tecnologia"><span class="ico">⌘</span>Aplicación a Tecnología</button>
+    <button data-view="companeros"><span class="ico">♧</span>Compartir con compañeros</button>
+  </nav>
+  <div class="nav-label">Para seguir pensando</div>
+  <nav class="nav">
+    <button data-view="lecturas"><span class="ico">▧</span>Biblioteca de lecturas</button>
+    <button data-view="herramientas"><span class="ico">＋</span>Herramientas de consulta</button>
+  </nav>
+  <div class="side-note">Una guía de consulta, no un recetario. Las propuestas deben adaptarse al grupo, al contexto, al currículo y a la reflexión profesional.</div>
+</aside>
+<main>
+<header class="topbar">
+  <div style="display:flex;align-items:center;gap:12px"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="Abrir menú">☰</button><span class="crumb" id="crumb">La escuela desde abajo / Inicio</span></div>
+  <div class="top-actions">
+    <div class="search-wrap"><span class="search-icon">⌕</span><input id="search" class="search" type="search" placeholder="Buscar conceptos, prácticas..."><div class="results" id="results"></div></div>
+    <button class="icon-btn" id="printBtn" title="Imprimir esta guía">Imprimir</button>
+  </div>
+</header>
+<div class="content">
+<section class="view active" id="inicio">
+  <div class="hero">
+    <div class="eyebrow">Una guía para pensar y transformar la práctica</div>
+    <h2>Enseñar también es aprender a mirar el mundo.</h2>
+    <p>Un espacio para construir una práctica docente crítica: rigurosa con el conocimiento, atenta a las desigualdades, comprometida con la democracia y respetuosa de la autonomía del alumnado.</p>
+    <div class="hero-quote">«No se trata de decir al alumnado qué debe pensar, sino de crear condiciones para que pueda pensar, preguntar, comprender y actuar con autonomía».</div>
+  </div>
+  <div class="intro" style="margin-top:38px"><div class="eyebrow">Cómo utilizar esta aplicación</div><h2 style="font-size:34px">Una brújula para la práctica cotidiana</h2><p class="lead">No es un diario ni una programación didáctica. Es un lugar al que volver para fundamentar decisiones, preparar una clase, revisar una situación o convertir una experiencia en aprendizaje profesional compartible.</p></div>
+  <div class="grid">
+    <a class="card card-link" href="#" data-open="principios"><div class="num">01</div><div class="tag">Fundamentos</div><h3>Cinco principios para el aula</h3><p class="muted">Partir de la realidad, problematizar, dar protagonismo, cooperar y democratizar la vida del aula.</p></a>
+    <a class="card card-link" href="#" data-open="rutina"><div class="num">02</div><div class="tag">Diseño de clase</div><h3>Una rutina pedagógica</h3><p class="muted">Una secuencia flexible para unir pregunta, conocimiento, investigación, creación y reflexión.</p></a>
+    <a class="card card-link" href="#" data-open="docente"><div class="num">03</div><div class="tag">Identidad profesional</div><h3>Revisar nuestra manera de enseñar</h3><p class="muted">Autoridad, expectativas, evaluación, escucha, poder y responsabilidad docente.</p></a>
+    <a class="card card-link" href="#" data-open="cuaderno"><div class="num">04</div><div class="tag">Escritura reflexiva</div><h3>El cuaderno autobiográfico</h3><p class="muted">Un método para narrar la experiencia, interpretarla y convertirla en conocimiento útil para otros.</p></a>
+  </div>
+  <div class="callout"><strong>Una precaución de partida.</strong> La educación crítica no equivale a adoctrinar. El compromiso del docente con la justicia social debe convivir con la pluralidad, el contraste de fuentes, la libertad de conciencia y el derecho del alumnado a llegar a conclusiones propias.</div>
+  <h3>El recorrido que proponemos</h3>
+  <div class="grid three">
+    <div class="card"><span class="pill">Comprender</span><h4>Leer la realidad</h4><p class="small muted">Reconocer las condiciones sociales, culturales y materiales que atraviesan la escuela.</p></div>
+    <div class="card"><span class="pill">Intervenir</span><h4>Diseñar experiencias</h4><p class="small muted">Traducir los principios en decisiones didácticas concretas y evaluables.</p></div>
+    <div class="card"><span class="pill">Revisar</span><h4>Aprender de la práctica</h4><p class="small muted">Documentar, interpretar, contrastar y compartir sin convertir una vivencia en una receta universal.</p></div>
+  </div>
+</section>
+
+<section class="view" id="marco">
+  <div class="intro"><div class="eyebrow">Punto de partida</div><h2>¿Qué entendemos por pedagogía crítica?</h2><p class="lead">Una manera de comprender la educación como práctica cultural, ética y política: situada en la sociedad, atravesada por relaciones de poder y capaz de ampliar la autonomía y la participación democrática.</p></div>
+  <div class="card"><h3>Educar no es neutral, pero tampoco es imponer</h3><p>La selección de contenidos, las normas, la distribución de la palabra, las expectativas, la evaluación y la relación con las familias transmiten valores y organizan oportunidades. Reconocer esa dimensión política no autoriza al docente a utilizar su posición para dirigir las opiniones del alumnado.</p><p>Una práctica crítica hace visibles las preguntas, contrasta explicaciones, ofrece conocimientos rigurosos y permite que el alumnado construya juicios propios. El compromiso se expresa en la defensa de la dignidad, la igualdad de oportunidades, la participación y el derecho a aprender.</p></div>
+  <h3 style="margin-top:28px">Cuatro ideas que conviene mantener juntas</h3>
+  <div class="grid">
+    <div class="card"><h4>Conocimiento riguroso</h4><p>La crítica necesita saberes. No basta con opinar sobre la realidad: hay que estudiarla, medirla, contextualizarla y contrastar evidencias.</p></div>
+    <div class="card"><h4>Lectura social</h4><p>Los fenómenos escolares y tecnológicos se relacionan con condiciones históricas, económicas, culturales y políticas. Hay que investigar esas conexiones, no presuponerlas.</p></div>
+    <div class="card"><h4>Diálogo y autonomía</h4><p>El alumnado es sujeto del aprendizaje. Escuchar no significa renunciar a enseñar; significa reconocer saberes, preguntas y experiencias.</p></div>
+    <div class="card"><h4>Praxis</h4><p>Reflexión y acción se alimentan mutuamente. Una intervención se prueba, se observa, se evalúa y se modifica a la luz de sus efectos.</p></div>
+  </div>
+  <div class="soft"><strong>Una definición operativa para esta guía:</strong> enseñar críticamente es ofrecer conocimientos y herramientas para comprender el mundo, analizar las relaciones que lo organizan, deliberar con otros y participar en su transformación de manera autónoma, democrática y responsable.</div>
+  <h3>Autores como interlocutores, no como recetas</h3>
+  <ul>
+    <li><strong>Paulo Freire:</strong> diálogo, problematización, concientización y praxis.</li>
+    <li><strong>Henry Giroux:</strong> profesorado como intelectual transformativo, cultura y democracia.</li>
+    <li><strong>Peter McLaren:</strong> pedagogía crítica, capitalismo, desigualdad y resistencia.</li>
+    <li><strong>bell hooks:</strong> educación como práctica de libertad, presencia, participación y voz.</li>
+    <li><strong>Michael Apple:</strong> currículo, conocimiento legítimo, poder y desigualdad.</li>
+    <li><strong>Gramsci:</strong> cultura, hegemonía, formación e intelectuales.</li>
+    <li><strong>Bourdieu y Passeron:</strong> reproducción social y cultural, para analizar críticamente cómo la escuela puede legitimar desigualdades.</li>
+  </ul>
+  <div class="warning"><strong>Lectura crítica de la propia pedagogía crítica:</strong> no toda desigualdad se explica de una sola manera; no toda práctica innovadora es emancipadora; no toda actividad cooperativa distribuye realmente el poder; y no toda apelación a la participación produce participación real. Hay que analizar cada contexto.</div>
+</section>
+
+<section class="view" id="principios">
+  <div class="intro"><div class="eyebrow">Marco para tomar decisiones</div><h2>Cinco principios para llevar la pedagogía crítica al aula</h2><p class="lead">No son cinco técnicas independientes. Se sostienen entre sí y funcionan como preguntas para planificar, acompañar y revisar el aprendizaje.</p></div>
+  <article class="principle"><div class="principle-number">01</div><div><h3>Partir de la realidad del alumnado</h3><p><strong>Idea central:</strong> el aprendizaje gana sentido cuando conecta el conocimiento escolar con preguntas, experiencias y problemas que el alumnado puede reconocer. Partir de la realidad no significa quedarse en lo que ya se sabe: significa utilizarla como punto de entrada para ampliar la comprensión.</p><h4>Cómo llevarlo a la práctica</h4><ul><li>Comienza una unidad con una situación, objeto, noticia, dato o problema cercano.</li><li>Recoge qué sabe el grupo, qué cree saber y qué preguntas formula.</li><li>Detecta barreras materiales o culturales que pueden afectar a la participación.</li><li>Conecta las experiencias con conceptos científicos, técnicos, históricos o lingüísticos que permitan analizarlas con mayor profundidad.</li></ul><h4>Preguntas para el docente</h4><ul><li>¿Qué relación tiene este contenido con la vida cotidiana del grupo?</li><li>¿Qué experiencias distintas pueden coexistir en el aula?</li><li>¿Qué conocimientos nuevos harán falta para comprender mejor el problema?</li><li>¿Estoy escuchando al alumnado o solo buscando que confirme mi planteamiento?</li></ul><div class="soft"><strong>Ejemplo en Tecnología:</strong> antes de trabajar eficiencia energética, presenta datos de consumo de distintos espacios del centro. Pregunta qué factores explican las diferencias, qué información falta y cómo medirlas. Después enseña potencia, energía, unidades y eficiencia para que el grupo pueda interpretar los datos con rigor.</div><p><span class="pill">Evitar</span> presuponer que todo el alumnado comparte la misma situación familiar, económica o cultural; exponer públicamente circunstancias privadas; o convertir un caso individual en explicación general.</p></div></article>
+  <article class="principle"><div class="principle-number">02</div><div><h3>Problematizar y enseñar a cuestionar</h3><p><strong>Idea central:</strong> no presentar el mundo como algo natural, inevitable o cerrado. Enseñar a formular preguntas, identificar supuestos, buscar evidencias, comparar interpretaciones y reconocer intereses y consecuencias.</p><h4>Cómo llevarlo a la práctica</h4><ul><li>Transforma afirmaciones cerradas en preguntas investigables.</li><li>Distingue hechos, interpretaciones, valores e hipótesis.</li><li>Ofrece fuentes diversas y enseña a valorar su fiabilidad.</li><li>Incluye contraejemplos y explicaciones alternativas.</li><li>Pide que el alumnado justifique sus conclusiones con datos y razonamientos.</li></ul><h4>Preguntas para el docente</h4><ul><li>¿Qué damos por supuesto en esta explicación?</li><li>¿Qué voces o datos faltan?</li><li>¿Qué evidencia podría hacernos cambiar de opinión?</li><li>¿He permitido una discrepancia razonada con mi propia postura?</li></ul><div class="soft"><strong>Ejemplo:</strong> al estudiar los dispositivos electrónicos, investiga materiales, extracción de recursos, fabricación, reparación, residuos y condiciones de producción. No anticipes una conclusión única: pide que el alumnado documente impactos y valore alternativas, límites y contradicciones.</div><p><span class="pill">Evitar</span> sustituir una respuesta dogmática por otra; presentar opiniones como hechos; o evaluar al alumnado por coincidir con una posición política.</p></div></article>
+  <article class="principle"><div class="principle-number">03</div><div><h3>Reconocer al alumnado como protagonista</h3><p><strong>Idea central:</strong> el alumnado no es un recipiente pasivo. Participa en la construcción del aprendizaje mediante preguntas, decisiones, investigación, práctica y revisión. El docente sigue siendo responsable de enseñar, orientar, cuidar y garantizar el rigor.</p><h4>Cómo llevarlo a la práctica</h4><ul><li>Diseña tareas con decisiones auténticas, no solo pasos mecánicos.</li><li>Explicita objetivos y criterios de éxito antes de empezar.</li><li>Ofrece apoyos graduados para que la autonomía sea posible.</li><li>Permite revisar prototipos, errores y soluciones.</li><li>Da opciones de representación o producto cuando los objetivos curriculares lo permitan.</li></ul><h4>Preguntas para el docente</h4><ul><li>¿Qué decisiones reales puede tomar el alumnado?</li><li>¿Qué parte del proceso estoy explicando y cuál pueden investigar?</li><li>¿Qué andamiajes necesitan para no confundir autonomía con abandono?</li><li>¿Quién habla, decide y recibe reconocimiento?</li></ul><div class="soft"><strong>Ejemplo:</strong> en un proyecto de mecanismo, plantea una necesidad y unos requisitos. Los equipos comparan soluciones, justifican el diseño, construyen un prototipo y documentan las mejoras. El docente aporta los conocimientos técnicos y acompaña las decisiones.</div><p><span class="pill">Evitar</span> llamar autonomía a dejar al alumnado sin orientación, o confundir protagonismo con que el grupo decida todos los contenidos y obligaciones curriculares.</p></div></article>
+  <article class="principle"><div class="principle-number">04</div><div><h3>Construir cooperación y solidaridad</h3><p><strong>Idea central:</strong> aprender también es una actividad social. La cooperación permite compartir saberes, distribuir responsabilidades y reconocer la interdependencia. Pero trabajar en grupo no garantiza por sí solo justicia ni participación.</p><h4>Cómo llevarlo a la práctica</h4><ul><li>Asigna roles rotatorios y comprensibles: coordinación, materiales, documentación, seguridad, portavoz.</li><li>Combina responsabilidad individual con objetivos colectivos.</li><li>Enseña explícitamente a escuchar, discrepar, pedir ayuda y dar retroalimentación.</li><li>Observa quién asume las tareas invisibles y quién concentra las decisiones.</li><li>Evalúa el proceso cooperativo con criterios conocidos.</li></ul><h4>Preguntas para el docente</h4><ul><li>¿Todos tienen una contribución relevante?</li><li>¿Los roles distribuyen oportunidades o fijan etiquetas?</li><li>¿Qué ocurre cuando hay desacuerdo o reparto injusto del trabajo?</li><li>¿Cómo puede ayudar el grupo sin sustituir el aprendizaje de otra persona?</li></ul><div class="soft"><strong>Ejemplo:</strong> en una práctica de electrónica, cada integrante rota por montaje, comprobación, registro y explicación. Al final, cada estudiante explica una parte del circuito y el equipo revisa cómo se repartió el trabajo.</div><p><span class="pill">Evitar</span> que el alumno con más conocimientos se convierta siempre en jefe o profesor auxiliar; o que la nota colectiva oculte que alguien no ha tenido oportunidad de aprender.</p></div></article>
+  <article class="principle"><div class="principle-number">05</div><div><h3>Democratizar la vida del aula</h3><p><strong>Idea central:</strong> la democracia se aprende practicando escucha, deliberación, responsabilidad, normas justas y participación. El aula tiene una asimetría real: el docente tiene obligaciones y autoridad institucional. Democratizar no significa fingir que esa asimetría no existe, sino ejercer la autoridad de forma transparente, proporcionada y respetuosa.</p><h4>Cómo llevarlo a la práctica</h4><ul><li>Explica el sentido de las normas y aplica criterios coherentes.</li><li>Abre espacios seguros para propuestas, preguntas y desacuerdos.</li><li>Consulta al grupo sobre aspectos negociables de proyectos y dinámicas.</li><li>Revisa con el alumnado qué ha funcionado y qué necesita cambiar.</li><li>Haz visibles los criterios de evaluación y ofrece vías de revisión.</li></ul><h4>Preguntas para el docente</h4><ul><li>¿Qué decisiones puedo compartir y cuáles son responsabilidad mía?</li><li>¿El alumnado puede discrepar sin temor a represalias?</li><li>¿Mis normas se aplican de manera justa y comprensible?</li><li>¿Quién queda fuera de los espacios de participación?</li></ul><div class="soft"><strong>Ejemplo:</strong> al iniciar un proyecto, el grupo puede proponer formatos de presentación, acordar normas de uso del taller dentro de los requisitos de seguridad y valorar la organización. Los objetivos curriculares y las obligaciones de cuidado siguen siendo responsabilidad docente.</div><p><span class="pill">Evitar</span> someter derechos, seguridad o dignidad a votación; prometer una participación que luego no tiene efecto; o penalizar el desacuerdo respetuoso.</p></div></article>
+  <div class="callout"><strong>La pregunta que une los cinco principios:</strong> ¿qué condiciones estoy creando para que cada estudiante pueda aprender con rigor, participar con dignidad, desarrollar autonomía y comprender mejor la realidad?</div>
+</section>
+
+<section class="view" id="rutina">
+  <div class="intro"><div class="eyebrow">Una estructura flexible</div><h2>Una rutina pedagógica para el día a día</h2><p class="lead">Una secuencia de cinco movimientos que puede ocupar una sesión completa, distribuirse en varias clases o adaptarse a una explicación, una práctica de taller o un proyecto.</p></div>
+  <div class="callout"><strong>No es una plantilla obligatoria.</strong> Hay sesiones que requieren explicación directa, práctica guiada, entrenamiento o evaluación. La mirada crítica no elimina esas necesidades: ayuda a darles sentido y a revisar cómo se desarrollan.</div>
+  <div class="steps">
+    <div class="step"><div><h4>Problematizar · Abrir una pregunta</h4><p>Presenta un fenómeno, necesidad, objeto, dato o contradicción. La pregunta debe ser comprensible, relevante y abordable con los conocimientos que se van a trabajar.</p><p class="small muted"><strong>Preguntas útiles:</strong> ¿qué ocurre?, ¿por qué puede ocurrir?, ¿qué necesitamos saber para explicarlo?</p><span class="pill">5–8 minutos</span></div></div>
+    <div class="step"><div><h4>Comprender · Aportar conocimiento</h4><p>Explica los conceptos, procedimientos y herramientas necesarios. Alterna explicación explícita, ejemplos, demostración y comprobación de comprensión. La experiencia inicial no sustituye al conocimiento disciplinar.</p><p class="small muted"><strong>Preguntas útiles:</strong> ¿qué concepto nos permite entenderlo?, ¿qué modelo o procedimiento necesitamos?</p><span class="pill">10–20 minutos</span></div></div>
+    <div class="step"><div><h4>Investigar y construir · Poner el conocimiento en acción</h4><p>El alumnado resuelve, mide, diseña, programa, compara, debate o construye. Ofrece apoyos, distribuye responsabilidades y observa las estrategias, no solo el producto final.</p><p class="small muted"><strong>Preguntas útiles:</strong> ¿qué decisión estamos tomando?, ¿qué evidencia respalda nuestra solución?, ¿qué tenemos que revisar?</p><span class="pill">15–30 minutos</span></div></div>
+    <div class="step"><div><h4>Compartir · Hacer público el razonamiento</h4><p>Los equipos muestran procesos y resultados. Se comparan soluciones y se aprende a argumentar y recibir críticas. La exposición no debe convertirse en una competición de popularidad.</p><p class="small muted"><strong>Preguntas útiles:</strong> ¿qué hemos descubierto?, ¿qué solución es más adecuada y con qué criterios?</p><span class="pill">5–10 minutos</span></div></div>
+    <div class="step"><div><h4>Reflexionar · Cerrar y abrir nuevas preguntas</h4><p>Recupera el objetivo, identifica qué se ha aprendido, qué sigue sin entenderse y qué se podría mejorar. El docente recoge evidencias para ajustar la siguiente sesión.</p><p class="small muted"><strong>Preguntas útiles:</strong> ¿qué puedo explicar ahora que antes no podía?, ¿qué error me ha enseñado algo?, ¿qué pregunta queda abierta?</p><span class="pill">3–7 minutos</span></div></div>
+  </div>
+  <h3>Antes, durante y después de la clase</h3>
+  <div class="grid">
+    <div class="card"><h4>Antes: planificar</h4><ul><li>Define el aprendizaje curricular esencial.</li><li>Formula una pregunta que lo haga significativo.</li><li>Anticipa barreras y apoyos.</li><li>Decide qué evidencias mostrarán el aprendizaje.</li></ul></div>
+    <div class="card"><h4>Durante: observar</h4><ul><li>Quién participa y de qué manera.</li><li>Qué ideas previas aparecen.</li><li>Qué dificultades se repiten.</li><li>Qué decisiones toma el alumnado.</li></ul></div>
+    <div class="card"><h4>Después: revisar</h4><ul><li>Qué se aprendió realmente.</li><li>Qué alumnado necesitó otros apoyos.</li><li>Qué parte de la secuencia sobró o faltó.</li><li>Qué cambiarás en la siguiente ocasión.</li></ul></div>
+    <div class="card"><h4>Una evidencia pequeña</h4><ul><li>Una explicación escrita.</li><li>Una fotografía del prototipo sin personas identificables.</li><li>Una tabla de medidas.</li><li>Una pregunta de salida o autoevaluación.</li></ul></div>
+  </div>
+  <h3>Tarjeta de salida: cinco minutos</h3>
+  <div class="sample"><p><strong>Hoy he comprendido que…</strong></p><p><strong>Una evidencia que lo demuestra es…</strong></p><p><strong>Algo que todavía necesito aclarar es…</strong></p><p><strong>La próxima vez podríamos mejorar…</strong></p></div>
+  <p class="muted small">Puedes usar estas preguntas oralmente, en una hoja, en el aula virtual o como cierre de una actividad. No es necesario recogerlas todas las sesiones.</p>
+</section>
+
+<section class="view" id="docente">
+  <div class="intro"><div class="eyebrow">Ética y oficio</div><h2>Trabajar nuestra manera de ser docentes</h2><p class="lead">Una pedagogía crítica empieza también por revisar cómo ejercemos la autoridad, distribuimos la palabra, evaluamos, interpretamos las dificultades y nos relacionamos con las personas que forman la comunidad educativa.</p></div>
+  <div class="card"><h3>La autoridad pedagógica no desaparece: se hace responsable</h3><p>El docente tiene una posición de poder y una responsabilidad específica. Puede abrir oportunidades, pero también etiquetar, silenciar, favorecer o excluir. Reconocer esa asimetría es el primer paso para ejercer la autoridad con justicia, coherencia, cuidado y transparencia.</p></div>
+  <h3 style="margin-top:28px">Ocho dimensiones para revisar</h3>
+  <div class="grid">
+    <div class="card"><h4>1. Expectativas y mirada</h4><p>¿Estoy interpretando una dificultad como falta de capacidad, interés o esfuerzo sin investigar otras explicaciones? ¿Mis expectativas cambian según el origen, comportamiento o rendimiento previo del alumno?</p><p class="small muted"><strong>Práctica:</strong> describe conductas observables, evita etiquetas y ofrece oportunidades reales de mejora.</p></div>
+    <div class="card"><h4>2. Escucha y relación</h4><p>¿Escucho para comprender o para responder? ¿Quién puede hablar conmigo con facilidad y quién encuentra barreras?</p><p class="small muted"><strong>Práctica:</strong> reserva momentos de escucha, explica límites de confidencialidad y no prometas lo que no puedes garantizar.</p></div>
+    <div class="card"><h4>3. Autoridad y normas</h4><p>¿Mis normas son claras, proporcionadas y coherentes? ¿Diferencio un conflicto, una necesidad de apoyo y una conducta que requiere intervención?</p><p class="small muted"><strong>Práctica:</strong> explica razones, aplica procedimientos del centro y permite revisión cuando corresponda.</p></div>
+    <div class="card"><h4>4. Evaluación y justicia</h4><p>¿Evalúo los aprendizajes previstos o también factores ajenos a ellos? ¿Los criterios son conocidos? ¿Ofrezco retroalimentación que permita avanzar?</p><p class="small muted"><strong>Práctica:</strong> alinea criterios, instrumentos y objetivos; ofrece apoyos y vías de recuperación según la normativa.</p></div>
+    <div class="card"><h4>5. Inclusión y condiciones materiales</h4><p>¿Las tareas presuponen dispositivos, conexión, materiales, espacio o ayuda familiar que no todo el mundo tiene?</p><p class="small muted"><strong>Práctica:</strong> facilita alternativas dentro del centro, recursos compartidos y distintas formas de participación.</p></div>
+    <div class="card"><h4>6. Conflicto y convivencia</h4><p>¿Personalizo los conflictos o intento comprender relaciones, necesidades, normas y consecuencias? ¿Protejo a quien puede estar en situación de vulnerabilidad?</p><p class="small muted"><strong>Práctica:</strong> escucha por separado cuando sea necesario, evita exponer públicamente y sigue los protocolos del centro.</p></div>
+    <div class="card"><h4>7. Pluralismo y libertad</h4><p>¿Pueden cuestionar mis argumentos sin miedo? ¿Distingo el conocimiento contrastado de mis convicciones personales?</p><p class="small muted"><strong>Práctica:</strong> presenta perspectivas relevantes con rigor, facilita el debate y no evalúes adhesiones ideológicas.</p></div>
+    <div class="card"><h4>8. Trabajo colectivo y autocuidado</h4><p>¿Comparto problemas con el equipo adecuado? ¿Pido ayuda? ¿Estoy confundiendo compromiso con disponibilidad ilimitada?</p><p class="small muted"><strong>Práctica:</strong> construye acuerdos con compañeros, respeta funciones, documenta incidencias y establece límites sostenibles.</p></div>
+  </div>
+  <h3>Una pauta para intervenir ante una situación difícil</h3>
+  <div class="steps">
+    <div class="step"><div><h4>Describir antes de interpretar</h4><p>¿Qué ha ocurrido exactamente? Separa hechos observables, testimonios, hipótesis y emociones propias.</p></div></div>
+    <div class="step"><div><h4>Escuchar a las personas implicadas</h4><p>Recoge perspectivas sin prometer secreto absoluto ni forzar una conversación conjunta si no es segura o adecuada.</p></div></div>
+    <div class="step"><div><h4>Identificar derechos, necesidades y responsabilidades</h4><p>Considera seguridad, dignidad, inclusión, aprendizaje, convivencia y procedimientos del centro.</p></div></div>
+    <div class="step"><div><h4>Actuar dentro del rol docente</h4><p>Intervén, coordina y deriva cuando corresponda. No asumas funciones profesionales que no te corresponden.</p></div></div>
+    <div class="step"><div><h4>Revisar los efectos</h4><p>¿La intervención mejoró la situación? ¿A quién benefició o perjudicó? ¿Qué conviene cambiar o comunicar al equipo?</p></div></div>
+  </div>
+  <div class="warning"><strong>Protección del alumnado:</strong> no utilices relatos personales del alumnado como material de divulgación sin una base legítima y las autorizaciones y garantías que correspondan. En esta guía y en cualquier texto público, prioriza situaciones compuestas, ejemplos hipotéticos o experiencias suficientemente anonimizadas. Si hay una situación de riesgo o vulneración de derechos, aplica los protocolos y canales profesionales del centro.</div>
+  <h3>Preguntas para una revisión honesta</h3>
+  <ul class="checklist">
+    <li><input type="checkbox"> ¿He confundido alguna vez obediencia con aprendizaje?</li>
+    <li><input type="checkbox"> ¿He interpretado una conducta sin escuchar el contexto?</li>
+    <li><input type="checkbox"> ¿He permitido que alguien discrepe de mí con respeto?</li>
+    <li><input type="checkbox"> ¿He explicado con claridad qué evalúo y por qué?</li>
+    <li><input type="checkbox"> ¿He diseñado una actividad que presupone recursos que no todos tienen?</li>
+    <li><input type="checkbox"> ¿He reconocido un error o cambiado una decisión cuando la evidencia lo aconsejaba?</li>
+    <li><input type="checkbox"> ¿He pedido apoyo cuando la situación excedía mi función?</li>
+  </ul>
+</section>
+
+<section class="view" id="cuaderno">
+  <div class="intro"><div class="eyebrow">Escritura autobiográfica y conocimiento profesional</div><h2>El cuaderno de práctica docente crítica</h2><p class="lead">Un diario autobiográfico no es una colección de anécdotas ni un registro de quejas. Es una investigación narrativa sobre cómo vas aprendiendo a ser docente, qué ideas orientan tus decisiones y cómo la realidad del aula transforma esas ideas.</p></div>
+  <div class="callout"><strong>Dos espacios diferentes:</strong> el diario personal se escribirá en otra aplicación. Esta guía no recoge ni almacena entradas autobiográficas. Aquí encontrarás un método para escribirlas y, si lo decides, convertir algunas en reflexiones que puedan ayudar a otros docentes.</div>
+  <h3>1. ¿Para qué escribir?</h3>
+  <div class="grid">
+    <div class="card"><h4>Conocerte como docente</h4><p>Reconocer de dónde vienen tus ideas sobre autoridad, aprendizaje, justicia, disciplina, éxito y fracaso.</p></div>
+    <div class="card"><h4>Comprender la práctica</h4><p>Analizar por qué una situación ocurrió, qué condiciones intervinieron y qué alternativas había.</p></div>
+    <div class="card"><h4>Construir criterio</h4><p>Relacionar experiencia, teoría, currículo, normativa y conocimiento profesional sin convertir ninguno en explicación automática.</p></div>
+    <div class="card"><h4>Compartir aprendizaje</h4><p>Ofrecer a otros docentes preguntas, herramientas y experiencias contextualizadas, no recetas universales.</p></div>
+  </div>
+  <h3>2. Una estructura para cada entrada autobiográfica</h3>
+  <div class="steps">
+    <div class="step"><div><h4>La escena: ¿qué pasó?</h4><p>Narra una situación concreta con contexto suficiente: curso, actividad, momento y condiciones relevantes. Distingue lo que viste de lo que interpretaste. Evita detalles identificables.</p></div></div>
+    <div class="step"><div><h4>Mi mirada: ¿qué pensé y sentí?</h4><p>Registra tus expectativas, dudas, emociones, prejuicios posibles y decisiones. La autobiografía docente requiere honestidad, no una imagen idealizada de uno mismo.</p></div></div>
+    <div class="step"><div><h4>La lectura: ¿qué puede explicar lo ocurrido?</h4><p>Analiza factores didácticos, relacionales, institucionales y materiales. Conecta con conceptos o autores, pero no fuerces la teoría para confirmar lo que ya pensabas.</p></div></div>
+    <div class="step"><div><h4>La tensión: ¿qué contradicción aparece?</h4><p>Identifica el conflicto entre intención y efecto, igualdad y equidad, autoridad y participación, currículo y tiempo, cuidado y exigencia, o autonomía y apoyo.</p></div></div>
+    <div class="step"><div><h4>La revisión: ¿qué haría de otra manera?</h4><p>Formula alternativas realistas, anticipa sus límites y decide qué observarás si vuelves a probarlas.</p></div></div>
+    <div class="step"><div><h4>El aprendizaje: ¿qué puede servir a otros?</h4><p>Extrae una pregunta, criterio o herramienta transferible. Indica en qué contexto surgió y en qué condiciones podría no funcionar.</p></div></div>
+  </div>
+  <h3>3. Una plantilla de escritura</h3>
+  <div class="sample">
+    <h4>Título provisional: una situación que me hizo revisar mi manera de enseñar</h4>
+    <p><strong>Contexto.</strong> ¿En qué grupo, unidad y momento sucedió? ¿Qué estaba intentando enseñar?</p>
+    <p><strong>Relato.</strong> ¿Qué ocurrió? ¿Qué dijeron o hicieron las personas? ¿Qué datos puedo afirmar y qué partes son interpretación?</p>
+    <p><strong>Mi posición.</strong> ¿Qué esperaba? ¿Qué sentí? ¿Qué decisión tomé? ¿Qué poder o responsabilidad tenía en esa situación?</p>
+    <p><strong>Lectura crítica.</strong> ¿Qué factores pedagógicos, sociales, materiales o institucionales intervinieron? ¿Qué autor o concepto me ayuda a mirar de otra manera?</p>
+    <p><strong>Contradicción.</strong> ¿Qué no encajó entre mis intenciones, mis valores y los efectos reales?</p>
+    <p><strong>Aprendizaje y acción.</strong> ¿Qué cambiaré? ¿Qué evidencia me permitirá saber si ha mejorado?</p>
+    <p><strong>Idea compartible.</strong> ¿Qué pregunta o herramienta puede ser útil a otro docente sin exponer a nadie?</p>
+  </div>
+  <h3>4. Ejemplo ficticio de una entrada</h3>
+  <div class="sample">
+    <h4>Cuando el trabajo en grupo no fue cooperativo</h4>
+    <p><strong>Escena.</strong> En una actividad de diseño, un equipo terminó el prototipo con rapidez. Al observar el proceso, comprobé que una persona había tomado casi todas las decisiones y realizado la mayor parte del montaje, mientras las demás apenas intervenían.</p>
+    <p><strong>Mi primera interpretación.</strong> Pensé que el equipo había funcionado porque había entregado el producto a tiempo. Sin embargo, estaba midiendo el éxito por el resultado y no por las oportunidades de aprendizaje.</p>
+    <p><strong>Lectura crítica.</strong> La distribución de tareas no era neutral. Los roles no estaban definidos y el alumnado con más experiencia técnica había concentrado el control. La actividad había sido grupal, pero no necesariamente cooperativa.</p>
+    <p><strong>Contradicción.</strong> Quería fomentar la colaboración, pero no había enseñado ni organizado las condiciones para que ocurriera.</p>
+    <p><strong>Revisión.</strong> En la siguiente actividad introduciré roles rotatorios, momentos de decisión compartida y una breve explicación individual del proceso. Observaré quién manipula los materiales, quién argumenta y quién puede explicar lo aprendido.</p>
+    <p><strong>Aprendizaje compartible.</strong> No basta con agrupar al alumnado para generar cooperación: hay que diseñar y observar cómo se distribuyen la palabra, las decisiones y las oportunidades de aprender.</p>
+    <span class="pill">Ejemplo ficticio</span><span class="pill">Sin datos personales</span>
+  </div>
+  <h3>5. De la autobiografía a un texto útil para otros</h3>
+  <p>La transformación no debe ser automática. Una experiencia privada puede tener valor para tu reflexión sin tener que convertirse en publicación. Si decides compartirla, realiza este recorrido:</p>
+  <div class="steps">
+    <div class="step"><div><h4>Separar experiencia y tesis</h4><p>¿Qué ocurrió en mi caso? ¿Qué idea más general puedo defender con argumentos? No conviertas una experiencia individual en una ley universal.</p></div></div>
+    <div class="step"><div><h4>Anonimizar y proteger</h4><p>Elimina nombres, fechas exactas, detalles singulares y cualquier combinación que permita identificar a alumnado, familias o compañeros. Cambia o compón detalles no esenciales y dilo cuando sea relevante.</p></div></div>
+    <div class="step"><div><h4>Contextualizar</h4><p>Explica etapa, materia, condiciones y límites. No presentes una solución como universal ni ocultes los recursos que hicieron posible la experiencia.</p></div></div>
+    <div class="step"><div><h4>Dialogar con conocimiento</h4><p>Conecta la reflexión con bibliografía, normativa o investigación pertinente. Distingue una lectura personal de un resultado respaldado por estudios.</p></div></div>
+    <div class="step"><div><h4>Ofrecer una herramienta</h4><p>Termina con preguntas, criterios, una secuencia o una posibilidad de adaptación que otros puedan probar y discutir.</p></div></div>
+  </div>
+  <h3>6. Estructura de un artículo para compañeros</h3>
+  <div class="card">
+    <ol>
+      <li><strong>Una pregunta que importa:</strong> abre con una tensión reconocible para otros docentes.</li>
+      <li><strong>Una escena situada:</strong> cuenta una experiencia anonimizada y contextualizada.</li>
+      <li><strong>Lo que pensé entonces:</strong> muestra tus ideas iniciales, dudas y límites.</li>
+      <li><strong>Lo que ahora comprendo:</strong> analiza la situación con teoría, evidencia y otras perspectivas.</li>
+      <li><strong>Qué probé o probaría:</strong> describe una intervención concreta, sus condiciones y riesgos.</li>
+      <li><strong>Qué queda abierto:</strong> reconoce lo que no sabes y formula preguntas para el debate colectivo.</li>
+    </ol>
+  </div>
+  <h3>7. Criterios de calidad y cuidado</h3>
+  <ul class="checklist">
+    <li><input type="checkbox"> He diferenciado hechos, recuerdos, interpretaciones y opiniones.</li>
+    <li><input type="checkbox"> He contextualizado la experiencia y no la presento como universal.</li>
+    <li><input type="checkbox"> He eliminado datos personales y detalles identificables.</li>
+    <li><input type="checkbox"> No he expuesto información confidencial ni situaciones sensibles del alumnado.</li>
+    <li><input type="checkbox"> He reconocido mi responsabilidad y mis posibles errores.</li>
+    <li><input type="checkbox"> He incluido otras explicaciones posibles y límites de mi interpretación.</li>
+    <li><input type="checkbox"> He citado correctamente las ideas y fuentes que utilizo.</li>
+    <li><input type="checkbox"> El texto ofrece preguntas o herramientas útiles, no solo una opinión.</li>
+    <li><input type="checkbox"> La publicación no perjudica a personas ni compromete mi deber profesional.</li>
+  </ul>
+  <div class="warning"><strong>Regla de oro:</strong> la experiencia del alumnado no es materia prima de libre disposición para el relato del docente. Protege su dignidad y privacidad. Si una situación no puede contarse sin hacer reconocible a alguien, no la publiques: puedes reflexionar sobre el aprendizaje profesional de forma abstracta o utilizar un caso hipotético.</div>
+</section>
+
+<section class="view" id="tecnologia">
+  <div class="intro"><div class="eyebrow">Traslado a la materia</div><h2>Pedagogía crítica en Tecnología de ESO</h2><p class="lead">La Tecnología ofrece una oportunidad especialmente rica: permite comprender cómo se diseñan los objetos y sistemas, qué necesidades atienden, qué recursos requieren, quién se beneficia y qué impactos producen.</p></div>
+  <div class="callout"><strong>Principio didáctico:</strong> no sacrifiques los aprendizajes tecnológicos por añadir un debate social. Utiliza el problema social para dar sentido al conocimiento técnico y exige rigor tanto en el análisis como en la construcción.</div>
+  <div class="table-wrap"><table><thead><tr><th>Ámbito curricular</th><th>Pregunta problematizadora</th><th>Aprendizaje técnico</th><th>Producto o evidencia</th></tr></thead><tbody>
+  <tr><td>Energía y electricidad</td><td>¿Cómo se puede reducir el consumo de un espacio sin perder funcionalidad?</td><td>Potencia, energía, circuitos, medición y eficiencia.</td><td>Auditoría sencilla y propuesta argumentada de mejora.</td></tr>
+  <tr><td>Materiales y fabricación</td><td>¿Qué impactos tiene fabricar, usar, reparar y desechar un objeto?</td><td>Propiedades, procesos, selección de materiales y ciclo de vida.</td><td>Comparativa de materiales y diseño reparable.</td></tr>
+  <tr><td>Programación y control</td><td>¿Qué necesidad del centro puede atender un sistema automatizado?</td><td>Algoritmos, sensores, actuadores, entradas y salidas.</td><td>Prototipo con pruebas y documentación.</td></tr>
+  <tr><td>Estructuras y mecanismos</td><td>¿Cómo diseñar un objeto seguro, accesible y útil?</td><td>Esfuerzos, estabilidad, transmisión y mecanismos.</td><td>Prototipo, pruebas y justificación de decisiones.</td></tr>
+  <tr><td>Diseño y accesibilidad</td><td>¿Para quién está diseñado un objeto y quién encuentra barreras?</td><td>Ergonomía, medidas, representación y prototipado.</td><td>Rediseño de un objeto cotidiano.</td></tr>
+  <tr><td>Consumo y tecnología digital</td><td>¿Qué decisiones condicionan la vida útil de nuestros dispositivos?</td><td>Componentes, mantenimiento, software y diagnóstico.</td><td>Guía de mantenimiento y análisis de reparabilidad.</td></tr>
+  </tbody></table></div>
+  <h3>Una secuencia de proyecto: tecnología al servicio de una necesidad común</h3>
+  <div class="steps">
+    <div class="step"><div><h4>Escuchar y delimitar la necesidad</h4><p>Identifica un problema abordable del entorno escolar. Consulta a las personas usuarias sin prometer soluciones ni recoger información personal innecesaria.</p></div></div>
+    <div class="step"><div><h4>Investigar y formular requisitos</h4><p>Observa, mide y documenta. Distingue necesidades, preferencias, restricciones, presupuesto, seguridad y accesibilidad.</p></div></div>
+    <div class="step"><div><h4>Aprender los conceptos técnicos</h4><p>Introduce los saberes curriculares que el proyecto necesita: electricidad, estructuras, programación, materiales o representación.</p></div></div>
+    <div class="step"><div><h4>Diseñar, construir y probar</h4><p>Compara alternativas, reparte roles, registra errores, verifica el funcionamiento y mejora el prototipo.</p></div></div>
+    <div class="step"><div><h4>Evaluar consecuencias y comunicar</h4><p>Valora utilidad, coste, accesibilidad, impacto ambiental, mantenimiento y límites. Explica qué problema resuelve y qué no.</p></div></div>
+  </div>
+  <h3>Ejemplo desarrollado: sistema de riego para un huerto escolar</h3>
+  <div class="grid">
+    <div class="card"><h4>Pregunta inicial</h4><p>¿Cómo podemos utilizar sensores y programación para gestionar el riego de manera responsable?</p></div>
+    <div class="card"><h4>Saberes técnicos</h4><p>Humedad, sensores, umbrales, lógica condicional, actuadores, alimentación y pruebas.</p></div>
+    <div class="card"><h4>Lectura crítica</h4><p>Uso responsable del agua, mantenimiento, coste, durabilidad, accesibilidad y quién cuidará el sistema.</p></div>
+    <div class="card"><h4>Evaluación</h4><p>Funcionamiento, precisión de las medidas, calidad del código, documentación, cooperación y justificación de decisiones.</p></div>
+  </div>
+  <h3>Preguntas de revisión para proyectos tecnológicos</h3>
+  <ul class="checklist">
+    <li><input type="checkbox"> ¿El problema es real, comprensible y adecuado al nivel?</li>
+    <li><input type="checkbox"> ¿Los saberes técnicos están claramente definidos y se evalúan?</li>
+    <li><input type="checkbox"> ¿El proyecto contempla coste, recursos, mantenimiento y seguridad?</li>
+    <li><input type="checkbox"> ¿Se han considerado accesibilidad e impactos ambientales y sociales?</li>
+    <li><input type="checkbox"> ¿Todo el alumnado puede desempeñar tareas con valor de aprendizaje?</li>
+    <li><input type="checkbox"> ¿El producto final se acompaña de explicación, pruebas y reflexión?</li>
+  </ul>
+</section>
+
+<section class="view" id="companeros">
+  <div class="intro"><div class="eyebrow">Conocimiento compartido</div><h2>De la reflexión individual a una conversación entre docentes</h2><p class="lead">La escritura puede convertirse en una herramienta de desarrollo profesional colectivo si se comparte como una invitación a pensar, no como una exhibición de certezas.</p></div>
+  <div class="grid">
+    <div class="card"><h4>Compartir una pregunta</h4><p>Presenta una tensión de la práctica y pregunta cómo la viven otros. No necesitas tener una solución cerrada.</p></div>
+    <div class="card"><h4>Compartir una herramienta</h4><p>Ofrece una pauta, una secuencia o una rúbrica que hayas probado, explicando sus condiciones y límites.</p></div>
+    <div class="card"><h4>Compartir un error</h4><p>Analiza una decisión que no produjo el efecto esperado y qué has aprendido. La vulnerabilidad profesional puede abrir diálogo.</p></div>
+    <div class="card"><h4>Construir conocimiento común</h4><p>Contrasta experiencias entre materias, etapas y centros. Busca patrones sin borrar las diferencias de contexto.</p></div>
+  </div>
+  <h3>Propuesta para una conversación pedagógica de 30 minutos</h3>
+  <div class="steps">
+    <div class="step"><div><h4>5 minutos · La situación</h4><p>Una persona presenta una escena anonimizada y una pregunta concreta.</p></div></div>
+    <div class="step"><div><h4>10 minutos · Preguntar antes de aconsejar</h4><p>El grupo pide contexto y aclara qué ocurrió. Evita saltar directamente a soluciones.</p></div></div>
+    <div class="step"><div><h4>10 minutos · Interpretar y proponer</h4><p>Se aportan distintas lecturas, conceptos y alternativas. Se distinguen hechos de hipótesis.</p></div></div>
+    <div class="step"><div><h4>5 minutos · Aprendizaje transferible</h4><p>Se recoge una idea útil, una pregunta abierta y una posible prueba para la práctica.</p></div></div>
+  </div>
+  <h3>Cómo escribir para otros sin hablar en nombre de todos</h3>
+  <ul>
+    <li>Utiliza la primera persona cuando relates tu experiencia: «En mi grupo observé…».</li>
+    <li>Evita generalizaciones: «El alumnado siempre…», «Los docentes nunca…».</li>
+    <li>Explica el contexto y reconoce los recursos disponibles.</li>
+    <li>Separa el análisis personal de las afirmaciones que requieren evidencia externa.</li>
+    <li>Invita a adaptar y discutir, no a copiar sin reflexión.</li>
+    <li>Reconoce el trabajo colectivo y pide permiso antes de atribuir ideas o experiencias a compañeros.</li>
+  </ul>
+  <div class="soft"><strong>Una voz posible para el proyecto:</strong> cercana, reflexiva, honesta y comprometida. No escribir desde la posición de quien ya ha encontrado todas las respuestas, sino desde la de un docente que estudia, prueba, se equivoca, revisa y comparte lo que va aprendiendo.</div>
+</section>
+
+<section class="view" id="lecturas">
+  <div class="intro"><div class="eyebrow">Biblioteca inicial</div><h2>Lecturas para fundamentar la práctica</h2><p class="lead">Una biblioteca organizada por preguntas. No hace falta leerlo todo ni asumir cada planteamiento: cada autor ofrece herramientas y también merece una lectura crítica.</p></div>
+  <h3>Pedagogía crítica y educación popular</h3>
+  <div class="book"><div class="book-num">01</div><div><h4>Pedagogía del oprimido — Paulo Freire</h4><p>Diálogo, educación problematizadora, concientización y praxis. Punto de partida recomendado.</p></div></div>
+  <div class="book"><div class="book-num">02</div><div><h4>La educación como práctica de la libertad — Paulo Freire</h4><p>Educación, democracia, participación y lectura crítica de la realidad.</p></div></div>
+  <div class="book"><div class="book-num">03</div><div><h4>Pedagogía de la esperanza — Paulo Freire</h4><p>Relectura de su pensamiento, esperanza crítica y compromiso educativo.</p></div></div>
+  <div class="book"><div class="book-num">04</div><div><h4>Cartas a quien pretende enseñar — Paulo Freire</h4><p>Responsabilidad, ética, compromiso y relación pedagógica.</p></div></div>
+  <h3 style="margin-top:30px">Pedagogía crítica, poder y profesorado</h3>
+  <div class="book"><div class="book-num">05</div><div><h4>Los profesores como intelectuales — Henry A. Giroux</h4><p>El papel intelectual, cultural y democrático del profesorado.</p></div></div>
+  <div class="book"><div class="book-num">06</div><div><h4>Teoría y resistencia en educación — Henry A. Giroux</h4><p>Reproducción, resistencia, cultura escolar y posibilidades de transformación.</p></div></div>
+  <div class="book"><div class="book-num">07</div><div><h4>La vida en las escuelas — Peter McLaren</h4><p>Una introducción amplia a la pedagogía crítica y al análisis de la vida escolar.</p></div></div>
+  <div class="book"><div class="book-num">08</div><div><h4>La enseñanza contra el capitalismo global y el nuevo imperialismo — Peter McLaren y Ramin Farahmandpur</h4><p>Una lectura explícitamente marxista de la pedagogía crítica y la globalización capitalista.</p></div></div>
+  <div class="book"><div class="book-num">09</div><div><h4>Enseñar a transgredir — bell hooks</h4><p>Educación como práctica de libertad, voz, participación y transformación.</p></div></div>
+  <h3 style="margin-top:30px">Escuela, currículo y desigualdad</h3>
+  <div class="book"><div class="book-num">10</div><div><h4>Educación y lucha de clases — Aníbal Ponce</h4><p>Una interpretación marxista de la historia de la educación y sus relaciones sociales.</p></div></div>
+  <div class="book"><div class="book-num">11</div><div><h4>La reproducción — Pierre Bourdieu y Jean-Claude Passeron</h4><p>Capital cultural, legitimación y reproducción de desigualdades. Conviene leerlo junto a críticas y desarrollos posteriores.</p></div></div>
+  <div class="book"><div class="book-num">12</div><div><h4>Ideología y currículo — Michael W. Apple</h4><p>Conocimiento escolar, selección curricular, poder y desigualdad.</p></div></div>
+  <h3 style="margin-top:30px">Para pensar y revisar la práctica</h3>
+  <div class="book"><div class="book-num">13</div><div><h4>Teoría crítica de la enseñanza — Wilfred Carr y Stephen Kemmis</h4><p>Investigación-acción, reflexión sobre la práctica y transformación educativa.</p></div></div>
+  <div class="book"><div class="book-num">14</div><div><h4>La alternativa pedagógica — Antonio Gramsci</h4><p>Textos para pensar cultura, educación, formación e intervención social.</p></div></div>
+  <div class="callout"><strong>Orden de inicio recomendado:</strong> Freire, <em>Pedagogía del oprimido</em>; Freire, <em>Cartas a quien pretende enseñar</em>; Giroux, <em>Los profesores como intelectuales</em>; McLaren, <em>La vida en las escuelas</em>; Apple, <em>Ideología y currículo</em>. Lee cada obra acompañándola de una pregunta sobre tu propia práctica.</div>
+</section>
+
+<section class="view" id="herramientas">
+  <div class="intro"><div class="eyebrow">Consulta rápida</div><h2>Herramientas para volver a la práctica</h2><p class="lead">Preguntas breves para preparar una actividad, revisar una situación o conversar con otros docentes.</p></div>
+  <h3>Antes de diseñar una actividad</h3>
+  <div class="card"><ul class="checklist"><li><input type="checkbox"> ¿Qué aprendizaje curricular quiero que el alumnado alcance?</li><li><input type="checkbox"> ¿Qué pregunta o situación puede darle sentido?</li><li><input type="checkbox"> ¿Qué conocimientos explícitos debo enseñar?</li><li><input type="checkbox"> ¿Qué decisiones auténticas puede tomar el alumnado?</li><li><input type="checkbox"> ¿Qué barreras de acceso o participación debo anticipar?</li><li><input type="checkbox"> ¿Cómo observaré tanto el aprendizaje individual como el proceso colectivo?</li><li><input type="checkbox"> ¿Qué reflexión final permitirá revisar lo aprendido?</li></ul></div>
+  <h3>Cuando algo no funciona</h3>
+  <div class="card"><ul class="checklist"><li><input type="checkbox"> ¿El objetivo estaba claro y era alcanzable?</li><li><input type="checkbox"> ¿Había conocimientos previos suficientes?</li><li><input type="checkbox"> ¿Las instrucciones y los recursos eran adecuados?</li><li><input type="checkbox"> ¿Qué condiciones materiales, relacionales o emocionales pudieron influir?</li><li><input type="checkbox"> ¿He escuchado las perspectivas del alumnado?</li><li><input type="checkbox"> ¿Qué cambio pequeño puedo probar y cómo evaluaré su efecto?</li></ul></div>
+  <h3>Cuando aparece un debate social o político</h3>
+  <div class="card"><ul class="checklist"><li><input type="checkbox"> ¿Está relacionado con el objetivo de aprendizaje y la materia?</li><li><input type="checkbox"> ¿He diferenciado hechos, opiniones, interpretaciones y valores?</li><li><input type="checkbox"> ¿Las fuentes son fiables y las perspectivas están contextualizadas?</li><li><input type="checkbox"> ¿Puede el alumnado discrepar respetuosamente?</li><li><input type="checkbox"> ¿Estoy evitando convertir mi autoridad en presión ideológica?</li><li><input type="checkbox"> ¿He protegido la dignidad de quienes participan?</li></ul></div>
+  <h3>Glosario esencial</h3>
+  <div class="grid">
+    <div class="card"><h4>Concientización</h4><p>Proceso de lectura crítica de la realidad que permite comprender relaciones y actuar con mayor autonomía.</p></div>
+    <div class="card"><h4>Problematización</h4><p>Transformar situaciones aparentemente obvias en preguntas que requieren investigación y reflexión.</p></div>
+    <div class="card"><h4>Praxis</h4><p>Relación continua entre reflexión y acción: actuar, analizar los efectos y revisar la intervención.</p></div>
+    <div class="card"><h4>Currículo oculto</h4><p>Aprendizajes y normas implícitas que se transmiten mediante rutinas, relaciones, expectativas y organización escolar.</p></div>
+    <div class="card"><h4>Reproducción</h4><p>Procesos por los que la escuela puede contribuir a mantener desigualdades sociales y culturales.</p></div>
+    <div class="card"><h4>Resistencia</h4><p>Prácticas y respuestas que cuestionan relaciones de poder; deben analizarse en su contexto y no idealizarse.</p></div>
+    <div class="card"><h4>Andamiaje</h4><p>Apoyos temporales que permiten realizar tareas que todavía no se podrían resolver de manera autónoma.</p></div>
+    <div class="card"><h4>Evaluación formativa</h4><p>Obtención y uso de evidencias para orientar el aprendizaje y ajustar la enseñanza.</p></div>
+  </div>
+  <div class="footer"><strong>La escuela desde abajo · Formación crítica</strong><br>Guía de consulta en desarrollo. Revisa las fuentes, adapta las propuestas al contexto y contrasta las orientaciones con la normativa y los documentos oficiales vigentes.</div>
+</section>
+</div>
+</main>
+</div>
+<script>
+(function(){
+const views=[].slice.call(document.querySelectorAll('.view'));
+const nav=[].slice.call(document.querySelectorAll('[data-view]'));
+const crumb=document.getElementById('crumb');
+const sidebar=document.getElementById('sidebar');
+function show(id){
+  views.forEach(function(v){v.classList.toggle('active',v.id===id)});
+  nav.forEach(function(b){b.classList.toggle('active',b.dataset.view===id)});
+  const active=nav.find(function(b){return b.dataset.view===id});
+  crumb.textContent='La escuela desde abajo / '+(active?active.textContent.trim():'Consulta');
+  sidebar.classList.remove('open');
+  document.getElementById('results').classList.remove('show');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+nav.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.view)})});
+document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.open)})});
+document.getElementById('menuBtn').addEventListener('click',function(){sidebar.classList.toggle('open')});
+document.getElementById('printBtn').addEventListener('click',function(){window.print()});
+const search=document.getElementById('search'), results=document.getElementById('results');
+const searchable=views.map(function(v){return {id:v.id,title:(nav.find(function(b){return b.dataset.view===v.id})||{}).textContent||v.id,text:v.innerText}});
+search.addEventListener('input',function(){
+  const q=search.value.trim().toLocaleLowerCase('es');
+  results.innerHTML='';
+  if(!q){results.classList.remove('show');return}
+  const matches=searchable.filter(function(x){return (x.title+' '+x.text).toLocaleLowerCase('es').includes(q)}).slice(0,8);
+  if(!matches.length){results.innerHTML='<div style="padding:12px;font-size:12px;color:#66736b">No se han encontrado coincidencias.</div>'}
+  matches.forEach(function(m){const b=document.createElement('button');b.textContent=m.title+' — '+m.text.replace(/\s+/g,' ').slice(0,105)+'…';b.addEventListener('click',function(){show(m.id);search.value=''});results.appendChild(b)});
+  results.classList.add('show');
+});
+document.addEventListener('click',function(e){if(!e.target.closest('.search-wrap'))results.classList.remove('show')});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');sidebar.classList.remove('open')}});
+})();
+</script>
+</body>
+</html>
