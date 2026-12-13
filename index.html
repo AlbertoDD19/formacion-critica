@@ -79,6 +79,28 @@ table{background:#faf3e5}
 .identity-axes{display:flex;flex-wrap:wrap;gap:7px}
 .identity-axes span{background:#a51f24;color:#fff3df;padding:6px 9px;font-size:10px;font-weight:900;letter-spacing:.06em}
 
+
+.author-toolbar{display:grid;grid-template-columns:auto minmax(180px,1fr) auto minmax(180px,1fr) auto;gap:10px;align-items:center;margin:24px 0;padding:16px;background:#211b18;color:#fff3df;border-left:7px solid #e2a62b}
+.author-toolbar label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em}
+.author-toolbar input,.author-toolbar select{min-width:0;width:100%;padding:10px;border:1px solid #c8b69b;background:#faf3e5;color:#201b18;border-radius:0}
+.author-toolbar span{font-size:12px;font-weight:800;color:#e2a62b;white-space:nowrap}
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:20px 0}
+.author-card{background:#faf3e5;border:1px solid #c8b69b;border-top:8px solid #a51f24;padding:21px;box-shadow:4px 4px 0 rgba(32,27,24,.12);break-inside:avoid}
+.author-top{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid #c8b69b;padding-bottom:10px}
+.author-index{font:900 24px "Arial Black",Impact,sans-serif;color:#a51f24}
+.author-axis{font-size:9px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;color:#66594f;text-align:right}
+.author-card h3{font-size:25px;margin:13px 0 16px}
+.author-field{margin:13px 0}
+.author-field h4{font-size:11px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 4px;color:#a51f24}
+.author-field p{font-size:13px;line-height:1.55;margin:0;color:#332b25}
+.author-practice{background:#ead8bd;padding:12px;border-left:4px solid #e2a62b}
+.author-question{border-left:4px solid #a51f24;padding-left:12px}
+.author-caution{border-top:1px dashed #c8b69b;padding-top:10px}
+.author-card[hidden]{display:none}
+@media(max-width:850px){.author-grid{grid-template-columns:1fr}.author-toolbar{grid-template-columns:1fr 1fr}.author-toolbar label{align-self:end}}
+@media(max-width:500px){.author-toolbar{grid-template-columns:1fr}.author-toolbar label{margin-top:5px}}
+@media print{.author-toolbar{display:none}.author-grid{display:block}.author-card{margin-bottom:18px}}
+
 </style>
 </head>
 <body>
@@ -101,6 +123,7 @@ table{background:#faf3e5}
   <div class="nav-label">Para seguir pensando</div>
   <nav class="nav">
     <button data-view="lecturas"><span class="ico">▧</span>Biblioteca de lecturas</button>
+    <button data-view="fichas"><span class="ico">▤</span>Fichas de autores</button>
     <button data-view="herramientas"><span class="ico">＋</span>Herramientas de consulta</button>
   </nav>
   <div class="side-note">Una guía de consulta, no un recetario. Las propuestas deben adaptarse al grupo, al contexto, al currículo y a la reflexión profesional.</div>
@@ -522,6 +545,333 @@ table{background:#faf3e5}
   <div class="warning"><strong>Nota editorial:</strong> la bibliografía se ampliará y revisará. Se distinguirán obras introductorias, textos académicos, ensayos políticos, materiales didácticos y recursos de consulta. No se presentarán como equivalentes ni se recomendará una obra sin explicar para qué pregunta puede servir.</div>
 </section>
 
+
+<section class="view" id="fichas">
+ <div class="intro"><div class="eyebrow">Biblioteca de formación · Dossier de autores</div><h2>Fichas para estudiar y llevar a la práctica</h2><p class="lead">No son estampas de autoridad ni recetas. Cada ficha sitúa una obra, explica sus conceptos y propone preguntas para contrastar sus ideas con la realidad del aula.</p></div>
+ <div class="callout"><strong>Cómo trabajar cada ficha.</strong> Lee primero el contexto y las ideas centrales; después consulta una obra original o un estudio académico. Elige una propuesta de práctica, adáptala a tu materia y grupo, recoge evidencias y vuelve a las preguntas. Las síntesis son orientativas: no sustituyen la lectura de las fuentes.</div>
+ <div class="author-toolbar"><label for="authorSearch">Buscar autor o concepto</label><input id="authorSearch" type="search" placeholder="Ej. hegemonía, coeducación, currículo..." /><label for="authorAxis">Filtrar por tradición</label><select id="authorAxis"><option value="">Todas las tradiciones</option><option>Pedagogía crítica y educación popular</option><option>Marxismo, clase y movimiento obrero</option><option>Feminismos, coeducación y pedagogías queer</option><option>Antifascismo, memoria y democracia</option><option>Antirracismo e interculturalidad crítica</option><option>Ecofeminismo y educación ecosocial</option><option>Inclusión, discapacidad y accesibilidad</option><option>Democracia, convivencia y educación para la paz</option></select><span id="authorCount" aria-live="polite">29 fichas</span></div>
+ <div class="author-grid" id="authorGrid"><article class="author-card" data-axis="Pedagogía crítica y educación popular">
+<div class="author-top"><span class="author-index">01</span><span class="author-axis">Pedagogía crítica y educación popular</span></div>
+<h3>Paulo Freire</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Educador brasileño cuya obra nace de la alfabetización popular y de la lucha contra la desigualdad. Entiende la educación como práctica histórica y política, nunca neutral.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Critica la educación bancaria, en la que el alumnado recibe contenidos sin intervenir en su construcción. Propone diálogo, problematización, lectura crítica del mundo, concientización y praxis: reflexión y acción inseparables.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>La enseñanza parte de preguntas relevantes y del conocimiento riguroso; docente y estudiantes investigan el mundo sin fingir que ocupan posiciones idénticas. El diálogo no elimina la responsabilidad de enseñar.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Pedagogía del oprimido; La educación como práctica de la libertad; Cartas a quien pretende enseñar; Pedagogía de la autonomía.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>En cualquier materia, abrir una unidad con un problema real, recoger qué sabe el grupo, enseñar conceptos y herramientas para analizarlo y volver a la pregunta inicial con evidencias.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué realidad ayuda a comprender este contenido? ¿El diálogo está produciendo conocimiento o solo intercambio de opiniones?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No reducir a Freire a la idea de que todo vale o de que el docente debe renunciar a enseñar. El diálogo exige estudio, preparación, autoridad responsable y rigor.</p></div>
+</article>
+<article class="author-card" data-axis="Pedagogía crítica y educación popular">
+<div class="author-top"><span class="author-index">02</span><span class="author-axis">Pedagogía crítica y educación popular</span></div>
+<h3>Henry A. Giroux</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pedagogo estadounidense que desarrolla la pedagogía crítica atendiendo a cultura, democracia, poder y neoliberalismo. Sitúa a docentes y escuelas dentro de disputas sociales más amplias.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Defiende al profesorado como intelectual transformativo, no como ejecutor técnico de instrucciones. La escuela puede reproducir desigualdades, pero también abrir espacios de crítica, participación y democracia.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>El profesorado interpreta el currículo, selecciona materiales, contextualiza saberes y crea condiciones para que el alumnado lea críticamente los mensajes culturales.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Los profesores como intelectuales; Teoría y resistencia en educación; La escuela y la lucha por la ciudadanía.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Analizar quién produce un material, qué voces representa y qué queda fuera; justificar decisiones curriculares y crear debates basados en fuentes contrastadas.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué decisiones pedagógicas estoy tomando como intelectual y cuáles estoy delegando sin reflexión?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Evitar convertir la idea de resistencia en una celebración automática de cualquier oposición: hay que estudiar sus efectos, contexto y relaciones de poder.</p></div>
+</article>
+<article class="author-card" data-axis="Pedagogía crítica y educación popular">
+<div class="author-top"><span class="author-index">03</span><span class="author-axis">Pedagogía crítica y educación popular</span></div>
+<h3>Peter McLaren</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pedagogo canadiense vinculado a la pedagogía crítica y a la tradición marxista. Estudia cómo cultura, ideología, clase y relaciones de poder atraviesan la vida cotidiana escolar.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Analiza la escuela como espacio de reproducción y también de contradicción. Su trabajo conecta currículo, identidad, rituales escolares, desigualdad y posibilidades de transformación colectiva.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Invita a observar las normas y rutinas que parecen neutrales: quién habla, qué conocimientos se legitiman, cómo se distribuye la autoridad y qué experiencias se consideran válidas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>La vida en las escuelas; La pedagogía crítica y la cultura depredadora; Critical Pedagogy and Predatory Culture.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Realizar una etnografía breve de una rutina escolar: registrar interacciones, normas implícitas y distribución de la palabra; después contrastar interpretaciones con el grupo docente.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué relaciones sociales se reproducen en una actividad aparentemente ordinaria?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Su lenguaje teórico puede resultar denso y algunas formulaciones pertenecen a debates históricos concretos. Conviene acompañarlo de estudios empíricos y análisis de contexto.</p></div>
+</article>
+<article class="author-card" data-axis="Pedagogía crítica y educación popular">
+<div class="author-top"><span class="author-index">04</span><span class="author-axis">Pedagogía crítica y educación popular</span></div>
+<h3>Michael W. Apple</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Sociólogo de la educación estadounidense centrado en las relaciones entre conocimiento, poder, política educativa y desigualdad.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Estudia quién decide qué conocimiento entra en el currículo, cómo se presenta como legítimo y cómo las reformas educativas pueden responder a intereses sociales y económicos. Desarrolla el análisis del currículo oculto.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>La selección de contenidos y materiales nunca es una operación puramente técnica. Analizar programas, libros, evaluación y políticas permite comprender qué saberes se priorizan y cuáles se silencian.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Ideología y currículo; Educación y poder; Política cultural y educación.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Comparar dos fuentes sobre un mismo tema, revisar representación y ausencias, y justificar la selección curricular atendiendo a conocimiento, evidencia y pluralidad.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué conocimientos considero imprescindibles y qué criterios justifican esa decisión?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No concluir que todo contenido es mera ideología ni sustituir el estudio disciplinar por sospecha general. Su crítica requiere análisis concreto.</p></div>
+</article>
+<article class="author-card" data-axis="Marxismo, clase y movimiento obrero">
+<div class="author-top"><span class="author-index">05</span><span class="author-axis">Marxismo, clase y movimiento obrero</span></div>
+<h3>Antonio Gramsci</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pensador y dirigente político italiano. Sus reflexiones educativas aparecen ligadas a la hegemonía, la cultura, los intelectuales y la formación de capacidades para intervenir en la vida colectiva.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>La hegemonía explica cómo una visión del mundo llega a parecer sentido común. La educación no se limita a la escuela: atraviesa instituciones y relaciones sociales. Defiende una formación exigente que no reserve el conocimiento elaborado a las élites.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Enseñar a analizar cómo se construye el sentido común, contrastarlo con historia y evidencia, y garantizar acceso de todo el alumnado a conocimientos complejos.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Cuadernos de la cárcel; La alternativa pedagógica; Cartas desde la cárcel.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Elegir una afirmación que circula como obvia, rastrear su origen, contrastarla con datos y perspectivas históricas y distinguir experiencia, opinión y explicación.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué ideas se presentan como naturales? ¿Quién tiene acceso al conocimiento que permite discutirlas?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Gramsci no escribió un manual didáctico sistemático. Sus conceptos deben situarse históricamente y no trasladarse mecánicamente al aula actual.</p></div>
+</article>
+<article class="author-card" data-axis="Marxismo, clase y movimiento obrero">
+<div class="author-top"><span class="author-index">06</span><span class="author-axis">Marxismo, clase y movimiento obrero</span></div>
+<h3>Aníbal Ponce</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Ensayista y educador argentino que interpreta históricamente la educación desde las transformaciones de las sociedades y sus relaciones de clase.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Explica cómo las formas educativas se relacionan con la organización económica, la división social y los intereses dominantes. Su obra ayuda a preguntar para quién se organiza la educación y qué función social cumple.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Relacionar la historia de la escuela con el acceso desigual al conocimiento, la formación para el trabajo y las oportunidades educativas, evitando explicaciones individualistas de la desigualdad.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Educación y lucha de clases; Humanismo burgués y humanismo proletario.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Investigar la evolución histórica de la escolarización y debatir qué derechos educativos se ampliaron, qué barreras persisten y qué evidencias permiten sostenerlo.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué condiciones sociales influyen en las oportunidades de aprender?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Es una obra situada en el marxismo de su época. Conviene leerla críticamente junto a investigaciones posteriores sobre género, colonialismo, raza y diversidad.</p></div>
+</article>
+<article class="author-card" data-axis="Marxismo, clase y movimiento obrero">
+<div class="author-top"><span class="author-index">07</span><span class="author-axis">Marxismo, clase y movimiento obrero</span></div>
+<h3>Samuel Bowles y Herbert Gintis</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Economistas estadounidenses que estudiaron la relación entre sistema educativo, estructura económica y desigualdad social.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Su tesis de la correspondencia analiza semejanzas entre las relaciones de autoridad y organización del trabajo y determinadas estructuras escolares. Examina cómo la escuela puede contribuir a reproducir jerarquías.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Permite analizar críticamente la organización del tiempo, la obediencia, la evaluación y la división de tareas, preguntando qué capacidades promueve la escuela y para qué mundo social.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Schooling in Capitalist America; Schooling in Capitalist America Revisited (trabajos posteriores de los autores).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Comparar una organización escolar concreta con distintos modelos de organización del trabajo, sin asumir que toda semejanza implica causalidad.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué formas de cooperación, autonomía y autoridad fomenta nuestra organización del aula?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>La tesis ha recibido críticas y revisiones. No debe presentarse como explicación total de la escuela ni ignorar cambios históricos y diferencias entre centros.</p></div>
+</article>
+<article class="author-card" data-axis="Marxismo, clase y movimiento obrero">
+<div class="author-top"><span class="author-index">08</span><span class="author-axis">Marxismo, clase y movimiento obrero</span></div>
+<h3>Pierre Bourdieu y Jean-Claude Passeron</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Sociólogos franceses que investigaron la reproducción de las desigualdades culturales y educativas, especialmente a través de la escuela y la universidad.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Desarrollan conceptos como capital cultural, habitus, arbitrariedad cultural y violencia simbólica para explicar cómo ciertas formas de expresión y conocimiento se reconocen como legítimas y se convierten en ventaja escolar.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Ayudan a revisar la idea de mérito aislado y a enseñar explícitamente códigos académicos, vocabulario y procedimientos que a menudo se presuponen conocidos.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>La reproducción; Los herederos: los estudiantes y la cultura.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Identificar qué conocimientos previos se dan por supuestos en una tarea y ofrecer enseñanza explícita, ejemplos, apoyos y criterios transparentes.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Estoy evaluando el aprendizaje o también familiaridades culturales que nunca he enseñado?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No convertir la reproducción en destino inevitable. La escuela también puede ampliar derechos y capacidades; las teorías deben contrastarse con estudios actuales.</p></div>
+</article>
+<article class="author-card" data-axis="Feminismos, coeducación y pedagogías queer">
+<div class="author-top"><span class="author-index">09</span><span class="author-axis">Feminismos, coeducación y pedagogías queer</span></div>
+<h3>bell hooks</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Escritora, docente y pensadora feminista estadounidense. Su obra conecta raza, género, clase, cultura y experiencia educativa, desde una pedagogía comprometida con la libertad.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Propone una pedagogía comprometida que implica presencia, participación, cuidado intelectual y cuestionamiento de jerarquías. El aula puede ser un espacio donde distintas experiencias se escuchan sin renunciar al estudio riguroso.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Diseñar clases donde la participación sea significativa, reconocer cómo se cruzan desigualdades y revisar quién se siente autorizado a hablar. La experiencia importa, pero no sustituye al análisis.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Enseñar a transgredir; Enseñar pensamiento crítico; Enseñar comunidad.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Combinar lectura exigente con diálogo estructurado; ofrecer distintas vías de participación y analizar cómo género, clase y racialización influyen en la experiencia escolar.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Quién se siente escuchado y quién debe hacer un esfuerzo extra para participar?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No reducir su propuesta a una técnica de participación o a compartir experiencias personales. La pedagogía comprometida exige preparación, límites y responsabilidad.</p></div>
+</article>
+<article class="author-card" data-axis="Feminismos, coeducación y pedagogías queer">
+<div class="author-top"><span class="author-index">10</span><span class="author-axis">Feminismos, coeducación y pedagogías queer</span></div>
+<h3>Claudia Korol</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Educadora popular y feminista argentina vinculada a procesos colectivos de formación, movimientos sociales y pedagogías emancipadoras.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Articula educación popular y feminismo desde el cuerpo, la experiencia colectiva, la organización y la crítica de las relaciones patriarcales. Da valor a la producción colectiva de saberes.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Permite revisar cómo se distribuyen tareas, autoridad, palabra y reconocimiento, y cómo el aprendizaje puede conectarse con prácticas de solidaridad y organización democrática.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Hacia una pedagogía feminista (comp.); textos y materiales de educación popular feminista.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Revisar el reparto de roles en trabajos cooperativos, incorporar genealogías diversas en los contenidos y construir acuerdos de convivencia con participación real.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué relaciones de género reproduce la organización cotidiana de mi clase?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Sus experiencias proceden de contextos concretos de educación popular y movimientos sociales. Adaptarlas exige atender a edad, contexto y finalidad curricular.</p></div>
+</article>
+<article class="author-card" data-axis="Feminismos, coeducación y pedagogías queer">
+<div class="author-top"><span class="author-index">11</span><span class="author-axis">Feminismos, coeducación y pedagogías queer</span></div>
+<h3>Sandra Acker</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Socióloga de la educación que estudia las relaciones entre género, trabajo docente e instituciones educativas.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Analiza cómo las organizaciones escolares y las profesiones educativas están atravesadas por relaciones de género: división del trabajo, expectativas, autoridad, carrera profesional y reconocimiento.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Ayuda a mirar más allá de los contenidos: también el centro, sus cargos, tareas, expectativas y formas de autoridad producen experiencias diferenciadas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Género y educación; Gendered Education: Sociological Reflections on Women, Teaching, and Feminism.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Observar quién asume tareas de cuidado, coordinación y disciplina; revisar expectativas distintas ante comportamientos similares y analizar datos del centro con prudencia.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué tareas y expectativas se distribuyen de forma desigual en la vida escolar?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Sus análisis se sitúan en debates sociológicos y contextos determinados. No se deben generalizar resultados sin comprobar el contexto local.</p></div>
+</article>
+<article class="author-card" data-axis="Feminismos, coeducación y pedagogías queer">
+<div class="author-top"><span class="author-index">12</span><span class="author-axis">Feminismos, coeducación y pedagogías queer</span></div>
+<h3>Marina Subirats</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Socióloga española referente en el estudio de la coeducación y de la persistencia de desigualdades de género en la escuela.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Investiga el sexismo en materiales, espacios, expectativas y socialización. Defiende una coeducación que no se limite a escolarizar conjuntamente, sino que transforme prácticas y relaciones.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Revisar el currículo explícito y oculto: referentes, ejemplos, lenguaje, ocupación de espacios, expectativas académicas y reparto de la atención docente.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Coeducación, apuesta por la libertad; Rosa y azul: la transmisión de los géneros en la escuela.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Auditar una unidad didáctica y una semana de clase: contar referentes, observar turnos de palabra y revisar si se atribuyen capacidades distintas según género.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿La igualdad está presente en las relaciones y en el conocimiento que enseñamos?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>La coeducación no se agota en equilibrar cifras o añadir referentes. Requiere analizar estructuras y evaluar cambios reales.</p></div>
+</article>
+<article class="author-card" data-axis="Feminismos, coeducación y pedagogías queer">
+<div class="author-top"><span class="author-index">13</span><span class="author-axis">Feminismos, coeducación y pedagogías queer</span></div>
+<h3>Mercedes Sánchez Sáinz</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pedagoga española que trabaja sobre diversidad sexual y de género, educación inclusiva y pedagogías queer.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Cuestiona la norma que presenta una única forma legítima de género, cuerpo, familia o deseo. Invita a revisar cómo la escuela produce normalidad y exclusión mediante lenguaje, rutinas y materiales.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Promueve entornos donde la diversidad no se trate como excepción y donde el profesorado no presuponga identidades, familias o trayectorias homogéneas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Pedagogías queer. ¿Nos arriesgamos a hacer otra educación?; obras sobre diversidad y escuela.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Revisar formularios, ejemplos, lecturas y comunicaciones para no dar por supuesta una única estructura familiar o expresión de género; intervenir ante burlas y exclusiones.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué damos por normal sin preguntarnos a quién deja fuera?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Aplicar estas ideas requiere respeto, privacidad y adecuación a la edad. No se debe pedir al alumnado que revele o explique aspectos personales.</p></div>
+</article>
+<article class="author-card" data-axis="Antifascismo, memoria y democracia">
+<div class="author-top"><span class="author-index">14</span><span class="author-axis">Antifascismo, memoria y democracia</span></div>
+<h3>Enrique Javier Díez Gutiérrez</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pedagogo e investigador español que estudia políticas educativas, memoria democrática, neoliberalismo y discursos de extrema derecha.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Defiende una educación antifascista basada en conocimiento histórico, derechos humanos, democracia y análisis crítico de los discursos de odio. La memoria se trabaja con fuentes, contexto y rigor.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Enseñar a identificar autoritarismo, deshumanización, propaganda y negacionismo, sin sustituir el análisis histórico por consignas ni convertir al alumnado en objeto de señalamiento.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Pedagogía antifascista; La asignatura pendiente; La historia silenciada (con otros autores).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Analizar fuentes históricas y discursos públicos, contextualizar sus condiciones de producción y contrastar afirmaciones con documentación fiable.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué herramientas de análisis necesita el alumnado para reconocer la deshumanización y defender la convivencia democrática?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>La educación antifascista no debe convertirse en etiquetar personas. Se estudian ideas, procesos y evidencias, protegiendo la dignidad y el pensamiento autónomo.</p></div>
+</article>
+<article class="author-card" data-axis="Antifascismo, memoria y democracia">
+<div class="author-top"><span class="author-index">15</span><span class="author-axis">Antifascismo, memoria y democracia</span></div>
+<h3>Juan Rodríguez González</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Investigador y coautor de materiales sobre memoria histórica y enseñanza de la historia reciente.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Su trabajo compartido en materiales didácticos de memoria contribuye a pensar cómo llevar al aula procesos históricos silenciados y cómo trabajar con testimonios y documentación.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>La memoria democrática se enseña con contextualización, fuentes diversas, contraste y atención a las consecuencias humanas y políticas de los procesos históricos.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>La historia silenciada (con Enrique Javier Díez Gutiérrez y colaboradores).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Construir una secuencia de investigación documental con fuentes primarias y secundarias, distinguiendo memoria, testimonio, interpretación historiográfica y evidencia.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué voces y documentos faltan en el relato que estamos estudiando?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Al trabajar memoria y violencia histórica, hay que evitar la exposición morbosa y respetar la sensibilidad del alumnado. El rigor histórico es irrenunciable.</p></div>
+</article>
+<article class="author-card" data-axis="Antirracismo e interculturalidad crítica">
+<div class="author-top"><span class="author-index">16</span><span class="author-axis">Antirracismo e interculturalidad crítica</span></div>
+<h3>Gloria Ladson-Billings</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pedagoga estadounidense conocida por desarrollar el concepto de enseñanza culturalmente relevante a partir de investigaciones con docentes y comunidades afroamericanas.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Plantea que la enseñanza debe sostener el éxito académico, la competencia cultural y la conciencia crítica. No se trata de rebajar expectativas, sino de conectar aprendizaje exigente con contextos y saberes del alumnado.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Combinar altas expectativas, conocimiento disciplinar, reconocimiento cultural y análisis de desigualdades. Evitar que la cultura se convierta en una etiqueta fija para cada estudiante.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>The Dreamkeepers; trabajos sobre culturally relevant pedagogy y culturally sustaining pedagogy.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Usar ejemplos y fuentes diversas sin estereotipar; enseñar explícitamente los códigos académicos y conectar conceptos con contextos sociales relevantes.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Reconozco los saberes del alumnado mientras garantizo acceso al conocimiento académico más exigente?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Su investigación nace de contextos estadounidenses específicos. No trasladar categorías raciales o experiencias sin atender a la historia social local.</p></div>
+</article>
+<article class="author-card" data-axis="Antirracismo e interculturalidad crítica">
+<div class="author-top"><span class="author-index">17</span><span class="author-axis">Antirracismo e interculturalidad crítica</span></div>
+<h3>Antonia Darder</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pedagoga y pensadora puertorriqueña-estadounidense que vincula pedagogía crítica, cultura, lengua, colonialismo y justicia social.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Analiza cómo el poder atraviesa el lenguaje, la identidad y la experiencia escolar. Defiende una pedagogía crítica atenta a la cultura y a las condiciones materiales de la enseñanza.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Ayuda a cuestionar jerarquías lingüísticas y culturales, y a reconocer que la inclusión exige más que celebrar diferencias: requiere revisar relaciones de poder y acceso al conocimiento.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Culture and Power in the Classroom; Reinventing Paulo Freire; The Critical Pedagogy Reader (con otros editores).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Examinar qué variedades lingüísticas se consideran legítimas, enseñar registros académicos sin despreciar repertorios del alumnado y contrastar representaciones culturales.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué formas de hablar y conocer reciben reconocimiento en mi aula?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Evitar esencializar culturas o asumir que una persona representa a un colectivo. La mirada crítica debe atender a diferencias internas y contextos.</p></div>
+</article>
+<article class="author-card" data-axis="Antirracismo e interculturalidad crítica">
+<div class="author-top"><span class="author-index">18</span><span class="author-axis">Antirracismo e interculturalidad crítica</span></div>
+<h3>James A. Banks</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Investigador estadounidense referente en educación multicultural y formación docente para sociedades culturalmente diversas.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Propone dimensiones para transformar la educación multicultural: integración de contenidos, construcción del conocimiento, reducción de prejuicios, pedagogía equitativa y cultura escolar empoderadora.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Ofrece un marco para revisar currículo, materiales, expectativas y clima escolar, evitando reducir la diversidad a celebraciones puntuales o semanas temáticas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>An Introduction to Multicultural Education; Multicultural Education: Issues and Perspectives (con otros autores).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Analizar si distintas perspectivas aparecen como parte del conocimiento central y revisar si las prácticas de enseñanza permiten oportunidades equitativas de aprendizaje.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿La diversidad transforma el currículo y la cultura escolar o aparece solo como añadido?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>El marco se originó en el contexto estadounidense. Su aplicación requiere adaptación crítica a la historia, legislación y diversidad del entorno.</p></div>
+</article>
+<article class="author-card" data-axis="Ecofeminismo y educación ecosocial">
+<div class="author-top"><span class="author-index">19</span><span class="author-axis">Ecofeminismo y educación ecosocial</span></div>
+<h3>Yayo Herrero</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Antropóloga, ingeniera y pensadora ecofeminista española. Su trabajo parte de la ecodependencia y la interdependencia que sostienen la vida.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Cuestiona la idea de crecimiento ilimitado en un planeta finito y conecta crisis ecológica, desigualdad, cuidados y organización económica. Sitúa la sostenibilidad de la vida en el centro.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>La educación ecosocial permite relacionar saberes científicos, sociales, económicos y éticos para comprender límites materiales, cuidados y justicia intergeneracional.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Educar para la sostenibilidad de la vida; Los cinco elementos; La vida en el centro (con otras autoras).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Estudiar el ciclo de vida de un producto o servicio: materiales, energía, trabajo, residuos y distribución de impactos, utilizando datos y perspectivas diversas.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué condiciones materiales hacen posible la vida y quién asume sus costes?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No convertir la educación ecosocial en culpabilización individual. Hay que distinguir decisiones personales, infraestructuras y responsabilidades políticas y económicas.</p></div>
+</article>
+<article class="author-card" data-axis="Ecofeminismo y educación ecosocial">
+<div class="author-top"><span class="author-index">20</span><span class="author-axis">Ecofeminismo y educación ecosocial</span></div>
+<h3>Fernando Cembranos</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Psicólogo social y educador vinculado a la ecología social, la participación y el análisis de los modelos de producción y consumo.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Su trabajo cuestiona el imaginario de progreso ilimitado y ayuda a examinar cómo materiales educativos y prácticas sociales normalizan el deterioro ecológico.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Aporta herramientas para analizar la dimensión cultural de la crisis ecológica y diseñar procesos colectivos de aprendizaje y participación.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Educación y ecología. El currículum oculto antiecológico de los libros de texto (con Yayo Herrero y Marta Pascual); trabajos sobre ecología social.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Auditar un tema de libro de texto: qué idea de naturaleza, energía, economía y bienestar transmite; contrastarlo con datos y fuentes científicas.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué supuestos sobre progreso y consumo transmite el material que utilizo?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No atribuir a cada recurso escolar una intención única. Analizar contenidos concretos y contrastar con evidencia científica actual.</p></div>
+</article>
+<article class="author-card" data-axis="Ecofeminismo y educación ecosocial">
+<div class="author-top"><span class="author-index">21</span><span class="author-axis">Ecofeminismo y educación ecosocial</span></div>
+<h3>Marta Pascual</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Educadora y activista vinculada a la educación ambiental, el ecofeminismo y los movimientos por la sostenibilidad.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Contribuye a una mirada ecosocial que relaciona límites ecológicos, vida cotidiana, cuidados, consumo y justicia social.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Ayuda a convertir la sostenibilidad en una cuestión transversal de conocimiento y organización colectiva, no en una lista de gestos individuales.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Cambiar las gafas para mirar el mundo (coord.); Educación y ecología. El currículum oculto antiecológico de los libros de texto (con otros autores).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Investigar el impacto ambiental y social de un hábito o servicio cercano, identificando también alternativas colectivas e institucionales.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué aspectos del cuidado y de la sostenibilidad quedan invisibles en nuestra explicación?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Las propuestas deben evitar moralizar hábitos familiares y considerar las distintas posibilidades materiales del alumnado.</p></div>
+</article>
+<article class="author-card" data-axis="Inclusión, discapacidad y accesibilidad">
+<div class="author-top"><span class="author-index">22</span><span class="author-axis">Inclusión, discapacidad y accesibilidad</span></div>
+<h3>Tony Booth</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Investigador británico de la educación inclusiva, coautor del Index for Inclusion y de herramientas para revisar culturas, políticas y prácticas escolares.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Entiende la inclusión como un proceso continuo para aumentar la participación y reducir exclusiones. No se limita a ubicar al alumnado en un espacio, sino que transforma la escuela.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Propone revisar barreras en la cultura del centro, sus políticas y prácticas, implicando a toda la comunidad educativa.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Index for Inclusion; Guía para la educación inclusiva (con Mel Ainscow).</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Analizar una actividad desde tres preguntas: quién puede acceder, quién participa y quién aprende; recoger la voz del alumnado y revisar barreras.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué barreras produce la propia organización de la actividad o del centro?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No usar la inclusión como etiqueta ni atribuir todas las barreras a una persona. La responsabilidad también es institucional y colectiva.</p></div>
+</article>
+<article class="author-card" data-axis="Inclusión, discapacidad y accesibilidad">
+<div class="author-top"><span class="author-index">23</span><span class="author-axis">Inclusión, discapacidad y accesibilidad</span></div>
+<h3>Mel Ainscow</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Investigador británico cuya trayectoria se centra en mejora escolar, equidad y desarrollo de sistemas educativos inclusivos.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Defiende que la inclusión requiere identificar y eliminar barreras al aprendizaje y la participación, usando investigación colaborativa y mejora continua.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Invita a que los centros utilicen evidencias, colaboración profesional y participación de la comunidad para transformar prácticas y políticas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Guía para la educación inclusiva; From Them to Us: An International Study of Inclusion in Education.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Elegir una barrera concreta, analizar quién afecta y en qué condiciones, probar un cambio y evaluar si aumentó la participación y el aprendizaje.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué datos necesitamos para saber si una medida está mejorando la inclusión?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>La mejora inclusiva no depende de una técnica aislada. Requiere tiempo, recursos, coordinación y cambios organizativos.</p></div>
+</article>
+<article class="author-card" data-axis="Inclusión, discapacidad y accesibilidad">
+<div class="author-top"><span class="author-index">24</span><span class="author-axis">Inclusión, discapacidad y accesibilidad</span></div>
+<h3>CAST</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Organización educativa que desarrolla el marco del Diseño Universal para el Aprendizaje (DUA), actualizado en sus directrices 3.0.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>El DUA propone anticipar la variabilidad del alumnado y diseñar múltiples medios de implicación, representación y acción y expresión, atendiendo a barreras y sesgos.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Ofrece criterios para planificar desde el inicio opciones de acceso y participación, en lugar de añadir adaptaciones tardías cuando una barrera ya ha aparecido.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Diseño Universal para el Aprendizaje: Directrices versión 3.0.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Presentar información mediante formatos complementarios, ofrecer opciones razonables para demostrar aprendizaje y sostener la implicación con objetivos claros y apoyos graduados.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué barreras puedo anticipar antes de impartir la clase?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>El DUA no sustituye apoyos individualizados, accesibilidad legal ni conocimiento del alumnado. No consiste en ofrecer opciones sin propósito curricular.</p></div>
+</article>
+<article class="author-card" data-axis="Inclusión, discapacidad y accesibilidad">
+<div class="author-top"><span class="author-index">25</span><span class="author-axis">Inclusión, discapacidad y accesibilidad</span></div>
+<h3>Silvia Molina</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Investigadora vinculada a los estudios sobre inclusión educativa, discapacidad y pedagogía crítica.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Su trabajo académico aborda cómo las concepciones de capacidad, diferencia y normalidad influyen en las prácticas escolares y en las posibilidades reales de participación.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Invita a cuestionar enfoques centrados exclusivamente en el déficit individual y a estudiar las barreras sociales, institucionales y pedagógicas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Trabajos sobre inclusión educativa y pedagogía crítica; publicaciones académicas sobre discapacidad y educación.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Revisar una tarea que excluye a parte del grupo y distinguir qué exigencia es esencial para el aprendizaje y qué dificultad procede del formato o del entorno.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Estoy confundiendo una barrera de diseño con una incapacidad del estudiante?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Consultar el artículo concreto y su marco metodológico antes de atribuirle tesis generales. La ficha debe ampliarse con datos editoriales precisos.</p></div>
+</article>
+<article class="author-card" data-axis="Inclusión, discapacidad y accesibilidad">
+<div class="author-top"><span class="author-index">26</span><span class="author-axis">Inclusión, discapacidad y accesibilidad</span></div>
+<h3>Miranda Christou</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Investigadora en educación vinculada a debates sobre inclusión, pedagogía crítica y construcción social de la diferencia.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Su trabajo compartido sobre inclusión permite analizar cómo las instituciones definen la normalidad y organizan la participación, y cómo esas decisiones pueden producir exclusión.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Aporta una perspectiva crítica para revisar las políticas y prácticas que convierten diferencias en desventajas educativas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Trabajos académicos sobre inclusión educativa y pedagogía crítica, entre ellos publicaciones en coautoría con Silvia Molina.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Examinar reglas, agrupamientos y criterios de evaluación para identificar qué estudiantes quedan sistemáticamente en posiciones periféricas y por qué.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué idea de estudiante «normal» está presuponiendo nuestra práctica?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>Comprobar siempre el texto original y no inferir una teoría completa a partir de una referencia bibliográfica breve.</p></div>
+</article>
+<article class="author-card" data-axis="Democracia, convivencia y educación para la paz">
+<div class="author-top"><span class="author-index">27</span><span class="author-axis">Democracia, convivencia y educación para la paz</span></div>
+<h3>John Dewey</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Filósofo y pedagogo estadounidense que relaciona educación, experiencia, investigación y vida democrática.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>La democracia es una forma de vida asociada, no solo un sistema político. Aprender implica reconstruir la experiencia mediante investigación, comunicación y resolución de problemas compartidos.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Defiende una escuela donde el conocimiento se conecta con la experiencia y donde la participación democrática se aprende practicándola.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Democracia y educación; Experiencia y educación; Cómo pensamos.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Diseñar investigaciones en las que el alumnado formule preguntas, reúna evidencias, pruebe explicaciones y participe en decisiones auténticas sobre el proceso.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿El alumnado experimenta la democracia como práctica o solo la estudia como contenido?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>No confundir aprendizaje por experiencia con improvisación o ausencia de enseñanza explícita. La experiencia necesita orientación y reflexión.</p></div>
+</article>
+<article class="author-card" data-axis="Democracia, convivencia y educación para la paz">
+<div class="author-top"><span class="author-index">28</span><span class="author-axis">Democracia, convivencia y educación para la paz</span></div>
+<h3>Xesús R. Jares</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Pedagogo gallego cuya obra se centra en educación para la paz, derechos humanos, conflicto y convivencia escolar.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Entiende la paz como proceso activo de justicia y transformación de relaciones, no como simple ausencia de conflicto. El conflicto puede ser educativo si se aborda sin violencia y con equidad.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Propone educar en derechos humanos, cooperación, diálogo y tratamiento positivo de conflictos, revisando también las estructuras que los generan.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Educación para la paz. Su teoría y su práctica; Educación y conflicto.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Analizar un conflicto escolar identificando necesidades, relaciones, normas y posibles soluciones; diferenciar desacuerdo, daño y discriminación.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Estamos buscando silenciar el conflicto o comprenderlo y abordarlo justamente?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>La mediación no es adecuada para toda situación, especialmente cuando existe intimidación o desequilibrio de poder. Primero hay que proteger.</p></div>
+</article>
+<article class="author-card" data-axis="Democracia, convivencia y educación para la paz">
+<div class="author-top"><span class="author-index">29</span><span class="author-axis">Democracia, convivencia y educación para la paz</span></div>
+<h3>Michael W. Apple y James A. Beane</h3>
+<div class="author-field"><h4>Contexto y trayectoria</h4><p>Autores y editores vinculados a experiencias de escuelas democráticas y al análisis crítico del currículo y la participación escolar.</p></div>
+<div class="author-field"><h4>Su pensamiento</h4><p>Defienden comunidades educativas donde las personas participan en decisiones significativas y donde el currículo se construye con atención a problemas públicos y diversidad de voces.</p></div>
+<div class="author-field"><h4>Aportaciones a la educación</h4><p>Sus experiencias muestran que la democracia escolar exige estructuras reales de participación, acceso al conocimiento y deliberación, no solo actividades simbólicas.</p></div>
+<div class="author-field"><h4>Obras principales</h4><p>Escuelas democráticas (eds.); trabajos de Michael W. Apple sobre educación y poder.</p></div>
+<div class="author-field author-practice"><h4>Cómo llevarlo a la práctica</h4><p>Crear espacios acotados de decisión real sobre normas, proyectos o formas de trabajo, con información suficiente y mecanismos para que todas las voces puedan participar.</p></div>
+<div class="author-field author-question"><h4>Preguntas para el docente</h4><p>¿Qué decisiones puede tomar realmente el alumnado y cuáles siguen siendo responsabilidad docente?</p></div>
+<div class="author-field author-caution"><h4>Lectura crítica y límites</h4><p>La participación no elimina la responsabilidad profesional ni convierte todas las decisiones en votaciones. Hay que explicitar límites, derechos y criterios.</p></div>
+</article></div>
+ <div class="warning"><strong>Nota de rigor.</strong> Las fichas distinguen entre autores que desarrollaron teorías educativas, investigadores que aportan marcos de análisis y organizaciones que publican directrices. En los casos de coautoría o referencias académicas con información bibliográfica aún por completar, se señala expresamente. La aplicación deberá enlazar progresivamente cada obra con catálogos, editoriales o textos académicos verificables.</div>
+</section>
+
 <section class="view" id="herramientas">
   <div class="intro"><div class="eyebrow">Consulta rápida</div><h2>Herramientas para volver a la práctica</h2><p class="lead">Preguntas breves para preparar una actividad, revisar una situación o conversar con otros docentes.</p></div>
   <h3>Antes de diseñar una actividad</h3>
@@ -587,6 +937,27 @@ search.addEventListener('input',function(){
   matches.forEach(function(m){const b=document.createElement('button');b.textContent=m.title+' — '+m.text.replace(/\s+/g,' ').slice(0,105)+'…';b.addEventListener('click',function(){show(m.id);search.value=''});results.appendChild(b)});
   results.classList.add('show');
 });
+
+const authorSearch=document.getElementById('authorSearch');
+const authorAxis=document.getElementById('authorAxis');
+const authorCards=[].slice.call(document.querySelectorAll('.author-card'));
+const authorCount=document.getElementById('authorCount');
+function filterAuthors(){
+ const q=(authorSearch.value||'').trim().toLocaleLowerCase('es');
+ const axis=authorAxis.value;
+ let count=0;
+ authorCards.forEach(function(card){
+  const matchesText=!q||card.innerText.toLocaleLowerCase('es').includes(q);
+  const matchesAxis=!axis||card.dataset.axis===axis;
+  const visible=matchesText&&matchesAxis;
+  card.hidden=!visible;
+  if(visible)count++;
+ });
+ authorCount.textContent=count+' de '+authorCards.length+' fichas';
+}
+authorSearch.addEventListener('input',filterAuthors);
+authorAxis.addEventListener('change',filterAuthors);
+
 document.addEventListener('click',function(e){if(!e.target.closest('.search-wrap'))results.classList.remove('show')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');sidebar.classList.remove('open')}});
 })();
