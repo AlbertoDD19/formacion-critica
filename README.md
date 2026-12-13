@@ -1,12 +1,14 @@
 # La escuela desde abajo — Formación crítica
 
-Aplicación de consulta para acompañar la formación y la práctica docente desde la pedagogía crítica, la educación popular y una perspectiva democrática y emancipadora.
+Aplicación de consulta para acompañar la formación y la práctica docente desde una pedagogía crítica, feminista, antifascista, anticapitalista, antirracista, inclusiva, ecosocial, democrática y emancipadora.
 
 Está dirigida al profesorado de secundaria de **cualquier materia**. Los ejemplos curriculares son transversales y no se organizan alrededor de una especialidad concreta.
 
 ## Contenido
 
 - Marco de pedagogía crítica y autores de referencia.
+- Perspectivas críticas: pedagogía feminista, educación antifascista, conciencia de clase y movimiento obrero, educación antirracista, ecosocial, inclusiva y anticapacitista, educación para la paz y democrática.
+- Mirada educativa andaluza y territorial, vinculada a la historia, la memoria, la cultura popular y las condiciones materiales del entorno.
 - Cinco principios para una práctica docente crítica.
 - Rutina pedagógica para diseñar sesiones.
 - Revisión de la identidad y la responsabilidad docente.
@@ -18,7 +20,7 @@ Está dirigida al profesorado de secundaria de **cualquier materia**. Los ejempl
 
 ## Identidad visual
 
-La interfaz adopta una inspiración en el cartelismo constructivista soviético: rojo, crema, negro, geometría contundente, diagonales y tipografía de impacto. Es una referencia estética y editorial al diseño gráfico de vanguardia, no una reproducción de símbolos o propaganda histórica.
+La interfaz adopta una inspiración en el cartelismo constructivista soviético: rojo, crema, negro, geometría contundente, diagonales y tipografía de impacto. La identidad editorial expresa una pedagogía feminista, antifascista, anticapitalista, antirracista, inclusiva, ecosocial, democrática y emancipadora. Es una referencia estética y editorial al diseño gráfico de vanguardia, no una reproducción de símbolos o propaganda histórica.
 
 ## Uso
 
@@ -34,7 +36,7 @@ El repositorio incluye un flujo de GitHub Actions para publicar la web en GitHub
 
 ## Criterios editoriales
 
-La pedagogía crítica aquí se entiende como educación rigurosa, democrática, dialogante y orientada a la autonomía intelectual. No equivale a adoctrinamiento ni a sustituir el juicio del alumnado por las convicciones del docente.
+La pedagogía crítica aquí se entiende como educación rigurosa, democrática, dialogante y orientada a la autonomía intelectual. Sus perspectivas feminista, antifascista, anticapitalista, antirracista, inclusiva, ecosocial y emancipadora orientan la lectura de las desigualdades y la revisión de la práctica. No equivalen a adoctrinamiento ni a sustituir el juicio del alumnado por las convicciones del docente.
 
 Los ejemplos deben poder adaptarse a distintas materias y contextos. La conexión con problemas sociales no se fuerza: debe ayudar a comprender mejor el contenido curricular.
 
