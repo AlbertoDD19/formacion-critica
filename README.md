@@ -46,3 +46,7 @@ Las experiencias compartidas deben anonimizarse y evitar datos identificables de
 ## Licencia y fuentes
 
 Los textos de esta aplicación son materiales originales de trabajo. Las ideas de autores citados se presentan como síntesis y orientación de lectura, no como citas literales.
+
+
+### Fichas individuales de autores
+La biblioteca incorpora una sección de fichas de estudio para los 29 autores, coautores y marcos institucionales incluidos en el itinerario. Cada ficha aborda contexto y trayectoria, pensamiento, aportaciones educativas, obras principales, una traducción posible a la práctica, preguntas para la reflexión docente y límites o precauciones de lectura. Incluye búsqueda por texto y filtro por tradición. Las fichas son síntesis orientativas y deben contrastarse con las obras originales y fuentes académicas.
