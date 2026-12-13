@@ -16,6 +16,31 @@ main{min-width:0}.topbar{height:70px;display:flex;align-items:center;justify-con
 @media(max-width:600px){.grid,.grid.three{grid-template-columns:1fr}.search{width:43vw}.topbar{gap:8px}.crumb{display:none}.principle{grid-template-columns:42px 1fr;padding:17px}.principle-number{font-size:31px}.content{padding-left:17px;padding-right:17px}.hero{border-radius:18px}.hero h2{font-size:38px}}
 
 /* Constructivist editorial layer */
+
+/* Identidad editorial: cartelismo constructivista y pedagogía emancipadora */
+:root{--ink:#211b18;--muted:#66594f;--paper:#efe4d0;--panel:#faf3e6;--line:#c8b69b;--green:#a51f24;--green2:#bf2b2d;--sage:#ead8bd;--gold:#e2a62b}
+h2,h3,h4{color:#a51f24}
+.lead{color:#55483e}
+.identity-band{margin:28px 0 36px;padding:26px 28px;background:#211b18;color:#fff3df;border-left:10px solid #e2a62b;box-shadow:8px 8px 0 #a51f24}
+.identity-kicker{font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase;color:#e2a62b}
+.identity-band h3{color:#fff3df;font-size:clamp(23px,3vw,34px);margin:9px 0}
+.identity-band p{max-width:850px;color:#f0dfc8;margin:0 0 18px}
+.identity-axes{display:flex;flex-wrap:wrap;gap:7px}
+.identity-axes span{background:#a51f24;color:#fff3df;padding:7px 10px;font-size:10px;font-weight:900;letter-spacing:.08em;border:1px solid #e2a62b}
+.perspective-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:26px 0}
+.perspective-card{position:relative;background:#faf3e6;border:1px solid #c8b69b;border-top:7px solid #a51f24;padding:23px;box-shadow:4px 4px 0 rgba(32,27,24,.12)}
+.perspective-mark{position:absolute;right:16px;top:10px;font:900 34px/1 "Arial Black",Impact,sans-serif;color:#e2a62b}
+.perspective-card .tag{padding-right:44px}
+.perspective-card h3{font-size:22px;margin:9px 0}
+.perspective-card p,.perspective-card li{font-size:13px}
+.perspective-card ul{padding-left:19px;margin-bottom:0}
+.perspective-card h4{margin-top:17px}
+.territory-panel{margin:28px 0;padding:25px;background:#e2a62b;border:3px solid #211b18;box-shadow:7px 7px 0 #a51f24}
+.territory-panel .eyebrow{color:#a51f24}
+.territory-panel h3{color:#211b18}
+.territory-panel p{margin-bottom:0;color:#30251d}
+@media(max-width:700px){.perspective-grid{grid-template-columns:1fr}.identity-band{padding:21px}}
+
 :root{--ink:#201b18;--muted:#66594f;--paper:#eee3cf;--panel:#faf3e5;--line:#c8b69b;--green:#a51f24;--green2:#bf2b2d;--sage:#ead8bd;--gold:#e2a62b}
 body{background-color:var(--paper);background-image:linear-gradient(135deg,rgba(165,31,36,.035) 25%,transparent 25%,transparent 50%,rgba(165,31,36,.035) 50%,rgba(165,31,36,.035) 75%,transparent 75%,transparent);background-size:28px 28px}
 .sidebar{background:#a51f24;border-right:7px solid #211d1a}
@@ -55,6 +80,7 @@ table{background:#faf3e5}
   <nav class="nav">
     <button class="active" data-view="inicio"><span class="ico">⌂</span>Inicio</button>
     <button data-view="marco"><span class="ico">◈</span>Marco pedagógico</button>
+    <button data-view="perspectivas"><span class="ico">✊</span>Perspectivas críticas</button>
     <button data-view="principios"><span class="ico">✳</span>Cinco principios</button>
     <button data-view="rutina"><span class="ico">◷</span>Rutina de aula</button>
     <button data-view="docente"><span class="ico">◎</span>Ser docente crítico</button>
@@ -85,6 +111,12 @@ table{background:#faf3e5}
     <h2>Enseñar también es aprender a mirar el mundo.</h2>
     <p>Un espacio para construir una práctica docente crítica: rigurosa con el conocimiento, atenta a las desigualdades, comprometida con la democracia y respetuosa de la autonomía del alumnado.</p>
     <div class="hero-quote">«No se trata de decir al alumnado qué debe pensar, sino de crear condiciones para que pueda pensar, preguntar, comprender y actuar con autonomía».</div>
+  </div>
+  <div class="identity-band">
+    <div class="identity-kicker">Nuestra posición pedagógica</div>
+    <h3>Una escuela pública para comprender y transformar el mundo</h3>
+    <p>Una pedagogía crítica con compromiso feminista, antifascista, anticapitalista, antirracista, inclusivo, ecosocial, democrático y emancipador. Una educación que combate las desigualdades sin renunciar al rigor, al diálogo ni a la libertad de pensamiento.</p>
+    <div class="identity-axes"><span>FEMINISTA</span><span>ANTIFASCISTA</span><span>ANTICAPITALISTA</span><span>ANTIRRACISTA</span><span>INCLUSIVA</span><span>ECOSOCIAL</span><span>DEMOCRÁTICA</span><span>EMANCIPADORA</span></div>
   </div>
   <div class="intro" style="margin-top:38px"><div class="eyebrow">Cómo utilizar esta aplicación</div><h2 style="font-size:34px">Una brújula para la práctica cotidiana</h2><p class="lead">No es un diario ni una programación didáctica. Es un lugar al que volver para fundamentar decisiones, preparar una clase, revisar una situación o convertir una experiencia en aprendizaje profesional compartible.</p></div>
   <div class="grid">
@@ -124,6 +156,31 @@ table{background:#faf3e5}
     <li><strong>Bourdieu y Passeron:</strong> reproducción social y cultural, para analizar críticamente cómo la escuela puede legitimar desigualdades.</li>
   </ul>
   <div class="warning"><strong>Lectura crítica de la propia pedagogía crítica:</strong> no toda desigualdad se explica de una sola manera; no toda práctica innovadora es emancipadora; no toda actividad cooperativa distribuye realmente el poder; y no toda apelación a la participación produce participación real. Hay que analizar cada contexto.</div>
+</section>
+
+
+<section class="view" id="perspectivas">
+  <div class="intro"><div class="eyebrow">Identidad y compromiso</div><h2>Perspectivas críticas de la educación</h2><p class="lead">La escuela desde abajo parte de una convicción: educar exige tomar posición frente a las desigualdades y las relaciones de dominación. Estas perspectivas no son etiquetas decorativas, sino lentes para estudiar la realidad, revisar la práctica y ampliar las posibilidades de una educación más justa.</p></div>
+  <div class="callout"><strong>Un principio común.</strong> El compromiso político y ético del proyecto no significa imponer una doctrina al alumnado. Significa defender la dignidad, la igualdad, los derechos humanos y la libertad de conciencia; enseñar conocimientos rigurosos; contrastar fuentes; y crear condiciones para que cada estudiante pueda pensar y construir sus propios juicios.</div>
+  <div class="perspective-grid">
+    <article class="perspective-card"><span class="perspective-mark">01</span><div class="tag">Igualdad · Cuidados · Poder</div><h3>Pedagogía feminista</h3><p>Analiza cómo el género y las relaciones de poder atraviesan el currículo, las expectativas, el lenguaje, la convivencia y el reparto de la palabra. Hace visibles las aportaciones de las mujeres y cuestiona estereotipos y violencias.</p><h4>En la práctica</h4><ul><li>Revisar quién aparece en los materiales y quién queda fuera.</li><li>Observar quién participa, quién es interrumpido y a quién se asignan determinadas tareas.</li><li>Trabajar el consentimiento, el respeto, la corresponsabilidad y la prevención de la violencia desde el enfoque adecuado a cada materia.</li></ul></article>
+    <article class="perspective-card"><span class="perspective-mark">02</span><div class="tag">Democracia · Memoria · Derechos</div><h3>Educación antifascista</h3><p>Defiende la democracia, la pluralidad y los derechos frente al autoritarismo, el racismo, la deshumanización y la legitimación de la violencia política. Estudia históricamente los fascismos y sus condiciones de aparición sin convertir el aula en un espacio de consignas.</p><h4>En la práctica</h4><ul><li>Enseñar a reconocer propaganda, desinformación, discursos de odio y mecanismos de exclusión.</li><li>Contextualizar los procesos históricos con fuentes y evidencias.</li><li>Proteger a quienes sufren discriminación y sostener normas de convivencia democráticas.</li></ul></article>
+    <article class="perspective-card"><span class="perspective-mark">03</span><div class="tag">Clase · Trabajo · Desigualdad</div><h3>Pedagogía de clase y conciencia obrera</h3><p>Examina cómo las condiciones materiales, el trabajo, la riqueza y la desigualdad condicionan las oportunidades educativas. Recupera la historia del movimiento obrero y las experiencias de organización y solidaridad colectiva.</p><h4>En la práctica</h4><ul><li>Relacionar los contenidos con el mundo del trabajo, la vivienda, el consumo y las condiciones de vida cuando sea curricularmente pertinente.</li><li>Evitar culpabilizar individualmente al alumnado por desigualdades estructurales.</li><li>Analizar quién produce el conocimiento, cómo se organiza el trabajo y cómo se distribuyen sus beneficios.</li></ul></article>
+    <article class="perspective-card"><span class="perspective-mark">04</span><div class="tag">Diversidad · Racismo · Migraciones</div><h3>Educación antirracista e intercultural</h3><p>No se limita a celebrar la diversidad: estudia el racismo como fenómeno histórico y estructural, cuestiona jerarquías culturales y reconoce la pluralidad de experiencias, lenguas y saberes presentes en la comunidad educativa.</p><h4>En la práctica</h4><ul><li>Revisar estereotipos y ausencias en libros, ejemplos y recursos.</li><li>Enseñar a analizar críticamente fuentes y representaciones culturales.</li><li>Intervenir ante expresiones racistas sin cargar sobre el alumnado afectado la responsabilidad de educar al grupo.</li></ul></article>
+    <article class="perspective-card"><span class="perspective-mark">05</span><div class="tag">Ecología · Justicia · Futuro</div><h3>Educación ecosocial</h3><p>Relaciona la crisis ecológica con los modelos de producción y consumo, la desigualdad y los límites biofísicos. Une el conocimiento científico con la justicia ambiental y la responsabilidad colectiva.</p><h4>En la práctica</h4><ul><li>Trabajar datos y evidencias sobre energía, agua, biodiversidad y cambio climático.</li><li>Analizar cómo se reparten los impactos ambientales y quién dispone de recursos para afrontarlos.</li><li>Investigar alternativas sostenibles sin reducir el problema a decisiones individuales de consumo.</li></ul></article>
+    <article class="perspective-card"><span class="perspective-mark">06</span><div class="tag">Accesibilidad · Derechos · Apoyos</div><h3>Educación inclusiva y anticapacitista</h3><p>Entiende la diversidad humana como parte de la vida escolar y cuestiona las barreras que convierten determinadas características o necesidades en motivos de exclusión. La inclusión exige transformar entornos, expectativas y apoyos.</p><h4>En la práctica</h4><ul><li>Diseñar distintas vías de acceso, participación y expresión del aprendizaje.</li><li>Revisar barreras físicas, comunicativas, sensoriales, cognitivas y actitudinales.</li><li>Evitar reducir a una persona a un diagnóstico y reconocer su autonomía y capacidad de decisión.</li></ul></article>
+    <article class="perspective-card"><span class="perspective-mark">07</span><div class="tag">Convivencia · Solidaridad · Diálogo</div><h3>Educación para la paz</h3><p>Aborda los conflictos como parte de la convivencia y promueve herramientas para comprenderlos y resolverlos sin violencia. La paz no es silencio ni ausencia de desacuerdo: requiere justicia, derechos y relaciones respetuosas.</p><h4>En la práctica</h4><ul><li>Enseñar escucha, argumentación, mediación y reparación del daño.</li><li>Analizar conflictos sociales e históricos desde sus causas y consecuencias.</li><li>Distinguir el diálogo democrático de la tolerancia hacia la humillación o la discriminación.</li></ul></article>
+    <article class="perspective-card"><span class="perspective-mark">08</span><div class="tag">Participación · Autonomía · Comunidad</div><h3>Educación democrática y participativa</h3><p>Considera al alumnado sujeto de derechos y parte activa de la vida escolar. La participación no elimina la responsabilidad docente: exige reglas claras, escucha, transparencia y oportunidades reales de intervenir.</p><h4>En la práctica</h4><ul><li>Explicar los criterios de evaluación y permitir revisar el proceso de aprendizaje.</li><li>Crear espacios de deliberación y participación adecuados a la edad.</li><li>Construir normas de aula comprensibles, coherentes y revisables.</li></ul></article>
+  </div>
+  <div class="territory-panel"><div class="eyebrow">Una mirada situada</div><h3>Andalucía, territorio y cultura popular</h3><p>La educación crítica también debe partir del lugar que habitamos. Incorporar la historia andaluza, la memoria democrática, la cultura popular, las condiciones económicas del territorio, el mundo rural y urbano, las migraciones y las luchas sociales permite estudiar lo universal desde una realidad concreta. El andalucismo educativo no es folclore ni esencialismo: es conocimiento del territorio, dignidad colectiva y capacidad de comprender sus problemas y posibilidades.</p></div>
+  <h3 style="margin-top:34px">Cómo llevar estas perspectivas al aula sin convertirlas en un añadido artificial</h3>
+  <div class="grid">
+    <div class="card"><h4>Partir del currículo</h4><p>La perspectiva crítica debe enriquecer el aprendizaje de la materia, no sustituir sus saberes ni forzar conexiones que no tienen sentido.</p></div>
+    <div class="card"><h4>Mirar la práctica cotidiana</h4><p>El lenguaje, los ejemplos, los turnos de palabra, las expectativas, los agrupamientos y la evaluación también educan.</p></div>
+    <div class="card"><h4>Contrastar y contextualizar</h4><p>Trabajar con fuentes fiables, conceptos claros, datos y perspectivas relevantes. Diferenciar hechos, interpretaciones y opiniones.</p></div>
+    <div class="card"><h4>Revisar los efectos</h4><p>Preguntarse quién aprende, quién participa, qué barreras persisten y qué cambios mejoran realmente la experiencia educativa.</p></div>
+  </div>
+  <div class="warning"><strong>Una advertencia necesaria:</strong> ninguna de estas perspectivas debe convertirse en una lista de palabras que se repiten sin análisis. Cada una tiene una historia, debates internos, autoras y autores, tradiciones y límites. El proyecto debe estudiarlas con rigor, relacionarlas cuando corresponda y permitir también el debate fundamentado.</div>
 </section>
 
 <section class="view" id="principios">
