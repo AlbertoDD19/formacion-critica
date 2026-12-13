@@ -9,14 +9,15 @@ Está dirigida al profesorado de secundaria de **cualquier materia**. Los ejempl
 - Marco de pedagogía crítica y autores de referencia.
 - Perspectivas críticas: pedagogía feminista, educación antifascista, conciencia de clase y movimiento obrero, educación antirracista, ecosocial, inclusiva y anticapacitista, educación para la paz y democrática.
 - Mirada educativa andaluza y territorial, vinculada a la historia, la memoria, la cultura popular y las condiciones materiales del entorno.
-- Cinco principios para una práctica docente crítica.
-- Rutina pedagógica para diseñar sesiones.
-- Revisión de la identidad y la responsabilidad docente.
+- Cinco principios para una práctica docente crítica, revisados desde las perspectivas feminista, antifascista, anticapitalista, antirracista, inclusiva y ecosocial.
+- Rutina pedagógica diaria con preguntas de revisión en cada fase.
+- Revisión de la identidad y la responsabilidad docente desde los compromisos del proyecto.
 - Cuaderno autobiográfico de práctica.
 - Diez situaciones y dilemas habituales del aula, con claves para analizarlos e intervenir.
 - Diseño de clases críticas con ejemplos de distintas materias.
 - Método para transformar experiencias en conocimiento compartible.
-- Biblioteca inicial de lecturas y herramientas de consulta.
+- Biblioteca organizada por tradiciones: pedagogía crítica, marxismo y clase, feminismos, antifascismo y memoria, antirracismo, educación ecosocial, inclusión y discapacidad, democracia y paz.
+- Itinerario de lectura progresivo y herramientas de autoevaluación de la práctica.
 
 ## Identidad visual
 
@@ -38,7 +39,7 @@ El repositorio incluye un flujo de GitHub Actions para publicar la web en GitHub
 
 La pedagogía crítica aquí se entiende como educación rigurosa, democrática, dialogante y orientada a la autonomía intelectual. Sus perspectivas feminista, antifascista, anticapitalista, antirracista, inclusiva, ecosocial y emancipadora orientan la lectura de las desigualdades y la revisión de la práctica. No equivalen a adoctrinamiento ni a sustituir el juicio del alumnado por las convicciones del docente.
 
-Los ejemplos deben poder adaptarse a distintas materias y contextos. La conexión con problemas sociales no se fuerza: debe ayudar a comprender mejor el contenido curricular.
+Los ejemplos deben poder adaptarse a distintas materias y contextos. La conexión con problemas sociales no se fuerza: debe ayudar a comprender mejor el contenido curricular. Las perspectivas críticas atraviesan la planificación, la participación, la convivencia, la evaluación y la revisión docente; no se reducen a una actividad temática ocasional.
 
 Las experiencias compartidas deben anonimizarse y evitar datos identificables del alumnado, familias y compañeros. Las reflexiones autobiográficas no se publican automáticamente: se revisan, contextualizan y convierten en aprendizajes transferibles.
 
