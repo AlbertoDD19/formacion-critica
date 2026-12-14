@@ -50,3 +50,20 @@ Los textos de esta aplicación son materiales originales de trabajo. Las ideas d
 
 ### Fichas individuales de autores
 La biblioteca incorpora una sección de fichas de estudio para los 29 autores, coautores y marcos institucionales incluidos en el itinerario. Cada ficha aborda contexto y trayectoria, pensamiento, aportaciones educativas, obras principales, una traducción posible a la práctica, preguntas para la reflexión docente y límites o precauciones de lectura. Incluye búsqueda por texto y filtro por tradición. Las fichas son síntesis orientativas y deben contrastarse con las obras originales y fuentes académicas.
+
+
+## Nuevos espacios de formación
+
+La aplicación amplía su estructura con itinerarios formativos progresivos, un laboratorio de dilemas docentes, una caja de herramientas de aula, una auditoría del currículo oculto, una sección de escuela y territorio con perspectiva andaluza, un observatorio de políticas educativas, un glosario de conceptos y un espacio de debates pedagógicos.
+
+### Criterios de uso y rigor
+
+- Los itinerarios conectan lecturas, conceptos, análisis de casos y transferencia a la práctica.
+- Los dilemas no ofrecen recetas universales: priorizan la protección, el contexto, la escucha y los protocolos del centro.
+- Las herramientas se presentan como estrategias adaptables, no como métodos infalibles.
+- La perspectiva andaluza se trabaja desde la historia social, la memoria, el territorio y la diversidad, sin esencializar identidades.
+- El observatorio exige fuentes trazables, fecha, ámbito, metodología y límites de los datos.
+- El glosario ofrece definiciones orientativas y reconoce que algunos términos tienen usos diferentes según la tradición teórica.
+- Los debates presentan tensiones y argumentos sin convertir derechos y dignidad en objetos de votación.
+
+La aplicación sigue siendo estática, sin cuenta ni servidor. Los registros personales de reflexión no se envían a ningún servicio.
