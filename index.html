@@ -101,6 +101,15 @@ table{background:#faf3e5}
 @media(max-width:500px){.author-toolbar{grid-template-columns:1fr}.author-toolbar label{margin-top:5px}}
 @media print{.author-toolbar{display:none}.author-grid{display:block}.author-card{margin-bottom:18px}}
 
+
+/* Nuevos espacios de formación y análisis */
+#itinerarios .card,#laboratorio .card,#caja .card,#territorio .card,#observatorio .card,#debates .card{border-top:7px solid #a51f24}
+#itinerarios .card h3,#laboratorio .card h3,#caja .card h3,#territorio .card h3,#observatorio .card h3,#debates .card h3{font-size:20px}
+#glosario .author-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#glosario .author-card h3{font-size:20px}
+#glosario .author-card p{font-size:13px}
+#curriculo .checklist li{align-items:flex-start}
+@media(max-width:700px){#glosario .author-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -122,6 +131,14 @@ table{background:#faf3e5}
   </nav>
   <div class="nav-label">Para seguir pensando</div>
   <nav class="nav">
+    <button data-view="itinerarios"><span class="ico">▣</span>Itinerarios formativos</button>
+    <button data-view="laboratorio"><span class="ico">⚑</span>Laboratorio de dilemas</button>
+    <button data-view="caja"><span class="ico">＋</span>Caja de herramientas</button>
+    <button data-view="curriculo"><span class="ico">◫</span>Currículo oculto</button>
+    <button data-view="territorio"><span class="ico">⌖</span>Escuela y territorio</button>
+    <button data-view="observatorio"><span class="ico">◉</span>Observatorio educativo</button>
+    <button data-view="glosario"><span class="ico">≡</span>Glosario crítico</button>
+    <button data-view="debates"><span class="ico">◇</span>Debates pedagógicos</button>
     <button data-view="lecturas"><span class="ico">▧</span>Biblioteca de lecturas</button>
     <button data-view="fichas"><span class="ico">▤</span>Fichas de autores</button>
     <button data-view="herramientas"><span class="ico">＋</span>Herramientas de consulta</button>
@@ -872,6 +889,137 @@ table{background:#faf3e5}
  <div class="warning"><strong>Nota de rigor.</strong> Las fichas distinguen entre autores que desarrollaron teorías educativas, investigadores que aportan marcos de análisis y organizaciones que publican directrices. En los casos de coautoría o referencias académicas con información bibliográfica aún por completar, se señala expresamente. La aplicación deberá enlazar progresivamente cada obra con catálogos, editoriales o textos académicos verificables.</div>
 </section>
 
+
+<section class="view" id="itinerarios">
+<div class="intro"><div class="eyebrow">Programa de autoformación</div><h2>Itinerarios formativos</h2><p class="lead">Recorridos progresivos para estudiar, discutir y llevar las ideas a la práctica. Cada itinerario combina conceptos, lecturas, análisis de situaciones y una tarea de transferencia al aula.</p></div>
+<div class="callout"><strong>Cómo utilizar estos recorridos.</strong> Avanza por las unidades sin prisa. Lee los textos originales cuando sea posible, contrasta interpretaciones y registra qué cambia en tu manera de mirar la escuela. Las propuestas no sustituyen la formación reglada ni el conocimiento del contexto.</div>
+<div class="grid">
+<article class="card"><span class="tag">Itinerario 01 · Fundamentos</span><h3>Introducción a la pedagogía crítica</h3><p><b>Pregunta central:</b> ¿para qué educamos y qué relaciones establece la escuela con la sociedad?</p><p><b>Conceptos:</b> educación bancaria, diálogo, concientización, praxis, autonomía y problematización.</p><p><b>Lecturas:</b> Paulo Freire, <i>Pedagogía del oprimido</i> y <i>Cartas a quien pretende enseñar</i>; Henry Giroux, <i>Los profesores como intelectuales</i>.</p><p><b>Unidades:</b> 1. Modelos de educación. 2. Diálogo y conocimiento. 3. Reflexión-acción. 4. Autoridad y autonomía.</p><p><b>Producto final:</b> revisar una secuencia propia y explicar qué oportunidades ofrece para preguntar, investigar y construir conocimiento.</p></article>
+<article class="card"><span class="tag">Itinerario 02 · Clase y desigualdad</span><h3>Escuela, clase social y reproducción</h3><p><b>Pregunta central:</b> ¿cómo influyen las condiciones materiales y las desigualdades en las trayectorias escolares?</p><p><b>Conceptos:</b> hegemonía, reproducción social, capital cultural, currículo, desigualdad y resistencia.</p><p><b>Lecturas:</b> Gramsci, <i>La alternativa pedagógica</i>; Aníbal Ponce, <i>Educación y lucha de clases</i>; Bourdieu y Passeron, <i>La reproducción</i>.</p><p><b>Unidades:</b> 1. Escuela y sociedad. 2. Condiciones materiales. 3. Expectativas y evaluación. 4. Acción colectiva.</p><p><b>Producto final:</b> auditar una actividad para detectar costes ocultos, supuestos de disponibilidad y barreras económicas.</p></article>
+<article class="card"><span class="tag">Itinerario 03 · Feminismos</span><h3>Feminismo y coeducación</h3><p><b>Pregunta central:</b> ¿qué relaciones de género se reproducen o cuestionan en la vida cotidiana del centro?</p><p><b>Conceptos:</b> socialización, coeducación, currículo oculto, división sexual del trabajo e interseccionalidad.</p><p><b>Lecturas:</b> bell hooks, <i>Enseñar a transgredir</i>; Marina Subirats, <i>Coeducación, apuesta por la libertad</i>; Claudia Korol, <i>Hacia una pedagogía feminista</i>.</p><p><b>Unidades:</b> 1. Género y escuela. 2. Referentes y materiales. 3. Voz y participación. 4. Organización y cuidados.</p><p><b>Producto final:</b> revisar ejemplos, roles, lenguaje, turnos y referentes en una unidad didáctica.</p></article>
+<article class="card"><span class="tag">Itinerario 04 · Antirracismo</span><h3>Educación antirracista e interculturalidad crítica</h3><p><b>Pregunta central:</b> ¿cómo evitar que la diversidad se convierta en jerarquía, estereotipo o desigualdad?</p><p><b>Conceptos:</b> racismo estructural, representación, voz, pertenencia, interculturalidad y justicia curricular.</p><p><b>Lecturas:</b> Gloria Ladson-Billings, <i>The Dreamkeepers</i>; Antonia Darder, <i>Culture and Power in the Classroom</i>; James A. Banks, <i>An Introduction to Multicultural Education</i>.</p><p><b>Unidades:</b> 1. Cultura y poder. 2. Representación. 3. Expectativas y disciplina. 4. Currículo y pertenencia.</p><p><b>Producto final:</b> revisar un tema curricular para ampliar fuentes y evitar presentar una cultura como homogénea.</p></article>
+<article class="card"><span class="tag">Itinerario 05 · Antifascismo</span><h3>Memoria, derechos y escuela democrática</h3><p><b>Pregunta central:</b> ¿cómo se educa para la convivencia democrática sin renunciar al rigor histórico?</p><p><b>Conceptos:</b> memoria democrática, autoritarismo, derechos humanos, pluralismo y discurso de odio.</p><p><b>Lecturas:</b> Enrique Javier Díez Gutiérrez, <i>Pedagogía antifascista</i>; John Dewey, <i>Democracia y educación</i>; Xesús R. Jares, <i>Educación para la paz</i>.</p><p><b>Unidades:</b> 1. Democracia y derechos. 2. Memoria y fuentes. 3. Autoritarismo y propaganda. 4. Convivencia y protección.</p><p><b>Producto final:</b> diseñar una investigación con fuentes contrastadas y reglas de deliberación segura.</p></article>
+<article class="card"><span class="tag">Itinerario 06 · Ecosocial</span><h3>Educación ecosocial y sostenibilidad de la vida</h3><p><b>Pregunta central:</b> ¿qué relaciones existen entre economía, sociedad, territorio y límites ecológicos?</p><p><b>Conceptos:</b> ecodependencia, interdependencia, cuidados, justicia ambiental y bienes comunes.</p><p><b>Lecturas:</b> Yayo Herrero, <i>Educar para la sostenibilidad de la vida</i>; Herrero, Cembranos y Pascual, <i>Cambiar las gafas para mirar el mundo</i>.</p><p><b>Unidades:</b> 1. Dependencia de la naturaleza. 2. Cuidados y trabajo. 3. Consumo y producción. 4. Justicia ecosocial.</p><p><b>Producto final:</b> investigar un problema socioambiental próximo desde varias materias.</p></article>
+</div>
+<h3>Propuesta de ritmo</h3><div class="card"><p>Un itinerario puede desarrollarse en cuatro a seis semanas: una sesión de lectura y notas, una de análisis de caso, una de diseño o revisión de práctica y una de evaluación de lo aprendido. Adapta el ritmo a tu disponibilidad y evita convertir la formación en otra carga burocrática.</p></div>
+</section>
+
+<section class="view" id="laboratorio">
+<div class="intro"><div class="eyebrow">Análisis de la práctica</div><h2>Laboratorio de situaciones y dilemas</h2><p class="lead">Casos para detenerse, identificar qué está en juego y ensayar respuestas fundamentadas. No hay recetas universales: el contexto, la seguridad y la voz de las personas afectadas importan.</p></div>
+<div class="callout"><strong>Protocolo de análisis:</strong> describir sin etiquetar; distinguir hechos e interpretaciones; identificar personas, necesidades y relaciones de poder; consultar normas y protocolos del centro; escuchar sin obligar a nadie a exponerse; decidir, documentar lo necesario y revisar los efectos.</div>
+<div class="grid">
+<article class="card"><span class="tag">Caso 01 · Desigualdad social</span><h3>«Si quiere, puede»</h3><p>En una conversación sobre resultados, se atribuyen las dificultades exclusivamente a la falta de esfuerzo.</p><p><b>Analiza:</b> ¿qué condiciones materiales, apoyos, conocimientos previos y barreras quedan fuera? ¿Cómo evitar tanto el determinismo como la culpabilización?</p><p><b>Alternativa:</b> mantener expectativas altas, enseñar explícitamente, ofrecer apoyos y revisar si las tareas dependen de recursos domésticos desiguales.</p><p><b>Revisión:</b> ¿qué evidencias utilizo para valorar esfuerzo y aprendizaje?</p></article>
+<article class="card"><span class="tag">Caso 02 · Sexismo</span><h3>Quién habla y quién hace</h3><p>En el trabajo en grupo, unos estudiantes concentran las explicaciones y otras personas asumen tareas auxiliares.</p><p><b>Analiza:</b> distribución de voz, expectativas, roles y reconocimiento.</p><p><b>Alternativa:</b> rotar responsabilidades, enseñar cómo argumentar y registrar participación sin convertirla en una competición.</p><p><b>Revisión:</b> ¿reparto el protagonismo de manera consciente?</p></article>
+<article class="card"><span class="tag">Caso 03 · Racismo</span><h3>Un comentario discriminatorio</h3><p>Aparece un comentario que atribuye características negativas a un grupo cultural o racial.</p><p><b>Analiza:</b> impacto, seguridad, contexto, relación de poder y normas de convivencia.</p><p><b>Alternativa:</b> detener el daño, nombrar el carácter discriminatorio, proteger a quien lo recibe y activar los procedimientos del centro cuando corresponda. No pedir a la persona afectada que eduque al grupo.</p><p><b>Revisión:</b> ¿he protegido antes de abrir un debate?</p></article>
+<article class="card"><span class="tag">Caso 04 · Discurso autoritario</span><h3>La nostalgia de la mano dura</h3><p>En un debate, se afirma que la autoridad debe imponerse sin límites para mantener el orden.</p><p><b>Analiza:</b> diferencia entre autoridad pedagógica, arbitrariedad, normas legítimas y derechos.</p><p><b>Alternativa:</b> contrastar argumentos, ejemplos históricos y consecuencias; establecer límites claros al discurso que deshumaniza.</p><p><b>Revisión:</b> ¿mi autoridad se apoya en razones y cuidado o solo en obediencia?</p></article>
+<article class="card"><span class="tag">Caso 05 · Accesibilidad</span><h3>Una actividad con barreras</h3><p>Una tarea depende de lectura extensa, exposición oral improvisada o materiales que no todo el alumnado puede utilizar.</p><p><b>Analiza:</b> qué aprendizaje se pretende medir y qué barreras son accesorias.</p><p><b>Alternativa:</b> ofrecer apoyos, anticipación y distintas formas de acceder y expresar el aprendizaje sin rebajar el objetivo esencial.</p><p><b>Revisión:</b> ¿estoy evaluando el aprendizaje o una barrera no prevista?</p></article>
+<article class="card"><span class="tag">Caso 06 · Participación</span><h3>Siempre participan los mismos</h3><p>Los debates se sostienen en un pequeño grupo mientras el resto permanece en silencio.</p><p><b>Analiza:</b> seguridad, tiempo de espera, formatos, relaciones y conocimiento previo.</p><p><b>Alternativa:</b> escritura individual previa, parejas, grupos pequeños, turnos estructurados y posibilidad de no compartir experiencias personales.</p><p><b>Revisión:</b> ¿confundo participación con hablar en público?</p></article>
+<article class="card"><span class="tag">Caso 07 · Conflicto</span><h3>Un conflicto entre estudiantes</h3><p>Un desacuerdo escala y el grupo exige una sanción inmediata o una mediación improvisada.</p><p><b>Analiza:</b> daño, repetición, desequilibrio de poder, seguridad y responsabilidades.</p><p><b>Alternativa:</b> escuchar por separado cuando proceda, proteger, aplicar protocolos y valorar si la mediación es adecuada. No forzar encuentros cuando existe intimidación.</p><p><b>Revisión:</b> ¿he distinguido conflicto entre iguales de una situación de acoso?</p></article>
+<article class="card"><span class="tag">Caso 08 · Familias y currículo</span><h3>Una familia cuestiona un contenido</h3><p>Una familia expresa desacuerdo con un contenido curricular o con el enfoque de una actividad.</p><p><b>Analiza:</b> objetivo curricular, evidencias, marco normativo, libertad de conciencia y comunicación.</p><p><b>Alternativa:</b> explicar con transparencia qué se enseña, por qué, con qué fuentes y cómo se evalúa; escuchar sin renunciar a obligaciones profesionales.</p><p><b>Revisión:</b> ¿puedo justificar pedagógicamente mi decisión?</p></article>
+</div>
+</section>
+
+<section class="view" id="caja">
+<div class="intro"><div class="eyebrow">Recursos transferibles</div><h2>Caja de herramientas para el aula</h2><p class="lead">Estrategias adaptables a distintas materias, edades y contextos. Cada herramienta debe estar al servicio de un aprendizaje claro, no de la novedad metodológica.</p></div>
+<div class="grid">
+<article class="card"><h3>1. Pregunta problematizadora</h3><p>Presenta una situación, dato, texto, imagen o problema que admita investigación. Pide al alumnado que formule preguntas antes de ofrecer explicaciones.</p><p><b>Secuencia:</b> observar · preguntar · formular hipótesis · investigar · revisar.</p><p><b>Evita:</b> preguntas-trampa con una respuesta ideológica ya decidida.</p></article>
+<article class="card"><h3>2. Lectura crítica de fuentes</h3><p>Compara fuentes atendiendo a autoría, fecha, propósito, evidencias, silencios y contexto.</p><p><b>Secuencia:</b> identificar · contextualizar · contrastar · justificar conclusiones.</p><p><b>Evita:</b> presentar todas las fuentes como igualmente fiables.</p></article>
+<article class="card"><h3>3. Debate con garantías</h3><p>Define una pregunta acotada, criterios de evidencia, turnos y límites frente a la deshumanización.</p><p><b>Secuencia:</b> preparación individual · intercambio · contraste · síntesis.</p><p><b>Evita:</b> convertir la dignidad o los derechos de un grupo en objeto de votación.</p></article>
+<article class="card"><h3>4. Cooperación con responsabilidad</h3><p>Asigna una meta común y responsabilidades rotatorias, con evidencia de aprendizaje individual.</p><p><b>Secuencia:</b> objetivo · roles · seguimiento · producto común · reflexión individual.</p><p><b>Evita:</b> que el grupo oculte la falta de participación o cargue el trabajo en una persona.</p></article>
+<article class="card"><h3>5. Asamblea de aula</h3><p>Reserva un espacio breve y pautado para analizar cuestiones compartidas y proponer mejoras realistas.</p><p><b>Secuencia:</b> agenda · turnos · propuestas · acuerdos · revisión.</p><p><b>Evita:</b> someter derechos, protección o responsabilidades profesionales a votación.</p></article>
+<article class="card"><h3>6. Investigación del entorno</h3><p>Conecta el contenido con una cuestión local y utiliza datos, testimonios voluntarios, documentos y observación.</p><p><b>Secuencia:</b> delimitar · recoger datos · contrastar · explicar · comunicar.</p><p><b>Evita:</b> extraer conclusiones generales de una experiencia aislada.</p></article>
+<article class="card"><h3>7. Evaluación formativa</h3><p>Haz visibles los criterios, recoge evidencias durante el proceso y ofrece orientaciones que permitan mejorar.</p><p><b>Secuencia:</b> criterios · evidencia · devolución · revisión · nueva evidencia.</p><p><b>Evita:</b> confundir evaluación continua con acumulación constante de calificaciones.</p></article>
+<article class="card"><h3>8. Múltiples vías de acceso y expresión</h3><p>Anticipa apoyos y ofrece alternativas razonables para comprender y demostrar el aprendizaje.</p><p><b>Secuencia:</b> objetivo común · barreras previsibles · apoyos · opciones · revisión.</p><p><b>Evita:</b> que la flexibilidad oculte expectativas poco claras.</p></article>
+</div>
+</section>
+
+<section class="view" id="curriculo">
+<div class="intro"><div class="eyebrow">Lo que enseñamos sin nombrarlo</div><h2>Auditoría del currículo oculto</h2><p class="lead">El centro también educa mediante sus rutinas, expectativas, espacios, materiales, silencios y formas de reconocer el éxito.</p></div>
+<div class="card"><h3>Revisión de una unidad o actividad</h3><ul class="checklist">
+<li><input type="checkbox"> <span>¿Quién aparece como protagonista, experto, creador o referente en los materiales?</span></li>
+<li><input type="checkbox"> <span>¿Qué grupos aparecen asociados sistemáticamente a problemas, carencias o estereotipos?</span></li>
+<li><input type="checkbox"> <span>¿Quién habla, quién es interrumpido y quién recibe reconocimiento?</span></li>
+<li><input type="checkbox"> <span>¿Qué expectativas tengo sobre el alumnado y qué evidencias las sostienen?</span></li>
+<li><input type="checkbox"> <span>¿Las tareas presuponen tiempo, dinero, dispositivos, espacio o apoyo familiar?</span></li>
+<li><input type="checkbox"> <span>¿Qué formas de expresión y participación se consideran legítimas?</span></li>
+<li><input type="checkbox"> <span>¿Qué normas se aplican de manera desigual o poco transparente?</span></li>
+<li><input type="checkbox"> <span>¿Qué voces, conocimientos y experiencias quedan fuera?</span></li>
+<li><input type="checkbox"> <span>¿Qué cambios concretos podrían corregir una barrera sin perder rigor curricular?</span></li>
+</ul></div>
+<div class="grid"><article class="card"><h3>Observar sin prejuzgar</h3><p>Registra patrones concretos durante varias sesiones. Evita atribuir intenciones o rasgos personales a partir de un episodio aislado.</p></article><article class="card"><h3>Contrastar con otras miradas</h3><p>Compara tus observaciones con materiales, datos del centro y conversaciones profesionales respetuosas. Protege la privacidad del alumnado.</p></article></div>
+</section>
+
+<section class="view" id="territorio">
+<div class="intro"><div class="eyebrow">Andalucía · Memoria · Comunidad</div><h2>Escuela, territorio y vida cotidiana</h2><p class="lead">La realidad local no es un decorado: ofrece preguntas, conocimientos y conflictos que permiten comprender mejor los contenidos y las condiciones de vida.</p></div>
+<div class="territory-panel"><div class="eyebrow">Mirada territorial</div><h3>Conocer el lugar para comprender el mundo</h3><p>Una perspectiva andaluza crítica conecta historia, trabajo, cultura popular, territorio, memoria y desigualdad. Evita tanto el folclorismo como la idea de una identidad única: Andalucía es diversa, cambiante y atravesada por experiencias y conflictos distintos.</p></div>
+<div class="grid">
+<article class="card"><h3>Historia social y movimiento obrero</h3><p>Investigar transformaciones del trabajo, organización popular, sindicalismo, movimientos campesinos, industrialización, migraciones y luchas por derechos.</p><p><b>Pregunta:</b> ¿quién produjo la riqueza y cómo se distribuyeron sus beneficios y costes?</p></article>
+<article class="card"><h3>Memoria democrática</h3><p>Trabajar con archivos, testimonios voluntarios, prensa histórica, documentos y estudios contrastados, cuidando el contexto y la dignidad de las personas.</p><p><b>Pregunta:</b> ¿qué fuentes permiten reconstruir lo ocurrido y qué silencios debemos investigar?</p></article>
+<article class="card"><h3>Territorio y desigualdad</h3><p>Analizar diferencias entre zonas rurales y urbanas, acceso a servicios, transporte, empleo, vivienda, conectividad y oportunidades educativas.</p><p><b>Pregunta:</b> ¿cómo condiciona el lugar donde vivimos nuestras posibilidades?</p></article>
+<article class="card"><h3>Cultura popular y patrimonio</h3><p>Estudiar expresiones culturales como producciones históricas vivas, con diversidad interna, intercambios, conflictos y creatividad colectiva.</p><p><b>Pregunta:</b> ¿quién cuenta la historia de una tradición y cómo ha cambiado?</p></article>
+<article class="card"><h3>Migraciones y diversidad</h3><p>Analizar causas históricas y actuales de las migraciones, aportaciones culturales, derechos, fronteras y condiciones laborales sin reducir a nadie a su origen.</p><p><b>Pregunta:</b> ¿qué factores explican los desplazamientos y qué narrativas los representan?</p></article>
+<article class="card"><h3>Ecología y bienes comunes</h3><p>Investigar agua, energía, agricultura, litoral, biodiversidad, contaminación y conflictos por el uso de recursos desde datos y perspectivas locales.</p><p><b>Pregunta:</b> ¿quién decide sobre los recursos y quién soporta los impactos?</p></article>
+</div>
+<div class="callout"><strong>Precaución didáctica:</strong> no pedir al alumnado que represente a su familia, barrio, origen o colectivo. La conexión territorial debe ampliar el conocimiento y la investigación, no exponer identidades personales.</div>
+</section>
+
+<section class="view" id="observatorio">
+<div class="intro"><div class="eyebrow">Política educativa y escuela pública</div><h2>Observatorio de la educación pública</h2><p class="lead">Un espacio de lectura crítica de políticas, datos e investigaciones. Cada informe deberá separar hechos documentados, interpretación y posición editorial.</p></div>
+<div class="grid">
+<article class="card"><h3>Segregación y desigualdad</h3><p>Distribución del alumnado, composición social de los centros, barreras de acceso, repetición, abandono y diferencias territoriales.</p><p><b>Indicadores:</b> datos desagregados, metodología, periodo, ámbito y límites de comparación.</p></article>
+<article class="card"><h3>Financiación y recursos</h3><p>Presupuestos, inversión por estudiante, infraestructuras, materiales, becas, servicios complementarios y distribución de recursos.</p><p><b>Pregunta:</b> ¿qué necesidades se atienden, cuáles quedan sin cubrir y cómo se decide?</p></article>
+<article class="card"><h3>Condiciones de trabajo docente</h3><p>Ratios, estabilidad, carga burocrática, tiempos de coordinación, salud laboral, formación y reconocimiento profesional.</p><p><b>Precaución:</b> distinguir datos oficiales, encuestas y experiencias particulares.</p></article>
+<article class="card"><h3>Privatización y mercantilización</h3><p>Analizar titularidad, conciertos, externalización de servicios, proveedores, publicidad y entrada de lógicas comerciales.</p><p><b>Pregunta:</b> ¿qué decisiones educativas se desplazan y quién rinde cuentas?</p></article>
+<article class="card"><h3>Inclusión y apoyos</h3><p>Recursos de orientación, apoyos especializados, accesibilidad, participación, barreras y condiciones para una inclusión efectiva.</p><p><b>Pregunta:</b> ¿qué necesita cambiar en el sistema, no solo en el estudiante?</p></article>
+<article class="card"><h3>Currículo y evaluación</h3><p>Selección de contenidos, estándares, pruebas, evaluación competencial, materiales y efectos sobre las oportunidades de aprendizaje.</p><p><b>Pregunta:</b> ¿qué conocimiento se considera valioso y quién puede acceder a él?</p></article>
+</div>
+<div class="warning"><strong>Estándar de publicación.</strong> Todo análisis futuro deberá indicar fuente primaria, fecha de consulta, ámbito territorial, definición del indicador y limitaciones. No se publicarán cifras sin trazabilidad ni titulares que excedan lo que los datos permiten afirmar.</div>
+</section>
+
+<section class="view" id="glosario">
+<div class="intro"><div class="eyebrow">Conceptos para pensar</div><h2>Glosario de pensamiento crítico</h2><p class="lead">Definiciones de trabajo para orientarse. No sustituyen la lectura de los autores: los conceptos cambian de sentido según tradiciones y contextos.</p></div>
+<div class="author-toolbar"><label for="glossarySearch">Buscar concepto</label><input id="glossarySearch" type="search" placeholder="Ej. hegemonía, praxis, coeducación..."><span id="glossaryCount">24 conceptos</span></div>
+<div class="author-grid" id="glossaryGrid">
+<article class="author-card"><h3>Concientización</h3><p>Proceso de lectura crítica de la realidad que permite comprender relaciones sociales y ampliar la capacidad de actuar sobre ellas. En Freire, no equivale a recibir una doctrina.</p><p><b>En la escuela:</b> investigar cómo se produce un problema, qué explicaciones existen y qué alternativas pueden construirse.</p></article>
+<article class="author-card"><h3>Praxis</h3><p>Relación dialéctica entre reflexión y acción. La práctica se analiza, se transforma y vuelve a examinarse a la luz de sus efectos.</p><p><b>En la escuela:</b> diseñar, observar, revisar y documentar una intervención docente.</p></article>
+<article class="author-card"><h3>Educación bancaria</h3><p>Metáfora freireana de una enseñanza que trata al alumnado como recipiente y al conocimiento como depósito que el docente transfiere.</p><p><b>En la escuela:</b> revisar si el alumnado puede preguntar, relacionar, explicar y producir conocimiento.</p></article>
+<article class="author-card"><h3>Hegemonía</h3><p>Forma de dirección cultural, intelectual y política por la que determinados intereses y visiones del mundo llegan a presentarse como sentido común.</p><p><b>En la escuela:</b> analizar qué relatos se naturalizan en materiales, rutinas y discursos.</p></article>
+<article class="author-card"><h3>Reproducción social</h3><p>Procesos por los que instituciones y prácticas pueden contribuir a mantener desigualdades entre grupos y generaciones.</p><p><b>En la escuela:</b> examinar acceso a recursos, expectativas, orientación y evaluación.</p></article>
+<article class="author-card"><h3>Capital cultural</h3><p>Recursos culturales, disposiciones y conocimientos socialmente valorados que pueden facilitar la relación con la institución escolar.</p><p><b>En la escuela:</b> enseñar explícitamente códigos y conocimientos sin confundir familiaridad previa con capacidad.</p></article>
+<article class="author-card"><h3>Currículo oculto</h3><p>Normas, valores y jerarquías transmitidos de manera implícita mediante la organización, las relaciones y las rutinas escolares.</p><p><b>En la escuela:</b> revisar turnos, espacios, expectativas y formas de reconocimiento.</p></article>
+<article class="author-card"><h3>Justicia curricular</h3><p>Reflexión sobre qué conocimientos se seleccionan, quiénes aparecen representados y quiénes acceden a aprendizajes poderosos.</p><p><b>En la escuela:</b> ampliar referentes y asegurar acceso al conocimiento exigente.</p></article>
+<article class="author-card"><h3>Coeducación</h3><p>Proyecto educativo que busca superar desigualdades y estereotipos de género, revisando relaciones, contenidos y organización escolar.</p><p><b>En la escuela:</b> auditar materiales, roles, expectativas y participación.</p></article>
+<article class="author-card"><h3>Interseccionalidad</h3><p>Marco para analizar cómo distintas relaciones de poder y desigualdad se articulan, sin reducirlas a una sola dimensión.</p><p><b>En la escuela:</b> evitar explicaciones únicas y atender a contextos concretos.</p></article>
+<article class="author-card"><h3>Racismo estructural</h3><p>Patrones institucionales e históricos que producen o mantienen desigualdades racializadas, incluso sin intención discriminatoria individual.</p><p><b>En la escuela:</b> revisar reglas, expectativas, representación y respuesta ante incidentes.</p></article>
+<article class="author-card"><h3>Pedagogía dialógica</h3><p>Enseñanza basada en el diálogo como forma de construir comprensión, con rigor, escucha y responsabilidad intelectual.</p><p><b>En la escuela:</b> hacer preguntas genuinas y contrastar argumentos con evidencias.</p></article>
+<article class="author-card"><h3>Autonomía</h3><p>Capacidad de comprender, juzgar y tomar decisiones fundamentadas; no significa ausencia de orientación o responsabilidad.</p><p><b>En la escuela:</b> explicitar criterios y ofrecer oportunidades graduales de decisión.</p></article>
+<article class="author-card"><h3>Emancipación</h3><p>Proceso de ampliación de capacidades y libertades para comprender y transformar relaciones de dominación.</p><p><b>En la escuela:</b> garantizar acceso al conocimiento y voz sin imponer conclusiones.</p></article>
+<article class="author-card"><h3>Resistencia</h3><p>Prácticas que cuestionan relaciones de poder. Su significado y sus efectos deben analizarse en contexto, sin idealizarlas.</p><p><b>En la escuela:</b> comprender desacuerdos y respuestas estudiantiles antes de etiquetarlas.</p></article>
+<article class="author-card"><h3>Interculturalidad crítica</h3><p>Perspectiva que examina las relaciones de poder entre grupos y cuestiona la inclusión superficial de la diversidad.</p><p><b>En la escuela:</b> contextualizar conocimientos y reconocer voces diversas sin esencializarlas.</p></article>
+<article class="author-card"><h3>Educación ecosocial</h3><p>Enfoque que relaciona bienestar, justicia social, dependencia ecológica, cuidados y límites biofísicos.</p><p><b>En la escuela:</b> estudiar interdependencias y conflictos socioambientales con datos.</p></article>
+<article class="author-card"><h3>Ecodependencia</h3><p>Dependencia de los sistemas humanos respecto a los ecosistemas y sus ciclos para sostener la vida.</p><p><b>En la escuela:</b> seguir el ciclo material y energético de productos y servicios.</p></article>
+<article class="author-card"><h3>Interdependencia</h3><p>Dependencia mutua entre personas y comunidades, visible en cuidados, trabajo y organización social.</p><p><b>En la escuela:</b> reconocer el trabajo colectivo que sostiene la vida cotidiana.</p></article>
+<article class="author-card"><h3>Diseño Universal para el Aprendizaje</h3><p>Marco para anticipar variabilidad y diseñar múltiples medios de implicación, representación y acción o expresión.</p><p><b>En la escuela:</b> planificar apoyos y opciones desde el inicio, sin perder objetivos claros.</p></article>
+<article class="author-card"><h3>Inclusión</h3><p>Proceso de identificar y eliminar barreras para la presencia, participación y aprendizaje de todas las personas.</p><p><b>En la escuela:</b> transformar entornos y prácticas, no atribuir toda dificultad al estudiante.</p></article>
+<article class="author-card"><h3>Democracia participativa</h3><p>Participación informada y significativa en decisiones compartidas, con derechos, responsabilidades y límites transparentes.</p><p><b>En la escuela:</b> abrir espacios reales de decisión adecuados a la edad y al asunto.</p></article>
+<article class="author-card"><h3>Convivencia</h3><p>Construcción cotidiana de relaciones respetuosas, justas y seguras; no equivale a ausencia de desacuerdo.</p><p><b>En la escuela:</b> establecer normas legítimas y respuestas educativas ante el daño.</p></article>
+<article class="author-card"><h3>Justicia ecosocial</h3><p>Distribución justa de beneficios, riesgos y responsabilidades ambientales entre grupos sociales y generaciones.</p><p><b>En la escuela:</b> investigar quién obtiene beneficios y quién soporta impactos de una decisión ambiental.</p></article>
+</div>
+</section>
+
+<section class="view" id="debates">
+<div class="intro"><div class="eyebrow">Controversias para pensar</div><h2>Debates pedagógicos</h2><p class="lead">Un espacio para confrontar argumentos, reconocer tensiones y evitar que una perspectiva crítica se convierta en pensamiento cerrado.</p></div>
+<div class="grid">
+<article class="card"><h3>¿Existe una educación neutral?</h3><p><b>Una posición:</b> toda selección curricular y organización escolar incorpora valores y prioridades, aunque no se expliciten.</p><p><b>Otra cuestión:</b> reconocer esa dimensión no autoriza a sustituir el análisis por preferencias personales.</p><p><b>Para debatir:</b> ¿cómo hacer visibles los criterios y proteger la libertad de pensamiento del alumnado?</p></article>
+<article class="card"><h3>¿La escuela reproduce o transforma?</h3><p><b>Reproducción:</b> la institución puede legitimar desigualdades mediante selección, expectativas y distribución desigual de recursos.</p><p><b>Transformación:</b> el acceso al conocimiento, la organización democrática y la acción colectiva abren posibilidades reales.</p><p><b>Para debatir:</b> ¿qué condiciones hacen posible una transformación y cuáles la limitan?</p></article>
+<article class="card"><h3>¿Autoridad o autoritarismo?</h3><p><b>Autoridad pedagógica:</b> responsabilidad, conocimiento, límites justificados y cuidado.</p><p><b>Autoritarismo:</b> obediencia impuesta, arbitrariedad y ausencia de rendición de cuentas.</p><p><b>Para debatir:</b> ¿cómo sostener límites sin humillar ni renunciar a enseñar?</p></article>
+<article class="card"><h3>¿Qué significa inclusión?</h3><p><b>Una tensión:</b> apoyos individualizados pueden ser necesarios, pero no bastan si el entorno sigue generando barreras.</p><p><b>Para debatir:</b> ¿qué debe cambiar en la organización, el currículo y los recursos del centro?</p></article>
+<article class="card"><h3>¿Qué papel político tiene el profesorado?</h3><p><b>Una dimensión:</b> enseñar implica decisiones sobre conocimiento, normas, evaluación y convivencia.</p><p><b>Un límite:</b> el alumnado no debe ser obligado a adoptar la posición política del docente.</p><p><b>Para debatir:</b> ¿cómo combinar compromiso democrático, rigor y autonomía?</p></article>
+<article class="card"><h3>¿El conflicto es siempre negativo?</h3><p><b>Una mirada:</b> el conflicto puede revelar necesidades, injusticias y desacuerdos legítimos.</p><p><b>Otra cautela:</b> no todo conflicto es simétrico ni toda situación admite mediación.</p><p><b>Para debatir:</b> ¿cómo distinguir desacuerdo, daño, discriminación y acoso?</p></article>
+</div>
+<div class="callout"><strong>Reglas de deliberación:</strong> definir términos; presentar razones y evidencias; distinguir descripción y juicio; representar con honestidad la postura contraria; no convertir derechos y dignidad de grupos en objetos de votación; revisar la conclusión si aparecen mejores razones.</div>
+</section>
+
 <section class="view" id="herramientas">
   <div class="intro"><div class="eyebrow">Consulta rápida</div><h2>Herramientas para volver a la práctica</h2><p class="lead">Preguntas breves para preparar una actividad, revisar una situación o conversar con otros docentes.</p></div>
   <h3>Antes de diseñar una actividad</h3>
@@ -957,6 +1105,14 @@ function filterAuthors(){
 }
 authorSearch.addEventListener('input',filterAuthors);
 authorAxis.addEventListener('change',filterAuthors);
+const glossarySearch=document.getElementById('glossarySearch');
+const glossaryCards=[].slice.call(document.querySelectorAll('#glossaryGrid .author-card'));
+const glossaryCount=document.getElementById('glossaryCount');
+if(glossarySearch){glossarySearch.addEventListener('input',function(){
+ const q=glossarySearch.value.trim().toLocaleLowerCase('es');let n=0;
+ glossaryCards.forEach(function(card){const visible=card.innerText.toLocaleLowerCase('es').includes(q);card.hidden=!visible;if(visible)n++});
+ glossaryCount.textContent=n+' de '+glossaryCards.length+' conceptos';
+});}
 
 document.addEventListener('click',function(e){if(!e.target.closest('.search-wrap'))results.classList.remove('show')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');sidebar.classList.remove('open')}});
