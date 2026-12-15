@@ -110,38 +110,61 @@ table{background:#faf3e5}
 #glosario .author-card p{font-size:13px}
 #curriculo .checklist li{align-items:flex-start}
 @media(max-width:700px){#glosario .author-grid{grid-template-columns:1fr}}
+
+/* Navegación reorganizada por áreas */
+.nav-label{margin:19px 12px 7px;padding-top:12px;border-top:1px solid rgba(255,255,255,.2);font-size:10px;letter-spacing:.12em;color:#f5d28f}
+.nav-label:first-of-type{border-top:0;padding-top:0;margin-top:22px}
+.nav{gap:2px}
+.nav button{padding:8px 10px;font-size:12px;line-height:1.35;min-height:34px}
+.nav .ico{width:18px;flex:0 0 18px;font-size:14px}
+.side-note{margin-top:20px}
+@media(max-width:850px){.sidebar{padding-top:18px;padding-bottom:24px}.nav-label{margin-top:16px}}
+
 </style>
 </head>
 <body>
 <div class="shell">
 <aside class="sidebar" id="sidebar">
   <div class="brand"><small>Cuaderno de formación</small><h1>La escuela<br>desde abajo</h1><p>Pedagogía crítica · Educación pública · Emancipación</p></div>
-  <div class="nav-label">Orientación</div>
+  <div class="nav-label">Portada</div>
   <nav class="nav">
     <button class="active" data-view="inicio"><span class="ico">⌂</span>Inicio</button>
-    <button data-view="marco"><span class="ico">◈</span>Marco pedagógico</button>
-    <button data-view="perspectivas"><span class="ico">✊</span>Perspectivas críticas</button>
-    <button data-view="principios"><span class="ico">✳</span>Cinco principios</button>
-    <button data-view="rutina"><span class="ico">◷</span>Rutina de aula</button>
-    <button data-view="docente"><span class="ico">◎</span>Ser docente crítico</button>
-    <button data-view="cuaderno"><span class="ico">▤</span>Cuaderno autobiográfico</button>
-    <button data-view="situaciones"><span class="ico">✊</span>Situaciones de aula</button>
-    <button data-view="diseno"><span class="ico">◩</span>Diseño de clases críticas</button>
-    <button data-view="companeros"><span class="ico">♧</span>Compartir con compañeros</button>
   </nav>
-  <div class="nav-label">Para seguir pensando</div>
+
+  <div class="nav-label">1 · Fundamentos</div>
   <nav class="nav">
-    <button data-view="itinerarios"><span class="ico">▣</span>Itinerarios formativos</button>
-    <button data-view="laboratorio"><span class="ico">⚑</span>Laboratorio de dilemas</button>
-    <button data-view="caja"><span class="ico">＋</span>Caja de herramientas</button>
+    <button data-view="marco"><span class="ico">◈</span>Marco pedagógico</button>
+    <button data-view="perspectivas"><span class="ico">✊</span>Perspectivas</button>
+    <button data-view="principios"><span class="ico">✳</span>Principios básicos</button>
+    <button data-view="debates"><span class="ico">◇</span>Debates pedagógicos</button>
+  </nav>
+
+  <div class="nav-label">2 · En el aula</div>
+  <nav class="nav">
+    <button data-view="docente"><span class="ico">◎</span>Práctica docente</button>
+    <button data-view="rutina"><span class="ico">◷</span>Rutina de aula</button>
+    <button data-view="diseno"><span class="ico">◩</span>Preparar clases</button>
+    <button data-view="situaciones"><span class="ico">✊</span>Situaciones de aula</button>
+    <button data-view="laboratorio"><span class="ico">⚑</span>Casos y dilemas</button>
     <button data-view="curriculo"><span class="ico">◫</span>Currículo oculto</button>
+  </nav>
+
+  <div class="nav-label">3 · Contexto y reflexión</div>
+  <nav class="nav">
+    <button data-view="cuaderno"><span class="ico">▤</span>Cuaderno docente</button>
+    <button data-view="companeros"><span class="ico">♧</span>Trabajo entre docentes</button>
     <button data-view="territorio"><span class="ico">⌖</span>Escuela y territorio</button>
     <button data-view="observatorio"><span class="ico">◉</span>Observatorio educativo</button>
-    <button data-view="glosario"><span class="ico">≡</span>Glosario crítico</button>
-    <button data-view="debates"><span class="ico">◇</span>Debates pedagógicos</button>
-    <button data-view="lecturas"><span class="ico">▧</span>Biblioteca de lecturas</button>
-    <button data-view="fichas"><span class="ico">▤</span>Fichas de autores</button>
-    <button data-view="herramientas"><span class="ico">＋</span>Herramientas de consulta</button>
+  </nav>
+
+  <div class="nav-label">4 · Formación y recursos</div>
+  <nav class="nav">
+    <button data-view="itinerarios"><span class="ico">▣</span>Itinerarios</button>
+    <button data-view="lecturas"><span class="ico">▧</span>Lecturas</button>
+    <button data-view="fichas"><span class="ico">▤</span>Autores</button>
+    <button data-view="glosario"><span class="ico">≡</span>Glosario</button>
+    <button data-view="caja"><span class="ico">＋</span>Recursos para el aula</button>
+    <button data-view="herramientas"><span class="ico">＋</span>Guías rápidas</button>
   </nav>
   <div class="side-note">Una guía de consulta, no un recetario. Las propuestas deben adaptarse al grupo, al contexto, al currículo y a la reflexión profesional.</div>
 </aside>
