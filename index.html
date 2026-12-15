@@ -207,6 +207,38 @@ table{background:#faf3e5}
 .connection-panel button:hover{background:#e2a62b;color:#211b18}
 @media(max-width:600px){.results{right:-48px;width:min(88vw,420px)}.connection-panel{gap:6px;padding:12px}.connection-panel button{font-size:10px}}
 
+
+/* Seguimiento local del aprendizaje */
+.progress-dashboard{margin:28px 0 34px;padding:22px;background:#211b18;color:#fff3df;border-left:9px solid #e2a62b;box-shadow:6px 6px 0 rgba(32,27,24,.13)}
+.progress-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.progress-heading h3{color:#fff3df;font-size:clamp(22px,3vw,29px);margin:7px 0}
+.progress-heading p{max-width:680px;color:#eadcc9;font-size:13px;line-height:1.55;margin:0}
+.progress-total{flex:0 0 130px;text-align:center;background:#e2a62b;color:#211b18;padding:12px}
+.progress-total strong,.progress-total span{display:block}
+.progress-total strong{font:900 27px "Arial Black",Impact,sans-serif}
+.progress-total span{font-size:10px;font-weight:800;text-transform:uppercase}
+.progress-overall{display:flex;align-items:center;gap:12px;margin:20px 0}
+.progress-track{height:9px;background:#57483b;flex:1;overflow:hidden}
+.progress-track span{display:block;height:100%;width:0;background:#e2a62b;transition:width .2s ease}
+.progress-overall strong{min-width:42px;text-align:right;color:#e2a62b;font-size:12px}
+.progress-pathways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.progress-pathway{padding:12px;background:#302720;border:1px solid #65513e}
+.progress-pathway-heading{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;margin-bottom:8px}
+.progress-pathway-heading strong{font-size:12px;line-height:1.4;color:#fff3df}
+.progress-pathway-heading span{font-size:11px;color:#e2a62b;font-weight:900;white-space:nowrap}
+.progress-pathway .progress-track{height:5px;background:#65513e}
+.progress-pathway small{display:block;margin-top:6px;color:#d7c6ae;font-size:10px}
+.progress-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+.progress-actions button,.module-progress-toggle{border:2px solid #e2a62b;padding:9px 13px;font-size:11px;font-weight:900;cursor:pointer}
+.progress-primary{background:#e2a62b;color:#211b18}
+.progress-reset{background:transparent;color:#fff3df}
+.progress-privacy{font-size:10px;line-height:1.5;color:#cbb9a2;margin:13px 0 0}
+.module-progress-action{margin-top:13px;padding-top:10px;border-top:1px dashed #c8b69b}
+.module-progress-toggle{background:#211b18;color:#fff3df}
+.module-progress-toggle.is-complete{background:#e2a62b;color:#211b18}
+.module.module-completed summary span{background:#e2a62b;color:#211b18}
+@media(max-width:600px){.progress-dashboard{padding:16px}.progress-heading{display:block}.progress-total{display:inline-block;margin-top:12px}.progress-pathways{grid-template-columns:1fr}.progress-actions{display:grid}.progress-actions button{width:100%}}
+
 </style>
 </head>
 <body>
@@ -1760,6 +1792,113 @@ document.querySelectorAll('.resource-download').forEach(function(button){
   setTimeout(function(){URL.revokeObjectURL(url)},1000);
  });
 });
+
+
+/* Seguimiento local de los itinerarios formativos */
+const progressKey='lesd-learning-progress-v1';
+let completedModules=[];
+try{
+ const saved=JSON.parse(localStorage.getItem(progressKey)||'[]');
+ if(Array.isArray(saved))completedModules=saved.filter(function(x){return typeof x==='string'});
+}catch(error){completedModules=[]}
+const pathways=[].slice.call(document.querySelectorAll('#itinerarios .pathway'));
+const progressModules=[];
+pathways.forEach(function(pathway,pathIndex){
+ const title=pathway.querySelector('h3')?.textContent.trim()||('Itinerario '+(pathIndex+1));
+ const modules=[].slice.call(pathway.querySelectorAll('details.module'));
+ modules.forEach(function(module,moduleIndex){
+  const key=pathIndex+'-'+moduleIndex;
+  const moduleTitle=module.querySelector('summary')?.textContent.replace(/^Módulo\s*\d+\s*/i,'').trim()||('Módulo '+(moduleIndex+1));
+  module.dataset.progressKey=key;
+  progressModules.push({key:key,title:moduleTitle,pathwayTitle:title,pathwayIndex:pathIndex,moduleIndex:moduleIndex,element:module});
+  const body=module.querySelector('.module-body');
+  if(body){
+   const action=document.createElement('div');
+   action.className='module-progress-action';
+   const button=document.createElement('button');
+   button.type='button';
+   button.className='module-progress-toggle';
+   button.dataset.progressToggle=key;
+   action.appendChild(button);
+   body.appendChild(action);
+  }
+ });
+});
+const progressPanel=document.createElement('section');
+progressPanel.className='progress-dashboard';
+progressPanel.id='learningProgress';
+progressPanel.setAttribute('aria-label','Seguimiento de los itinerarios formativos');
+progressPanel.innerHTML='<div class="progress-heading"><div><span class="tag">Tu recorrido</span><h3>Seguimiento del aprendizaje</h3><p>Marca cada módulo cuando hayas trabajado sus contenidos y realizado sus actividades. Puedes avanzar a tu ritmo y retomar la formación cuando quieras.</p></div><div class="progress-total"><strong id="progressTotal">0/24</strong><span>módulos completados</span></div></div><div class="progress-overall"><div class="progress-track"><span id="progressOverallBar"></span></div><strong id="progressPercent">0 %</strong></div><div class="progress-pathways" id="progressPathways"></div><div class="progress-actions"><button type="button" id="continueLearning" class="progress-primary">Continuar mi formación</button><button type="button" id="resetLearning" class="progress-reset">Restablecer progreso</button></div><p class="progress-privacy">El progreso se guarda únicamente en este navegador y dispositivo. No se crea una cuenta ni se almacenan datos del alumnado. Si borras los datos del navegador, puedes perder este registro.</p>';
+const learningGuide=document.querySelector('#itinerarios .learning-guide');
+if(learningGuide)learningGuide.insertAdjacentElement('afterend',progressPanel);
+const progressPathways=document.getElementById('progressPathways');
+function saveProgress(){
+ try{localStorage.setItem(progressKey,JSON.stringify(completedModules));return true}
+ catch(error){return false}
+}
+function renderProgress(){
+ const total=progressModules.length;
+ const count=progressModules.filter(function(m){return completedModules.includes(m.key)}).length;
+ const percent=total?Math.round(count/total*100):0;
+ document.getElementById('progressTotal').textContent=count+'/'+total;
+ document.getElementById('progressPercent').textContent=percent+' %';
+ document.getElementById('progressOverallBar').style.width=percent+'%';
+ progressPathways.innerHTML='';
+ pathways.forEach(function(pathway,index){
+  const group=progressModules.filter(function(m){return m.pathwayIndex===index});
+  const done=group.filter(function(m){return completedModules.includes(m.key)}).length;
+  const card=document.createElement('div');
+  card.className='progress-pathway';
+  const heading=document.createElement('div');
+  heading.className='progress-pathway-heading';
+  const name=document.createElement('strong');
+  name.textContent=(index+1).toString().padStart(2,'0')+' · '+(pathway.querySelector('h3')?.textContent.trim()||'Itinerario');
+  const status=document.createElement('span');
+  status.textContent=done+'/'+group.length;
+  heading.append(name,status);
+  const track=document.createElement('div');
+  track.className='progress-track';
+  const bar=document.createElement('span');
+  bar.style.width=(group.length?done/group.length*100:0)+'%';
+  track.appendChild(bar);
+  const state=document.createElement('small');
+  state.textContent=done===group.length?'Itinerario completado':done===0?'Aún sin comenzar':'En curso';
+  card.append(heading,track,state);
+  progressPathways.appendChild(card);
+ });
+ progressModules.forEach(function(module){
+  const done=completedModules.includes(module.key);
+  const button=document.querySelector('[data-progress-toggle="'+module.key+'"]');
+  if(button){
+   button.textContent=done?'✓ Módulo completado · Marcar como pendiente':'Marcar módulo como completado';
+   button.setAttribute('aria-pressed',done?'true':'false');
+   button.classList.toggle('is-complete',done);
+  }
+  module.element.classList.toggle('module-completed',done);
+ });
+}
+document.querySelectorAll('[data-progress-toggle]').forEach(function(button){
+ button.addEventListener('click',function(){
+  const key=button.dataset.progressToggle;
+  completedModules=completedModules.includes(key)?completedModules.filter(function(x){return x!==key}):completedModules.concat(key);
+  saveProgress();
+  renderProgress();
+ });
+});
+document.getElementById('continueLearning').addEventListener('click',function(){
+ const next=progressModules.find(function(m){return !completedModules.includes(m.key)});
+ if(!next){document.getElementById('learningProgress').scrollIntoView({behavior:'smooth',block:'center'});return}
+ next.element.open=true;
+ show('itinerarios');
+ setTimeout(function(){next.element.scrollIntoView({behavior:'smooth',block:'center'});},100);
+});
+document.getElementById('resetLearning').addEventListener('click',function(){
+ if(!window.confirm('¿Quieres borrar todo el progreso de los seis itinerarios en este navegador?'))return;
+ completedModules=[];
+ try{localStorage.removeItem(progressKey)}catch(error){}
+ renderProgress();
+});
+renderProgress();
 
 document.addEventListener('click',function(e){if(!e.target.closest('.search-wrap'))results.classList.remove('show')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');sidebar.classList.remove('open')}});
