@@ -120,6 +120,27 @@ table{background:#faf3e5}
 .side-note{margin-top:20px}
 @media(max-width:850px){.sidebar{padding-top:18px;padding-bottom:24px}.nav-label{margin-top:16px}}
 
+
+/* Cuaderno docente: ficha de reflexión imprimible */
+.reflection-sheet{background:#fffdf8;border:2px solid #211b18;padding:25px;margin:22px 0;color:#211b18}
+.reflection-sheet-head{border-bottom:5px solid #a51f24;padding-bottom:13px;margin-bottom:16px}
+.reflection-sheet-head h3{font-size:25px;margin:7px 0;color:#a51f24}
+.reflection-sheet-head p{margin:0;font:14px Georgia,serif}
+.reflection-meta{display:flex;justify-content:space-between;gap:15px;font-size:11px;font-weight:700;margin:14px 0}
+.reflection-field{margin:15px 0;break-inside:avoid}
+.reflection-field strong{display:block;color:#a51f24;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.reflection-field p{font-size:11px;margin:3px 0 7px;color:#55483e}
+.reflection-write{height:48px;border-bottom:1px solid #b8aa96;background:repeating-linear-gradient(to bottom,transparent 0,transparent 22px,#ded4c5 23px,#ded4c5 24px)}
+.reflection-sheet-foot{border-top:2px solid #e2a62b;margin-top:18px;padding-top:9px;font-size:10px;font-weight:700}
+@media print{
+ body.print-reflection-sheet *{visibility:hidden!important}
+ body.print-reflection-sheet #reflection-sheet,body.print-reflection-sheet #reflection-sheet *{visibility:visible!important}
+ body.print-reflection-sheet #reflection-sheet{position:absolute;left:0;top:0;width:100%;margin:0;padding:12mm;border:0;box-shadow:none;background:#fff}
+ body.print-reflection-sheet #reflection-sheet .reflection-write{height:43px}
+ body.print-reflection-sheet .no-print{display:none!important}
+}
+@media(max-width:600px){.reflection-meta{display:grid}.reflection-sheet{padding:16px}}
+
 </style>
 </head>
 <body>
@@ -436,7 +457,37 @@ table{background:#faf3e5}
     <li><input type="checkbox"> El texto ofrece preguntas o herramientas útiles, no solo una opinión.</li>
     <li><input type="checkbox"> La publicación no perjudica a personas ni compromete mi deber profesional.</li>
   </ul>
-  <div class="warning"><strong>Regla de oro:</strong> la experiencia del alumnado no es materia prima de libre disposición para el relato del docente. Protege su dignidad y privacidad. Si una situación no puede contarse sin hacer reconocible a alguien, no la publiques: puedes reflexionar sobre el aprendizaje profesional de forma abstracta o utilizar un caso hipotético.</div>
+  <h3>8. Una sesión de reflexión en 20 minutos</h3>
+  <p>Cuando no sepas por dónde empezar, utiliza esta secuencia breve. No pretende resolver una situación compleja en una sola sesión: sirve para ordenar preguntas y decidir qué merece una revisión más profunda.</p>
+  <div class="steps">
+    <div class="step"><div><h4>Minutos 0–3 · Delimitar la escena</h4><p>Elige un episodio concreto y formula una pregunta. Evita empezar con juicios globales como «este grupo no quiere aprender».</p></div></div>
+    <div class="step"><div><h4>Minutos 3–7 · Separar hechos e interpretaciones</h4><p>Anota qué observaste, qué escuchaste y qué datos tienes. Después identifica qué estás suponiendo y qué información te falta.</p></div></div>
+    <div class="step"><div><h4>Minutos 7–12 · Ampliar la mirada</h4><p>Examina factores didácticos, relacionales, materiales, institucionales y sociales. Busca al menos una explicación alternativa a tu primera interpretación.</p></div></div>
+    <div class="step"><div><h4>Minutos 12–17 · Pensar alternativas</h4><p>Formula un cambio pequeño y viable. Anticipa a quién puede beneficiar, qué barreras podrían continuar y qué efectos no deseados conviene vigilar.</p></div></div>
+    <div class="step"><div><h4>Minutos 17–20 · Decidir qué observar</h4><p>Define una señal concreta que te permita valorar el cambio: participación distribuida, comprensión individual, calidad de las preguntas, acceso a los materiales o percepción del grupo.</p></div></div>
+  </div>
+  <h3>9. Revisión mensual: aprender de varias escenas</h3>
+  <div class="grid">
+    <article class="card"><h4>Buscar patrones</h4><p>¿Qué situaciones se repiten? ¿En qué grupos, momentos o tareas aparecen? ¿A quién afectan y a quién dejan al margen?</p></article>
+    <article class="card"><h4>Contrastar la mirada</h4><p>¿Qué explicaciones he dado por buenas demasiado pronto? ¿Qué diría un compañero con otra experiencia? ¿Qué evidencia podría contradecirme?</p></article>
+    <article class="card"><h4>Revisar decisiones</h4><p>¿Qué cambios he probado? ¿Qué resultados observé? ¿Qué condiciones facilitaron o dificultaron su aplicación?</p></article>
+    <article class="card"><h4>Elegir un compromiso</h4><p>¿Qué práctica concreta quiero mantener, modificar o dejar de hacer durante el próximo mes? ¿Cómo sabré si mejora?</p></article>
+  </div>
+  <h3>10. Ficha de reflexión para imprimir</h3>
+  <p>Una hoja de trabajo para una sesión individual o para preparar una conversación profesional. No se guarda en esta web: puedes imprimirla y completarla en papel o utilizarla como guía en tu diario independiente.</p>
+  <div class="toolbar no-print"><button class="action" id="printReflectionBtn" type="button">Imprimir ficha de reflexión</button><span class="small muted">La ficha se imprime sin el resto de la página.</span></div>
+  <div class="reflection-sheet" id="reflection-sheet">
+    <div class="reflection-sheet-head"><div class="eyebrow">La escuela desde abajo · Cuaderno docente</div><h3>Ficha de reflexión sobre la práctica</h3><p>Analizar una situación para comprenderla y mejorar la intervención educativa.</p></div>
+    <div class="reflection-meta"><span>Fecha: ____________________</span><span>Etapa / contexto: ____________________</span></div>
+    <div class="reflection-field"><strong>1. La situación</strong><p>¿Qué ocurrió? Describe una escena concreta sin identificar a ninguna persona.</p><div class="reflection-write"></div></div>
+    <div class="reflection-field"><strong>2. Hechos e interpretaciones</strong><p>¿Qué observé directamente? ¿Qué estoy suponiendo? ¿Qué información me falta?</p><div class="reflection-write"></div></div>
+    <div class="reflection-field"><strong>3. Factores que pudieron influir</strong><p>Considera la enseñanza, las relaciones, los recursos, la organización y el contexto.</p><div class="reflection-write"></div></div>
+    <div class="reflection-field"><strong>4. Otras perspectivas</strong><p>¿Qué explicación alternativa existe? ¿Cómo podría comprenderlo otra persona implicada?</p><div class="reflection-write"></div></div>
+    <div class="reflection-field"><strong>5. Alternativa que voy a probar</strong><p>¿Qué cambio concreto puedo introducir? ¿Qué apoyos y límites debo prever?</p><div class="reflection-write"></div></div>
+    <div class="reflection-field"><strong>6. Evidencias para revisar el cambio</strong><p>¿Qué observaré para valorar sus efectos en el aprendizaje, la participación y la inclusión?</p><div class="reflection-write"></div></div>
+    <div class="reflection-sheet-foot">Protege la confidencialidad. No incluyas nombres, datos personales ni detalles que permitan identificar al alumnado, sus familias o compañeros.</div>
+  </div>
+  <div class="callout"><strong>Una última cautela:</strong> reflexionar críticamente no significa responsabilizar al docente de todos los problemas del sistema. Permite distinguir qué está en nuestra mano cambiar, qué requiere trabajo colectivo y qué depende de condiciones institucionales y materiales que deben hacerse visibles y reclamarse.</div>
 </section>
 
 <section class="view" id="situaciones">
@@ -1137,6 +1188,14 @@ if(glossarySearch){glossarySearch.addEventListener('input',function(){
  glossaryCount.textContent=n+' de '+glossaryCards.length+' conceptos';
 });}
 
+const printReflectionBtn=document.getElementById('printReflectionBtn');
+if(printReflectionBtn){
+ printReflectionBtn.addEventListener('click',function(){
+  document.body.classList.add('print-reflection-sheet');
+  window.print();
+ });
+ window.addEventListener('afterprint',function(){document.body.classList.remove('print-reflection-sheet')});
+}
 document.addEventListener('click',function(e){if(!e.target.closest('.search-wrap'))results.classList.remove('show')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');sidebar.classList.remove('open')}});
 })();
