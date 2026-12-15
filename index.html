@@ -141,6 +141,19 @@ table{background:#faf3e5}
 }
 @media(max-width:600px){.reflection-meta{display:grid}.reflection-sheet{padding:16px}}
 
+
+/* Banco de recursos docentes */
+.resource-toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 15px;background:#211b18;color:#fff3df;border-left:7px solid #e2a62b;margin:22px 0;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.resource-card{position:relative;background:#faf3e5;border:1px solid #c8b69b;border-top:7px solid #a51f24;padding:22px;box-shadow:4px 4px 0 rgba(32,27,24,.12);display:flex;flex-direction:column;align-items:flex-start}
+.resource-number{position:absolute;right:17px;top:10px;font:900 34px "Arial Black",Impact,sans-serif;color:#e2a62b}
+.resource-card .tag{padding-right:48px;color:#a51f24;font-size:10px}
+.resource-card h3{font-size:21px;margin:9px 0}
+.resource-card p,.resource-card li{font-size:13px;line-height:1.55}
+.resource-card ul{padding-left:18px;margin:4px 0 17px}
+.resource-card button{margin-top:auto}
+@media(max-width:700px){.resource-grid{grid-template-columns:1fr}.resource-toolbar{display:grid}}
+
 </style>
 </head>
 <body>
@@ -994,9 +1007,57 @@ table{background:#faf3e5}
 </section>
 
 <section class="view" id="caja">
-<div class="intro"><div class="eyebrow">Recursos transferibles</div><h2>Caja de herramientas para el aula</h2><p class="lead">Estrategias adaptables a distintas materias, edades y contextos. Cada herramienta debe estar al servicio de un aprendizaje claro, no de la novedad metodológica.</p></div>
+<div class="intro"><div class="eyebrow">Materiales para llevar a la práctica</div><h2>Banco de recursos docentes</h2><p class="lead">Fichas de trabajo editables para planificar, observar, analizar y revisar la práctica. Están pensadas para distintas etapas y materias: adapta cada documento a tu contexto, al currículo y a los acuerdos del centro.</p></div>
+<div class="callout"><strong>Cómo utilizar los materiales:</strong> descarga cada ficha en formato Markdown (.md), ábrela con un editor de texto o una aplicación compatible y modifica sus apartados. También puedes imprimirla desde tu editor. No introduzcas nombres, datos personales ni información confidencial del alumnado.</div>
+<div class="resource-toolbar"><span id="resourceCount">7 materiales disponibles</span><span>Formato editable · Descarga individual</span></div>
+<div class="resource-grid">
+<article class="resource-card">
+<div class="resource-number">01</div><div class="tag">Planificación didáctica</div><h3>Diseño de una situación de aprendizaje</h3>
+<p>Para pasar de una intención pedagógica a una propuesta con objetivos, enseñanza explícita, actividad intelectual y evaluación.</p>
+<ul><li>Contexto y sentido de la propuesta.</li><li>Aprendizajes y criterios de evaluación.</li><li>Secuencia, apoyos y participación.</li><li>Evidencias individuales y colectivas.</li></ul>
+<button class="action resource-download" data-resource="planificacion">Descargar ficha</button>
+</article>
+<article class="resource-card">
+<div class="resource-number">02</div><div class="tag">Justicia curricular</div><h3>Auditoría de materiales y currículo</h3>
+<p>Para revisar qué conocimientos, referentes, voces y experiencias aparecen en una unidad y cuáles quedan fuera.</p>
+<ul><li>Representación y diversidad de referentes.</li><li>Estereotipos y ausencias.</li><li>Supuestos materiales y culturales.</li><li>Propuestas de mejora justificadas.</li></ul>
+<button class="action resource-download" data-resource="auditoria">Descargar ficha</button>
+</article>
+<article class="resource-card">
+<div class="resource-number">03</div><div class="tag">Observación de aula</div><h3>Registro de observación docente</h3>
+<p>Para recoger evidencias de participación, comprensión, interacción y barreras sin convertir impresiones en diagnósticos.</p>
+<ul><li>Situación observada y objetivo.</li><li>Hechos y evidencias descriptivas.</li><li>Distribución de voz y tareas.</li><li>Preguntas e hipótesis para contrastar.</li></ul>
+<button class="action resource-download" data-resource="observacion">Descargar ficha</button>
+</article>
+<article class="resource-card">
+<div class="resource-number">04</div><div class="tag">Cooperación y evaluación</div><h3>Rúbrica de participación y cooperación</h3>
+<p>Para valorar procesos cooperativos sin confundir hablar mucho, asumir el liderazgo o terminar rápido con aprender mejor.</p>
+<ul><li>Contribución y responsabilidad.</li><li>Escucha y construcción compartida.</li><li>Uso de evidencias y revisión.</li><li>Aprendizaje individual y colectivo.</li></ul>
+<button class="action resource-download" data-resource="rubrica">Descargar ficha</button>
+</article>
+<article class="resource-card">
+<div class="resource-number">05</div><div class="tag">Inclusión y equidad</div><h3>Análisis de barreras de aprendizaje</h3>
+<p>Para identificar obstáculos presentes en la tarea, los materiales, la organización y la evaluación, y decidir apoyos proporcionados.</p>
+<ul><li>Barreras de acceso y comprensión.</li><li>Participación y expresión.</li><li>Supuestos de recursos y apoyos externos.</li><li>Medidas, responsables y seguimiento.</li></ul>
+<button class="action resource-download" data-resource="barreras">Descargar ficha</button>
+</article>
+<article class="resource-card">
+<div class="resource-number">06</div><div class="tag">Diálogo y pensamiento crítico</div><h3>Preparación de debates y controversias</h3>
+<p>Para organizar deliberaciones rigurosas, con fuentes contrastables, libertad de conciencia y protección de la dignidad.</p>
+<ul><li>Pregunta y objetivos curriculares.</li><li>Fuentes, conceptos y evidencias.</li><li>Normas de deliberación.</li><li>Evaluación de argumentos y síntesis.</li></ul>
+<button class="action resource-download" data-resource="debate">Descargar ficha</button>
+</article>
+<article class="resource-card">
+<div class="resource-number">07</div><div class="tag">Mejora de la práctica</div><h3>Revisión de una intervención docente</h3>
+<p>Para analizar qué se hizo, qué efectos tuvo y qué cambios merece la pena probar, sin atribuir al docente problemas estructurales.</p>
+<ul><li>Propósito y contexto.</li><li>Evidencias y resultados.</li><li>Factores y límites.</li><li>Decisión de mejora y revisión.</li></ul>
+<button class="action resource-download" data-resource="revision">Descargar ficha</button>
+</article>
+</div>
+<div class="soft"><strong>Un criterio común:</strong> las fichas no sustituyen el juicio profesional ni los protocolos del centro. Sirven para formular mejores preguntas, hacer visibles los criterios y documentar decisiones de manera proporcionada.</div>
+<h3>Ocho estrategias para acompañar los materiales</h3>
 <div class="grid">
-<article class="card"><h3>1. Pregunta problematizadora</h3><p>Presenta una situación, dato, texto, imagen o problema que admita investigación. Pide al alumnado que formule preguntas antes de ofrecer explicaciones.</p><p><b>Secuencia:</b> observar · preguntar · formular hipótesis · investigar · revisar.</p><p><b>Evita:</b> preguntas-trampa con una respuesta ideológica ya decidida.</p></article>
+<article class="card"><h3>1. Pregunta problematizadora</h3><p>Parte de una situación, dato, texto, imagen o problema que admita investigación. Pide al alumnado que formule preguntas antes de ofrecer explicaciones.</p><p><b>Secuencia:</b> observar · preguntar · formular hipótesis · investigar · revisar.</p><p><b>Evita:</b> preguntas-trampa con una respuesta ideológica ya decidida.</p></article>
 <article class="card"><h3>2. Lectura crítica de fuentes</h3><p>Compara fuentes atendiendo a autoría, fecha, propósito, evidencias, silencios y contexto.</p><p><b>Secuencia:</b> identificar · contextualizar · contrastar · justificar conclusiones.</p><p><b>Evita:</b> presentar todas las fuentes como igualmente fiables.</p></article>
 <article class="card"><h3>3. Debate con garantías</h3><p>Define una pregunta acotada, criterios de evidencia, turnos y límites frente a la deshumanización.</p><p><b>Secuencia:</b> preparación individual · intercambio · contraste · síntesis.</p><p><b>Evita:</b> convertir la dignidad o los derechos de un grupo en objeto de votación.</p></article>
 <article class="card"><h3>4. Cooperación con responsabilidad</h3><p>Asigna una meta común y responsabilidades rotatorias, con evidencia de aprendizaje individual.</p><p><b>Secuencia:</b> objetivo · roles · seguimiento · producto común · reflexión individual.</p><p><b>Evita:</b> que el grupo oculte la falta de participación o cargue el trabajo en una persona.</p></article>
@@ -1196,6 +1257,342 @@ if(printReflectionBtn){
  });
  window.addEventListener('afterprint',function(){document.body.classList.remove('print-reflection-sheet')});
 }
+
+const resourceDocuments = {
+planificacion: {
+name:"01_diseno_situacion_aprendizaje",
+title:"Ficha 01 · Diseño de una situación de aprendizaje",
+body:`# Diseño de una situación de aprendizaje
+
+## 1. Contexto y sentido
+- Etapa, nivel y materia:
+- Grupo y contexto relevante (sin datos identificables):
+- Necesidad, pregunta o situación de partida:
+- ¿Por qué merece la pena aprender esto?
+
+## 2. Aprendizajes curriculares
+- Competencias específicas:
+- Criterios de evaluación:
+- Saberes básicos / contenidos:
+- Conocimientos y procedimientos que debo enseñar explícitamente:
+
+## 3. Propósito y evidencias
+- Al finalizar, el alumnado podrá...
+- Evidencias observables de aprendizaje:
+- ¿Cómo comprobaré el aprendizaje individual?
+- ¿Cómo valorar el proceso y el producto colectivo?
+
+## 4. Secuencia didáctica
+| Fase | Actividad del alumnado | Enseñanza y apoyos | Tiempo |
+|---|---|---|---|
+| Activación y pregunta | | | |
+| Enseñanza explícita | | | |
+| Práctica e investigación | | | |
+| Elaboración y comunicación | | | |
+| Evaluación y revisión | | | |
+
+## 5. Participación e inclusión
+- Barreras previsibles:
+- Apoyos y alternativas de acceso:
+- Opciones para expresar lo aprendido:
+- Cómo distribuiré voz, tareas y decisiones:
+- Recursos que se presuponen y cómo evitar desigualdades:
+
+## 6. Evaluación
+- Criterios conocidos por el alumnado:
+- Instrumentos y momentos:
+- Retroalimentación y oportunidad de mejora:
+- Cómo evitar que el resultado grupal oculte aprendizajes individuales:
+
+## 7. Revisión docente
+- ¿Qué funcionó y qué evidencias lo muestran?
+- ¿Quién participó menos y qué pudo influir?
+- ¿Qué cambiaría en una nueva aplicación?
+- ¿Qué límites o condiciones debo reconocer?
+
+**Comprobación final:** rigor curricular · enseñanza explícita · accesibilidad · participación significativa · evaluación transparente · libertad de pensamiento.`
+},
+auditoria: {
+name:"02_auditoria_curriculo_y_materiales",
+title:"Ficha 02 · Auditoría de currículo y materiales",
+body:
+`# Auditoría de currículo y materiales didácticos
+
+## 1. Identificación
+- Unidad, tema o material:
+- Materia y nivel:
+- Objetivos curriculares:
+- Materiales y fuentes revisadas:
+
+## 2. Representación y conocimiento
+- ¿Quién aparece como autor, protagonista, experto o referente?
+- ¿Qué grupos aparecen vinculados a estereotipos o papeles repetidos?
+- ¿Qué conocimientos se presentan como universales y cuáles se contextualizan?
+- ¿Qué voces, aportaciones o perspectivas están ausentes?
+- ¿Las fuentes permiten conocer autoría, fecha, contexto y propósito?
+
+## 3. Supuestos y barreras
+- ¿Se presupone acceso a dispositivos, conexión, espacio, tiempo o apoyo familiar?
+- ¿La lectura, el lenguaje o el formato crean barreras evitables?
+- ¿Se ofrecen distintas vías de acceso y expresión?
+- ¿Los ejemplos reflejan diversidad sin convertir a nadie en representante de un colectivo?
+
+## 4. Expectativas y evaluación
+- ¿Qué ideas previas tengo sobre la capacidad del alumnado?
+- ¿Qué evidencias sostienen esas expectativas?
+- ¿Los criterios son explícitos y pertinentes?
+- ¿Se valora el conocimiento o aspectos accesorios no previstos?
+
+## 5. Registro de hallazgos
+| Hallazgo concreto | Evidencia / ejemplo | Posible efecto | Prioridad |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+## 6. Propuestas de mejora
+- Qué mantendría y por qué:
+- Qué modificaría:
+- Qué fuente o referente incorporaría:
+- Qué barrera eliminaría:
+- Cómo comprobaré si la modificación mejora el acceso y el aprendizaje:
+
+**Cuidado:** analizar materiales no significa exigir una representación mecánica de todos los grupos en cada unidad. La selección debe responder al conocimiento, al contexto y a criterios de rigor.`
+},
+observacion: {
+name:"03_registro_observacion_aula",
+title:"Ficha 03 · Registro de observación de aula",
+body:
+`# Registro de observación de aula
+
+**Finalidad:** recoger evidencias para comprender una situación y revisar la enseñanza. No es un instrumento diagnóstico ni una clasificación de estudiantes.
+
+## 1. Marco de observación
+- Fecha / sesión:
+- Etapa, grupo o contexto (sin nombres):
+- Actividad y objetivo de aprendizaje:
+- Aspecto que quiero observar:
+- Qué datos necesito y cómo los recogeré:
+
+## 2. Registro descriptivo
+| Momento / situación | Qué vi o escuché (hechos) | Evidencia disponible |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+## 3. Participación y acceso
+- ¿Cómo se distribuyeron la palabra y las tareas?
+- ¿Quién pudo acceder a los materiales y a las instrucciones?
+- ¿Qué formas de participación aparecieron además de hablar en público?
+- ¿Qué apoyos se utilizaron?
+- ¿Qué barreras o interrupciones observé?
+
+## 4. Comprensión y aprendizaje
+- ¿Qué explicaciones, procedimientos o producciones muestran comprensión?
+- ¿Qué errores o dudas se repitieron?
+- ¿Qué parte de la enseñanza pudo necesitar más claridad o práctica?
+- ¿Qué evidencia individual tengo?
+
+## 5. Interpretación provisional
+- Mi primera hipótesis:
+- Otras explicaciones posibles:
+- Qué información falta:
+- Qué no puedo concluir con estos datos:
+
+## 6. Próximo paso
+- Cambio o pregunta que probaré:
+- Qué observaré en la siguiente sesión:
+- Con quién conviene contrastar la interpretación:
+
+**Regla de registro:** describe acciones y condiciones; evita etiquetas personales, inferencias sobre intenciones y datos que permitan identificar a alguien.`
+},
+rubrica: {
+name:"04_rubrica_participacion_cooperacion",
+title:"Ficha 04 · Rúbrica de participación y cooperación",
+body:
+`# Rúbrica de participación y aprendizaje cooperativo
+
+**Uso:** adaptar los indicadores al objetivo y explicarlos antes de la tarea. No debe convertirse en una puntuación de popularidad, extroversión o cantidad de intervenciones.
+
+Escala orientativa: 1 = necesita apoyo frecuente · 2 = en desarrollo · 3 = adecuado · 4 = consistente y autónomo.
+
+| Dimensión | 1 · Necesita apoyo | 2 · En desarrollo | 3 · Adecuado | 4 · Consistente |
+|---|---|---|---|---|
+| Responsabilidad | Necesita ayuda para asumir una tarea | Cumple parte de su responsabilidad | Cumple la tarea acordada | Cumple y ayuda a coordinar sin acaparar |
+| Escucha y respeto | Interrumpe o no considera aportaciones | Escucha con recordatorios | Escucha y responde con respeto | Integra y desarrolla aportaciones ajenas |
+| Contribución al objetivo | Aún no conecta su tarea con la meta | Contribuye de forma irregular | Aporta al objetivo común | Ayuda al grupo a mantener el foco |
+| Argumentación y evidencias | Expresa conclusiones sin justificación | Ofrece razones todavía poco desarrolladas | Justifica con razones o evidencias pertinentes | Contrasta, matiza y revisa sus argumentos |
+| Revisión y mejora | Le cuesta utilizar la devolución | Revisa con orientación | Utiliza la retroalimentación | Identifica mejoras y explica sus decisiones |
+
+## Evidencias que recogeré
+- Producto o proceso observado:
+- Aportaciones escritas, orales, prácticas u otras:
+- Evidencia de comprensión individual:
+- Autoevaluación:
+- Coevaluación guiada:
+
+## Interpretación y devolución
+- Fortalezas observadas:
+- Un siguiente paso concreto:
+- Apoyo que facilitaría avanzar:
+- ¿Qué aspectos de la organización del grupo debo revisar?
+
+**Importante:** no penalizar automáticamente el silencio, la necesidad de tiempo, la comunicación alternativa o una forma distinta de participar. Valorar el aprendizaje y la contribución con criterios transparentes.`
+},
+barreras: {
+name:"05_analisis_barreras_aprendizaje",
+title:"Ficha 05 · Análisis de barreras de aprendizaje",
+body:
+`# Análisis de barreras de aprendizaje y participación
+
+## 1. Aprendizaje que se pretende
+- Objetivo curricular:
+- Qué debe comprender o demostrar el alumnado:
+- Qué aspectos son esenciales y cuáles son solo el formato elegido:
+
+## 2. Barreras que pueden aparecer
+Marca y describe solo las que sean pertinentes:
+- [ ] Acceso físico, sensorial o digital.
+- [ ] Lectura, lenguaje, instrucciones o vocabulario.
+- [ ] Conocimientos previos no enseñados o no activados.
+- [ ] Tiempo, ritmo o carga de trabajo.
+- [ ] Recursos económicos, dispositivos o conectividad.
+- [ ] Exposición pública, interacción o formato único de respuesta.
+- [ ] Organización de grupos, roles o turnos.
+- [ ] Evaluación que mide una dificultad ajena al objetivo.
+- [ ] Otras:
+
+## 3. Análisis
+| Barrera observada | A quién o a qué situación afecta | Evidencia | Cambio posible |
+|---|---|---|---|
+| | | | |
+| | | | |
+
+## 4. Diseño de apoyos
+- Qué puedo anticipar desde el diseño:
+- Qué instrucciones o modelos debo hacer explícitos:
+- Qué alternativas de acceso puedo ofrecer:
+- Qué opciones de expresión son compatibles con el objetivo:
+- Qué apoyos individualizados o coordinación pueden ser necesarios:
+
+## 5. Seguimiento
+- Qué evidencia mostrará mayor acceso y participación:
+- Cómo comprobaré que se mantiene el aprendizaje exigente:
+- Cuándo revisaré las medidas:
+- Con quién debo coordinarme según los procedimientos del centro:
+
+**Principio:** transformar barreras del entorno no significa atribuir automáticamente toda dificultad al contexto. Hay que escuchar, observar, coordinar y ajustar con respeto a cada persona.`
+},
+debate: {
+name:"06_preparacion_debate_aula",
+title:"Ficha 06 · Preparación de debates y controversias",
+body:
+`# Preparación de debates y controversias en el aula
+
+## 1. Pertinencia curricular
+- Pregunta de debate:
+- Relación con objetivos y contenidos:
+- Qué conocimientos deben enseñarse antes:
+- Qué conceptos necesitan definición:
+
+## 2. Fuentes y evidencias
+| Fuente / autoría | Fecha y contexto | Qué aporta | Límites o preguntas |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+
+- ¿Qué afirmaciones son hechos verificables?
+- ¿Qué aspectos son interpretaciones, valores o propuestas?
+- ¿Hay evidencia suficiente y de calidad?
+- ¿Se están presentando como equivalentes posiciones con respaldo muy desigual?
+
+## 3. Garantías de deliberación
+- Cómo se preparará la participación:
+- Qué formatos alternativos habrá para intervenir:
+- Cómo se distribuirán turnos y tiempos:
+- Cómo se tratarán las afirmaciones no fundamentadas:
+- Qué límites protegen la dignidad y seguridad de las personas:
+- Cómo se evitará pedir al alumnado que exponga vivencias personales:
+
+## 4. Desarrollo
+1. Preparación individual y lectura de fuentes.
+2. Formulación de argumentos y preguntas.
+3. Intercambio moderado y contraste de evidencias.
+4. Síntesis de acuerdos, desacuerdos y cuestiones abiertas.
+5. Reflexión individual sobre cómo cambió o se matizó la comprensión.
+
+## 5. Evaluación
+- Calidad de las razones:
+- Uso de fuentes y evidencias:
+- Escucha y respuesta a argumentos:
+- Capacidad de matizar o revisar:
+- Síntesis final:
+
+**Cuidado democrático:** no convertir la dignidad, la igualdad de derechos o la protección de un grupo en algo que el aula pueda votar. La libertad de pensamiento convive con límites frente a la humillación y la discriminación.`
+},
+revision: {
+name:"07_revision_intervencion_docente",
+title:"Ficha 07 · Revisión de una intervención docente",
+body:
+`# Revisión de una intervención docente
+
+## 1. Qué quería conseguir
+- Situación o necesidad:
+- Objetivo de mejora:
+- Contexto y condiciones:
+- Qué decisión o intervención puse en marcha:
+
+## 2. Qué ocurrió
+- Qué hice:
+- Qué respuestas observé:
+- Qué evidencias de aprendizaje o participación recogí:
+- Qué efectos no previstos aparecieron:
+
+## 3. Análisis
+- Qué parece haber contribuido al resultado:
+- Qué otras explicaciones son posibles:
+- Qué condiciones materiales u organizativas influyeron:
+- Qué voces o perspectivas necesito escuchar:
+- Qué límites tiene la información disponible:
+
+## 4. Balance
+- Qué conviene mantener:
+- Qué conviene modificar:
+- Qué no funcionó y qué puedo aprender:
+- Qué problema excede mi margen individual y requiere coordinación o recursos:
+
+## 5. Próximo ciclo de mejora
+| Cambio concreto | Apoyos / coordinación | Evidencia para valorar | Fecha de revisión |
+|---|---|---|---|
+| | | | |
+
+## 6. Reflexión profesional
+- ¿Qué idea previa he revisado?
+- ¿Qué aprendí sobre mi práctica?
+- ¿Qué necesito estudiar o consultar?
+- ¿Qué compartiría con el equipo docente y con qué cautelas?
+
+**Criterio:** evaluar una intervención no consiste en juzgarse como buen o mal docente. Consiste en comprender efectos, condiciones y alternativas para mejorar con otros.`
+}
+};
+document.querySelectorAll('.resource-download').forEach(function(button){
+ button.addEventListener('click',function(){
+  const resource=resourceDocuments[button.dataset.resource];
+  if(!resource)return;
+  const blob=new Blob([resource.title+"\n\n"+resource.body],{type:'text/markdown;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const link=document.createElement('a');
+  link.href=url;
+  link.download=resource.name+".md";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(function(){URL.revokeObjectURL(url)},1000);
+ });
+});
+
 document.addEventListener('click',function(e){if(!e.target.closest('.search-wrap'))results.classList.remove('show')});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');sidebar.classList.remove('open')}});
 })();
