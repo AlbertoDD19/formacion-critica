@@ -14,7 +14,11 @@ Está dirigida al profesorado de secundaria de **cualquier materia**. Los ejempl
 - Revisión de la identidad y la responsabilidad docente desde los compromisos del proyecto.
 - Cuaderno autobiográfico de práctica.
 - Diez situaciones y dilemas habituales del aula, con claves para analizarlos e intervenir.
-- Diseño de clases críticas con ejemplos de distintas materias.
+- Diseño de clases críticas y tres secuencias didácticas desarrolladas para Matemáticas, Lengua y Ciencias.
+- Evaluación diagnóstica, formativa y calificadora, con instrumentos y garantías de libertad intelectual.
+- Alfabetización investigadora: lectura de estudios, contraste de fuentes, métodos y conceptos estadísticos.
+- Marco legal y curricular estatal y andaluz, con enlaces a BOE y BOJA.
+- Organización escolar, órganos de participación, coordinación y condiciones materiales de trabajo.
 - Método para transformar experiencias en conocimiento compartible.
 - Biblioteca organizada por tradiciones: pedagogía crítica, marxismo y clase, feminismos, antifascismo y memoria, antirracismo, educación ecosocial, inclusión y discapacidad, democracia y paz.
 - Itinerario de lectura progresivo y herramientas de autoevaluación de la práctica.
@@ -45,7 +49,7 @@ Las experiencias compartidas deben anonimizarse y evitar datos identificables de
 
 ## Licencia y fuentes
 
-Los textos de esta aplicación son materiales originales de trabajo. Las ideas de autores citados se presentan como síntesis y orientación de lectura, no como citas literales.
+Los textos de esta aplicación son materiales originales de trabajo. Las ideas de autores citados se presentan como síntesis y orientación de lectura, no como citas literales. Algunas referencias bibliográficas incluyen datos editoriales contrastados y enlaces a editoriales o catálogos; las fichas que aún no muestran todos los datos deben comprobarse en la edición consultada.
 
 
 ### Fichas individuales de autores
@@ -54,7 +58,7 @@ La biblioteca incorpora una sección de fichas de estudio para los 29 autores, c
 
 ## Nuevos espacios de formación
 
-La aplicación amplía su estructura con itinerarios formativos progresivos, un laboratorio de dilemas docentes, una caja de herramientas de aula, una auditoría del currículo oculto, una sección de escuela y territorio con perspectiva andaluza, un observatorio de políticas educativas, un glosario de conceptos y un espacio de debates pedagógicos.
+La aplicación cuenta ahora con 26 secciones organizadas en cinco ámbitos de navegación. Además de los espacios iniciales, incorpora investigación y evidencias, evaluación crítica, marco legal y curricular, secuencias didácticas completas y organización escolar. La sección de territorio amplía las líneas de investigación sobre historia social, escuela, migraciones, mundo agrario y conflictos ecosociales en Andalucía.
 
 ### Criterios de uso y rigor
 
@@ -62,7 +66,10 @@ La aplicación amplía su estructura con itinerarios formativos progresivos, un 
 - Los dilemas no ofrecen recetas universales: priorizan la protección, el contexto, la escucha y los protocolos del centro.
 - Las herramientas se presentan como estrategias adaptables, no como métodos infalibles.
 - La perspectiva andaluza se trabaja desde la historia social, la memoria, el territorio y la diversidad, sin esencializar identidades.
-- El observatorio exige fuentes trazables, fecha, ámbito, metodología y límites de los datos.
+- El observatorio exige fuentes trazables, fecha, ámbito, metodología y límites de los datos; la nueva sección de investigación enseña a interpretar métodos y evidencias.
+- La evaluación se vincula a criterios curriculares y evidencias de aprendizaje: nunca a la adhesión a las opiniones del docente.
+- El marco legal enlaza a normativa estatal y andaluza; debe comprobarse siempre su vigencia antes de utilizarlo para una decisión profesional.
+- Las secuencias completas muestran la relación entre objetivos, enseñanza explícita, actividad, inclusión, evaluación y revisión.
 - El glosario ofrece definiciones orientativas y reconoce que algunos términos tienen usos diferentes según la tradición teórica.
 - Los debates presentan tensiones y argumentos sin convertir derechos y dignidad en objetos de votación.
 
