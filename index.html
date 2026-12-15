@@ -239,6 +239,73 @@ table{background:#faf3e5}
 .module.module-completed summary span{background:#e2a62b;color:#211b18}
 @media(max-width:600px){.progress-dashboard{padding:16px}.progress-heading{display:block}.progress-total{display:inline-block;margin-top:12px}.progress-pathways{grid-template-columns:1fr}.progress-actions{display:grid}.progress-actions button{width:100%}}
 
+
+/* Experiencia móvil: navegación accesible, lectura y controles táctiles */
+.mobile-backdrop{display:none}
+@media(max-width:850px){
+ .sidebar{left:0;transform:translateX(-105%);width:min(320px,86vw);height:100dvh;height:100vh;overflow-y:auto;padding:calc(18px + env(safe-area-inset-top)) 16px calc(24px + env(safe-area-inset-bottom));transition:transform .24s ease;z-index:30;overscroll-behavior:contain}
+ .sidebar.open{left:0;transform:translateX(0);box-shadow:12px 0 36px #0005}
+ .mobile-backdrop{display:block;position:fixed;inset:0;background:rgba(25,19,15,.55);z-index:20;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+ .mobile-backdrop.show{opacity:1;visibility:visible}
+ body.mobile-nav-open{overflow:hidden}
+ .topbar{z-index:15;min-height:64px;height:auto;padding:9px 14px;gap:10px}
+ .top-actions{min-width:0;flex:1;justify-content:flex-end;gap:6px}
+ .search-wrap{min-width:0;flex:1;max-width:360px}
+ .search{width:100%;min-width:0;min-height:42px}
+ .icon-btn{min-height:42px}
+ .mobile-menu{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+ .content{padding-top:27px;padding-bottom:60px}
+ .grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ body{font-size:15px;line-height:1.6}
+ .topbar{padding:8px 10px;gap:7px}
+ .top-actions{gap:5px}
+ .search{font-size:16px;padding:9px 9px 9px 31px}
+ .search-icon{left:10px;top:8px}
+ .icon-btn{padding:7px 9px;font-size:11px}
+ #printBtn{padding:7px 8px}
+ .content{padding:22px 14px calc(52px + env(safe-area-inset-bottom))}
+ .grid,.grid.three{grid-template-columns:minmax(0,1fr);gap:12px}
+ .hero{padding:24px 19px}
+ .hero h2{font-size:clamp(31px,9vw,40px);line-height:1.02}
+ .hero p{font-size:15px}
+ .identity-band{padding:19px 17px;margin:22px 0 28px}
+ .identity-axes span{font-size:9px;padding:6px 8px}
+ .card,.principle,.perspective-card,.pathway{min-width:0}
+ .principle{grid-template-columns:36px minmax(0,1fr);gap:10px;padding:14px}
+ .principle-number{font-size:27px}
+ .perspective-card{padding:18px}
+ .pathway{padding:14px;margin:18px 0}
+ .pathway-head h3{font-size:23px}
+ .pathway-meta{padding:9px 11px}
+ .module summary{display:block;padding:13px 3px;line-height:1.45;overflow-wrap:anywhere}
+ .module summary:after{margin-left:8px}
+ .module-body{padding-left:12px;margin-left:2px}
+ .connection-panel{align-items:stretch}
+ .connection-panel button{min-height:40px;font-size:11px;padding:8px 10px}
+ .results{position:fixed;top:66px;left:10px;right:10px;width:auto;max-height:calc(100dvh - 82px);z-index:40}
+ .results button.search-hit{padding:12px 10px}
+ .results button.search-hit strong{font-size:14px}
+ .progress-pathways{grid-template-columns:minmax(0,1fr)}
+ .progress-actions button,.module-progress-toggle{min-height:44px;font-size:12px}
+ .progress-heading{gap:12px}
+ .progress-total{min-width:110px}
+ .learning-guide{grid-template-columns:minmax(0,1fr)}
+ table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ input,select,textarea{max-width:100%}
+ button,a{touch-action:manipulation}
+}
+@media(max-width:380px){
+ .mobile-menu{padding:7px 8px}
+ .mobile-menu span{display:none}
+ #printBtn{font-size:10px}
+ .content{padding-left:12px;padding-right:12px}
+ .hero h2{font-size:30px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
 </style>
 </head>
 <body>
@@ -287,9 +354,10 @@ table{background:#faf3e5}
   </nav>
   <div class="side-note">Una guía de consulta, no un recetario. Las propuestas deben adaptarse al grupo, al contexto, al currículo y a la reflexión profesional.</div>
 </aside>
+<div class="mobile-backdrop" id="mobileBackdrop" aria-hidden="true"></div>
 <main>
 <header class="topbar">
-  <div style="display:flex;align-items:center;gap:12px"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="Abrir menú">☰</button><span class="crumb" id="crumb">La escuela desde abajo / Inicio</span></div>
+  <div style="display:flex;align-items:center;gap:12px"><button class="icon-btn mobile-menu" id="menuBtn" aria-label="Abrir menú" aria-controls="sidebar" aria-expanded="false">☰ <span>Menú</span></button><span class="crumb" id="crumb">La escuela desde abajo / Inicio</span></div>
   <div class="top-actions">
     <div class="search-wrap"><span class="search-icon">⌕</span><input id="search" class="search" type="search" placeholder="Buscar conceptos, prácticas..."><div class="results" id="results"></div></div>
     <button class="icon-btn" id="printBtn" title="Imprimir esta guía">Imprimir</button>
@@ -1352,13 +1420,22 @@ function show(id){
   nav.forEach(function(b){b.classList.toggle('active',b.dataset.view===id)});
   const active=nav.find(function(b){return b.dataset.view===id});
   crumb.textContent='La escuela desde abajo / '+(active?active.textContent.trim():'Consulta');
-  sidebar.classList.remove('open');
+  setMobileMenu(false);
   document.getElementById('results').classList.remove('show');
   window.scrollTo({top:0,behavior:'smooth'});
 }
 nav.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.view)})});
 document.querySelectorAll('[data-open]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();show(a.dataset.open)})});
-document.getElementById('menuBtn').addEventListener('click',function(){sidebar.classList.toggle('open')});
+const menuBtn=document.getElementById('menuBtn');
+const mobileBackdrop=document.getElementById('mobileBackdrop');
+function setMobileMenu(open){
+ sidebar.classList.toggle('open',open);
+ mobileBackdrop.classList.toggle('show',open);
+ menuBtn.setAttribute('aria-expanded',open?'true':'false');
+ document.body.classList.toggle('mobile-nav-open',open);
+}
+menuBtn.addEventListener('click',function(){setMobileMenu(!sidebar.classList.contains('open'))});
+mobileBackdrop.addEventListener('click',function(){setMobileMenu(false)});
 document.getElementById('printBtn').addEventListener('click',function(){window.print()});
 const search=document.getElementById('search'), results=document.getElementById('results');
 const searchable=views.map(function(v){return {id:v.id,title:(nav.find(function(b){return b.dataset.view===v.id})||{}).textContent||v.id,text:v.innerText}});
@@ -1901,7 +1978,7 @@ document.getElementById('resetLearning').addEventListener('click',function(){
 renderProgress();
 
 document.addEventListener('click',function(e){if(!e.target.closest('.search-wrap'))results.classList.remove('show')});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');sidebar.classList.remove('open')}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){results.classList.remove('show');setMobileMenu(false)}});
 })();
 </script>
 </body>
